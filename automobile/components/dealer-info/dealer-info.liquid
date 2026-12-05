@@ -1,0 +1,21 @@
+{%- assign directions = fields.directions_link | safe_url -%}
+<section class="dealer-info dealer-info--{{ variant }}" aria-labelledby="dealer-info-heading">
+  <h2 id="dealer-info-heading">{{ fields.heading | default: "Visit us" }}</h2>
+  <div class="dealer-info__grid">
+    {%- if site.brand.address != blank or site.brand.phone != blank %}
+    <address>
+      <strong>{{ site.brand.name | default: "Our showroom" }}</strong>
+      {%- if site.brand.address != blank %}<span>{{ site.brand.address }}</span>{% endif %}
+      {%- if site.brand.phone != blank %}<a href="tel:{{ site.brand.phone | remove: " " }}">{{ site.brand.phone }}</a>{% endif %}
+      {%- if directions != blank %}<a href="{{ fields.directions_link | safe_url }}">Get directions</a>{% endif %}
+    </address>
+    {%- endif %}
+    {%- if fields.hours_weekdays != blank or fields.hours_saturday != blank or fields.hours_sunday != blank %}
+    <dl class="dealer-info__hours">
+      {%- if fields.hours_weekdays != blank %}<div><dt>Monday to Friday</dt><dd>{{ fields.hours_weekdays }}</dd></div>{% endif %}
+      {%- if fields.hours_saturday != blank %}<div><dt>Saturday</dt><dd>{{ fields.hours_saturday }}</dd></div>{% endif %}
+      {%- if fields.hours_sunday != blank %}<div><dt>Sunday</dt><dd>{{ fields.hours_sunday }}</dd></div>{% endif %}
+    </dl>
+    {%- endif %}
+  </div>
+</section>

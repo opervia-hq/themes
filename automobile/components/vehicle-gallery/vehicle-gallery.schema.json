@@ -1,0 +1,7 @@
+{
+  "name": "vehicle-gallery",
+  "variants": ["feature", "stacked"],
+  "fields": {
+    "max_photos": { "type": "number", "default": 12 }
+  }
+}

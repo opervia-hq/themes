@@ -1,0 +1,33 @@
+<header class="site-header site-header--{{ variant }}">
+  {%- if variant == "topbar" -%}
+    <div class="site-header__topbar">
+      <div class="container">
+        {%- if site.brand.tagline != blank -%}<span>{{ site.brand.tagline }}</span>{%- endif -%}
+        {%- if fields.show_phone and site.brand.phone != blank -%}<a href="tel:{{ site.brand.phone | remove: " " }}">{{ site.brand.phone }}</a>{%- endif -%}
+      </div>
+    </div>
+  {%- endif -%}
+  <div class="site-header__main container">
+    <a class="site-header__brand" href="/">
+      {%- if site.brand.logo.url != blank -%}
+        <img src="{{ site.brand.logo.url | safe_url }}" alt="{{ site.brand.logo.alt | default: site.brand.name | default: "Home" }}" width="{{ site.brand.logo.width | default: 160 }}" height="{{ site.brand.logo.height | default: 40 }}">
+      {%- else -%}
+        <span class="site-header__name">{{ site.brand.name | default: "Home" }}</span>
+      {%- endif -%}
+    </a>
+    <nav class="site-header__nav" aria-label="Main">
+      <ul>
+        {%- for i in (1..4) -%}
+          {%- assign label_key = "nav_" | append: i | append: "_label" -%}
+          {%- assign link_key = "nav_" | append: i | append: "_link" -%}
+          {%- assign label = fields[label_key] -%}
+          {%- assign link = fields[link_key] | safe_url -%}
+          {%- if label != blank and link != blank -%}<li><a href="{{ link | safe_url }}">{{ label }}</a></li>{%- endif -%}
+        {%- endfor -%}
+      </ul>
+    </nav>
+    {%- if variant != "topbar" and fields.show_phone and site.brand.phone != blank -%}
+      <a class="site-header__phone" href="tel:{{ site.brand.phone | remove: " " }}">{{ site.brand.phone }}</a>
+    {%- endif -%}
+  </div>
+</header>

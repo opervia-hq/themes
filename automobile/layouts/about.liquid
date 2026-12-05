@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+{% render "head", title: "About us", description: site.brand.tagline, canonical: "/about" %}
+<body class="density-{{ site.tokens.density }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% section "site-header" %}
+  <main id="main">
+    <div class="container page">
+      {% section "about-story" %}
+    </div>
+    {% section "testimonials" %}
+    <div class="container block">
+      {% section "dealer-info" %}
+    </div>
+    {% section "cta-banner" %}
+  </main>
+  {% section "site-footer" %}
+</body>
+</html>

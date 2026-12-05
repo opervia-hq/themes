@@ -1,0 +1,23 @@
+---
+{ "data": { "source": "inventory", "mode": "list", "pageSize": 6 } }
+---
+<!doctype html>
+<html lang="en">
+{% render "head", title: "", description: site.brand.tagline, canonical: "/" %}
+<body class="density-{{ site.tokens.density }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% section "site-header" %}
+  <main id="main">
+    {% section "hero" %}
+    {% section "search-panel" %}
+    <section class="container block" aria-labelledby="latest-heading">
+      <h2 id="latest-heading">Latest arrivals</h2>
+      {% section "inventory-grid" %}
+      {%- if records.size > 0 %}<p><a class="button button--secondary" href="/listing">See all inventory</a></p>{% endif %}
+    </section>
+    {% section "cta-banner" %}
+    {% section "testimonials" %}
+  </main>
+  {% section "site-footer" %}
+</body>
+</html>

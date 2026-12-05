@@ -1,0 +1,9 @@
+{%- if records.size > 0 -%}
+<ul class="inventory inventory--{{ variant }}">
+  {%- for vehicle in records -%}
+  <li>{% render "vehicle-card", vehicle: vehicle, eager: forloop.first, show_mileage: fields.show_mileage, show_condition: fields.show_condition, no_price_label: fields.no_price_label, details_label: fields.details_label %}</li>
+  {%- endfor -%}
+</ul>
+{%- else -%}
+<p class="inventory-empty">{{ fields.empty_text }}</p>
+{%- endif -%}

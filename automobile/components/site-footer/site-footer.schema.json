@@ -1,0 +1,11 @@
+{
+  "name": "site-footer",
+  "variants": ["simple", "columns"],
+  "fields": {
+    "show_contact":  { "type": "boolean", "default": true },
+    "about_text":    { "type": "text", "maxLength": 240, "default": "Quality pre-owned and new vehicles, honest pricing and a team that knows cars." },
+    "copyright":     { "type": "text", "maxLength": 80, "default": "All rights reserved." },
+    "legal_label":   { "type": "text", "maxLength": 30, "default": "Privacy policy" },
+    "legal_link":    { "type": "link", "default": "/privacy" }
+  }
+}

@@ -1,0 +1,39 @@
+---
+{ "data": { "source": "inventory", "mode": "record", "key": "slug" } }
+---
+{%- capture title -%}{% render "vehicle-title", vehicle: record %}{%- endcapture -%}
+{%- capture description -%}{% if record.description != blank %}{{ record.description }}{% else %}{{ title }}{% if record.mileage != nil %}, {{ record.mileage | number }} miles{% endif %}. {% render "vehicle-price", vehicle: record %}.{% endif %}{%- endcapture -%}
+<!doctype html>
+<html lang="en">
+{%- assign canonical = record.slug | prepend: "/vehicle/" -%}
+{% render "head", title: title, description: description, canonical: canonical %}
+<body class="density-{{ site.tokens.density }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% section "site-header" %}
+  <main id="main" class="container page vehicle">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/listing">Inventory</a> <span aria-hidden="true">/</span> <span aria-current="page">{{ title }}</span></nav>
+    <div class="vehicle__top">
+      {% section "vehicle-gallery" %}
+      <div class="vehicle__summary">
+        <h1>{{ title }}</h1>
+        <p class="vehicle__price">{% render "vehicle-price", vehicle: record %}</p>
+        {%- if record.mileage != nil %}<p class="vehicle__meta">{{ record.mileage | number }} miles{% if record.exterior_color != blank %} · {{ record.exterior_color }}{% endif %}</p>{% endif %}
+        <div class="vehicle__actions">
+          <a class="button" href="/contact?vehicle={{ record.slug }}">Ask about this vehicle</a>
+          {%- if site.brand.phone != blank %}
+          <a class="button button--secondary" href="tel:{{ site.brand.phone | remove: " " }}">Call {{ site.brand.phone }}</a>
+          {%- endif %}
+        </div>
+      </div>
+    </div>
+    {%- if record.description != blank %}
+    <section class="vehicle__about" aria-labelledby="about-heading"><h2 id="about-heading">About this vehicle</h2><p>{{ record.description }}</p></section>
+    {%- endif %}
+    {%- if record.features.size > 0 %}
+    <section class="vehicle__features" aria-labelledby="features-heading"><h2 id="features-heading">Features</h2><ul>{% for f in record.features %}<li>{{ f }}</li>{% endfor %}</ul></section>
+    {%- endif %}
+    {% section "spec-table" %}
+  </main>
+  {% section "site-footer" %}
+</body>
+</html>

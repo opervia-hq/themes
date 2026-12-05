@@ -1,0 +1,12 @@
+{
+  "name": "about-story",
+  "variants": ["prose", "highlight"],
+  "fields": {
+    "heading":     { "type": "text", "maxLength": 60, "default": "About us" },
+    "paragraph_1": { "type": "richtext", "maxLength": 600, "default": "We are an independent dealership that believes buying a car should be simple. Every vehicle we sell is inspected, priced fairly and described honestly." },
+    "paragraph_2": { "type": "richtext", "maxLength": 600, "default": "Our team has helped thousands of local drivers find cars, trucks and SUVs that fit their lives and their budgets." },
+    "paragraph_3": { "type": "richtext", "maxLength": 600 },
+    "stat_value":  { "type": "text", "maxLength": 12, "default": "20+" },
+    "stat_label":  { "type": "text", "maxLength": 40, "default": "years serving our community" }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "tokens": {
+    "color.primary": "#0E7C66",
+    "color.accent": "#9BE3C9",
+    "color.text": "#0F2A2A",
+    "color.background": "#FFFFFF",
+    "color.surface": "#EEF7F4",
+    "font.heading": "Lora",
+    "font.body": "Work Sans",
+    "radius": "16px",
+    "density": "spacious"
+  },
+  "brand": {
+    "logo": {
+      "url": "/assets/samples/harbor-ev.svg",
+      "alt": "Harbor Electric",
+      "width": 200,
+      "height": 48
+    },
+    "name": "Harbor Electric",
+    "tagline": "Pre-owned electric and hybrid cars",
+    "phone": "+1 555 0177",
+    "address": "7 Pier Street, Bayside, EX 00007"
+  },
+  "sections": {
+    "site-header": {
+      "variant": "centered",
+      "fields": {
+        "show_phone": false,
+        "nav_3_label": "Charging guide",
+        "nav_3_link": "/about",
+        "nav_4_label": "Contact",
+        "nav_4_link": "/contact"
+      }
+    },
+    "hero": {
+      "variant": "minimal",
+      "fields": {
+        "eyebrow": "",
+        "headline": "Go electric without the guesswork",
+        "subtext": "Every car comes with a battery health report and a home-charging consultation.",
+        "secondary_label": ""
+      }
+    },
+    "search-panel": {
+      "variant": "bar",
+      "fields": {
+        "show_price": false
+      }
+    },
+    "inventory-grid": {
+      "variant": "grid",
+      "fields": {
+        "show_condition": false
+      }
+    },
+    "vehicle-gallery": {
+      "variant": "feature",
+      "fields": {
+        "max_photos": 6
+      }
+    },
+    "spec-table": {
+      "variant": "table",
+      "fields": {
+        "show_vin": false
+      }
+    },
+    "cta-banner": {
+      "variant": "band",
+      "fields": {
+        "heading": "Not sure about range?",
+        "text": "Book a free 30-minute call and we'll match a car to your commute.",
+        "button_label": "Book a call"
+      }
+    },
+    "testimonials": {
+      "variant": "grid"
+    },
+    "dealer-info": {
+      "variant": "panel",
+      "fields": {
+        "hours_sunday": "11:00 am to 4:00 pm",
+        "directions_link": "https://maps.example.com/harbor-electric"
+      }
+    },
+    "about-story": {
+      "variant": "prose",
+      "fields": {
+        "heading": "Why Harbor Electric",
+        "paragraph_3": "We only sell electric and hybrid vehicles, so every question about charging, batteries or range is one we've answered before."
+      }
+    },
+    "site-footer": {
+      "variant": "columns",
+      "fields": {
+        "about_text": "Pre-owned EVs and hybrids, checked battery-first."
+      }
+    }
+  }
+}

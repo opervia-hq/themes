@@ -1,0 +1,19 @@
+{%- assign keys = "condition,year,make,model,trim,body,mileage,exterior_color,interior_color,engine,transmission,drivetrain,fuel,stock,vin" | split: "," -%}
+{%- assign labels = "Condition,Year,Make,Model,Trim,Body style,Mileage,Exterior,Interior,Engine,Transmission,Drivetrain,Fuel,Stock number,VIN" | split: "," -%}
+{%- capture rows -%}
+    {%- for key in keys -%}
+      {%- assign value = record[key] -%}
+      {%- if value == blank and value != 0 -%}{%- continue -%}{%- endif -%}
+      {%- if key == "vin" and fields.show_vin == false -%}{%- continue -%}{%- endif -%}
+      <div class="specs__row">
+        <dt>{{ labels[forloop.index0] }}</dt>
+        <dd>{%- if key == "mileage" -%}{{ value | number }} miles{%- else -%}{{ value }}{%- endif -%}</dd>
+      </div>
+    {%- endfor -%}
+{%- endcapture -%}
+{%- if rows != blank %}
+<section class="specs specs--{{ variant }}" aria-labelledby="specs-heading">
+  <h2 id="specs-heading">{{ fields.heading | default: "Specifications" }}</h2>
+  <dl class="specs__list">{{ rows }}</dl>
+</section>
+{%- endif %}

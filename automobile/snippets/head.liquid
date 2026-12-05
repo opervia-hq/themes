@@ -1,0 +1,12 @@
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title != blank %}{{ title }} | {% endif %}{{ site.brand.name | default: "Vehicles" }}</title>
+  {%- if description != blank -%}
+  <meta name="description" content="{{ description | strip_newlines | truncate: 160 }}">
+  {%- endif -%}
+  {%- if canonical != blank -%}
+  <link rel="canonical" href="{{ canonical | safe_url }}">
+  {%- endif -%}
+  {%- theme_styles -%}
+</head>

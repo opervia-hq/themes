@@ -1,0 +1,21 @@
+{%- assign legal_link = fields.legal_link | safe_url -%}
+<footer class="site-footer site-footer--{{ variant }}">
+  <div class="container site-footer__inner">
+    {%- if variant == "columns" -%}
+      <div class="site-footer__col">
+        <p class="site-footer__name">{{ site.brand.name | default: "Vehicles" }}</p>
+        {%- if fields.about_text != blank -%}<p>{{ fields.about_text }}</p>{%- endif -%}
+      </div>
+    {%- endif -%}
+    {%- if fields.show_contact and site.brand.address != blank or fields.show_contact and site.brand.phone != blank -%}
+      <address class="site-footer__col">
+        {%- if site.brand.address != blank -%}<span>{{ site.brand.address }}</span>{%- endif -%}
+        {%- if site.brand.phone != blank -%}<a href="tel:{{ site.brand.phone | remove: " " }}">{{ site.brand.phone }}</a>{%- endif -%}
+      </address>
+    {%- endif -%}
+    <p class="site-footer__legal">
+      <span>&copy; {{ site.brand.name | default: "Vehicles" }}. {{ fields.copyright }}</span>
+      {%- if fields.legal_label != blank and legal_link != blank -%}<a href="{{ legal_link | safe_url }}">{{ fields.legal_label }}</a>{%- endif -%}
+    </p>
+  </div>
+</footer>

@@ -1,0 +1,19 @@
+{%- assign photo = vehicle.photos | first -%}
+{%- assign photo_url = photo.url | safe_url -%}
+{%- capture title -%}{% render "vehicle-title", vehicle: vehicle %}{%- endcapture -%}
+<article class="vehicle-card">
+  {%- if vehicle.slug != blank %}<a class="vehicle-card__media" href="/vehicle/{{ vehicle.slug | url_encode }}" tabindex="-1" aria-hidden="true">{% else %}<div class="vehicle-card__media">{% endif -%}
+    {%- if photo_url != blank -%}
+    <img src="{{ photo.url | safe_url }}" alt="" width="{{ photo.width | default: 800 }}" height="{{ photo.height | default: 500 }}"{% unless eager %} loading="lazy"{% endunless %}>
+    {%- else -%}
+    <img src="{{ "no-photo.svg" | asset_url | safe_url }}" alt="" width="800" height="500"{% unless eager %} loading="lazy"{% endunless %}>
+    {%- endif -%}
+  {%- if vehicle.slug != blank %}</a>{% else %}</div>{% endif %}
+  <div class="vehicle-card__body">
+    {%- if show_condition and vehicle.condition != blank -%}<p class="vehicle-card__badge">{{ vehicle.condition }}</p>{%- endif -%}
+    <h2 class="vehicle-card__title">{% if vehicle.slug != blank %}<a href="/vehicle/{{ vehicle.slug | url_encode }}">{{ title }}</a>{% else %}{{ title }}{% endif %}</h2>
+    <p class="vehicle-card__price">{% render "vehicle-price", vehicle: vehicle, no_price_label: no_price_label %}</p>
+    {%- if show_mileage and vehicle.mileage != nil and vehicle.mileage != blank -%}<p class="vehicle-card__meta">{{ vehicle.mileage | number }} miles</p>{%- endif -%}
+    {%- if vehicle.slug != blank %}<a class="vehicle-card__cta" href="/vehicle/{{ vehicle.slug | url_encode }}" aria-hidden="true" tabindex="-1">{{ details_label | default: "View details" }}</a>{% endif %}
+  </div>
+</article>

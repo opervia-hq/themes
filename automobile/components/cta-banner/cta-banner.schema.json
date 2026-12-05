@@ -1,0 +1,10 @@
+{
+  "name": "cta-banner",
+  "variants": ["band", "card"],
+  "fields": {
+    "heading":      { "type": "text", "maxLength": 60, "default": "Thinking of trading in?" },
+    "text":         { "type": "text", "maxLength": 160, "default": "Get a fair offer on your current car and put it towards your next one." },
+    "button_label": { "type": "text", "maxLength": 30, "default": "Value my trade" },
+    "button_link":  { "type": "link", "default": "/contact" }
+  }
+}

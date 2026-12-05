@@ -1,0 +1,2 @@
+{%- assign price = vehicle.price | plus: 0 -%}
+{%- if price > 0 -%}{{ price | money }}{%- else -%}{{ no_price_label | default: "Call for price" }}{%- endif -%}

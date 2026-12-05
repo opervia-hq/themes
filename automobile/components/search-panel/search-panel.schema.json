@@ -1,0 +1,9 @@
+{
+  "name": "search-panel",
+  "variants": ["bar", "card"],
+  "fields": {
+    "heading":      { "type": "text", "maxLength": 40, "default": "Search inventory" },
+    "button_label": { "type": "text", "maxLength": 20, "default": "Search" },
+    "show_price":   { "type": "boolean", "default": true }
+  }
+}

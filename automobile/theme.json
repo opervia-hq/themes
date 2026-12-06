@@ -1,0 +1,27 @@
+{
+  "formatVersion": 1,
+  "name": "automobile",
+  "version": "0.1.0",
+  "tokens": {
+    "color.primary":    { "type": "color",  "default": "#1F4E8C" },
+    "color.accent":     { "type": "color",  "default": "#E8A317" },
+    "color.text":       { "type": "color",  "default": "#1B1F24" },
+    "color.background": { "type": "color",  "default": "#FFFFFF" },
+    "color.surface":    { "type": "color",  "default": "#F3F5F8" },
+    "font.heading":     { "type": "font",   "options": ["Inter", "Montserrat", "Oswald", { "name": "Merriweather", "fallback": "serif" }, { "name": "Lora", "fallback": "serif" }, "Work Sans"], "default": "Montserrat" },
+    "font.body":        { "type": "font",   "options": ["Inter", "Open Sans", "Work Sans", { "name": "Merriweather", "fallback": "serif" }, { "name": "Lora", "fallback": "serif" }], "default": "Inter" },
+    "radius":           { "type": "length", "default": "6px" },
+    "density":          { "type": "choice", "options": ["compact", "comfortable", "spacious"], "default": "comfortable" }
+  },
+  "brand": {
+    "logo":    { "type": "image", "required": true },
+    "name":    { "type": "text", "required": true, "maxLength": 60 },
+    "tagline": { "type": "text", "maxLength": 90 },
+    "phone":   { "type": "text", "maxLength": 30 },
+    "address": { "type": "text", "maxLength": 160 }
+  },
+  "defaults": {
+    "home-inventory": { "fields": { "heading": "Latest arrivals" } }
+  },
+  "guardrails": { "contrast": "AA" }
+}

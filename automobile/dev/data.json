@@ -1,0 +1,203 @@
+{
+  "inventory": [
+    {
+      "slug": "2024-example-trailblazer-xl",
+      "year": 2024,
+      "make": "Example",
+      "model": "Trailblazer",
+      "trim": "XL AWD",
+      "condition": "Used",
+      "body": "SUV",
+      "price": 32990,
+      "mileage": 12450,
+      "exterior_color": "Deep Blue",
+      "interior_color": "Black",
+      "engine": "2.0L 4-cylinder turbo",
+      "transmission": "8-speed automatic",
+      "drivetrain": "AWD",
+      "fuel": "Gasoline",
+      "vin": "1EXMP00000A000001",
+      "stock": "A1001",
+      "description": "One-owner SUV with a clean history report, heated seats and a power liftgate. Serviced on schedule since new.",
+      "features": [
+        "Heated front seats",
+        "Power liftgate",
+        "Apple CarPlay and Android Auto",
+        "Blind-spot monitoring",
+        "Adaptive cruise control"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/suv-blue-1.svg",
+          "alt": "Blue SUV, side view",
+          "width": 800,
+          "height": 500
+        },
+        {
+          "url": "/assets/samples/vehicles/suv-blue-2.svg",
+          "alt": "Blue SUV in warm light",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2023-example-meridian-se",
+      "year": 2023,
+      "make": "Example",
+      "model": "Meridian",
+      "trim": "SE",
+      "condition": "Used",
+      "body": "Sedan",
+      "price": 24500,
+      "mileage": 28900,
+      "exterior_color": "Silver",
+      "interior_color": "Grey",
+      "engine": "1.8L 4-cylinder",
+      "transmission": "CVT",
+      "drivetrain": "FWD",
+      "fuel": "Gasoline",
+      "vin": "1EXMP00000A000002",
+      "stock": "A1002",
+      "description": "Comfortable commuter sedan with excellent fuel economy and a quiet cabin.",
+      "features": [
+        "Backup camera",
+        "Lane-keep assist",
+        "Keyless entry"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-silver-1.svg",
+          "alt": "Silver sedan, side view",
+          "width": 800,
+          "height": 500
+        },
+        {
+          "url": "/assets/samples/vehicles/sedan-silver-2.svg",
+          "alt": "Silver sedan, park background",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2022-example-pip-hatchback",
+      "year": 2022,
+      "make": "Example",
+      "model": "Pip",
+      "trim": "Hatchback",
+      "condition": "Used",
+      "body": "Hatchback",
+      "price": 18750.5,
+      "mileage": 41200,
+      "exterior_color": "Red",
+      "interior_color": "Black",
+      "engine": "1.5L 4-cylinder",
+      "transmission": "6-speed manual",
+      "drivetrain": "FWD",
+      "fuel": "Gasoline",
+      "vin": "1EXMP00000A000003",
+      "stock": "A1003",
+      "description": "Fun, easy to park and cheap to run.",
+      "features": [
+        "Manual transmission",
+        "Bluetooth audio"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/hatch-red-1.svg",
+          "alt": "Red hatchback, side view",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2025-example-haulmaster-crew",
+      "year": 2025,
+      "make": "Example",
+      "model": "Haulmaster",
+      "trim": "Crew Cab 4x4",
+      "condition": "New",
+      "body": "Truck",
+      "price": 48900,
+      "mileage": 12,
+      "exterior_color": "Black",
+      "interior_color": "Tan",
+      "engine": "3.5L V6",
+      "transmission": "10-speed automatic",
+      "drivetrain": "4WD",
+      "fuel": "Gasoline",
+      "vin": "1EXMP00000A000004",
+      "stock": "N2001",
+      "description": "Brand-new crew cab with towing package and spray-in bedliner.",
+      "features": [
+        "Towing package",
+        "Spray-in bedliner",
+        "Trailer brake controller",
+        "Heated steering wheel"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/truck-black-1.svg",
+          "alt": "Black pickup truck, side view",
+          "width": 800,
+          "height": 500
+        },
+        {
+          "url": "/assets/samples/vehicles/truck-black-2.svg",
+          "alt": "Black pickup truck, second angle",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2021-example-meridian-hybrid",
+      "year": 2021,
+      "make": "Example",
+      "model": "Meridian",
+      "trim": "Hybrid",
+      "condition": "Used",
+      "body": "Sedan",
+      "price": 21400,
+      "mileage": 52300,
+      "exterior_color": "White",
+      "interior_color": "Beige",
+      "engine": "2.0L hybrid",
+      "transmission": "e-CVT",
+      "drivetrain": "FWD",
+      "fuel": "Hybrid",
+      "vin": "1EXMP00000A000005",
+      "stock": "A1005",
+      "description": "Hybrid sedan averaging over 50 miles per gallon.",
+      "features": [
+        "Hybrid powertrain",
+        "Dual-zone climate control"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-white-1.svg",
+          "alt": "White sedan, side view",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2020-example-trailblazer-base",
+      "year": 2020,
+      "make": "Example",
+      "model": "Trailblazer",
+      "condition": "Used",
+      "body": "SUV",
+      "price": 17900,
+      "mileage": 68000,
+      "exterior_color": "Blue",
+      "drivetrain": "FWD",
+      "fuel": "Gasoline",
+      "stock": "A1006",
+      "photos": []
+    }
+  ]
+}

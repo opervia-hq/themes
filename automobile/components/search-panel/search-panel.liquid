@@ -1,0 +1,28 @@
+<section class="search search--{{ variant }}" aria-labelledby="search-heading">
+  <div class="container">
+    <h2 id="search-heading" class="search__heading">{{ fields.heading | default: "Search inventory" }}</h2>
+    <form class="search__form" action="/listing" method="get" role="search">
+      <div class="field">
+        <label for="search-make">Make or model</label>
+        <input id="search-make" name="q" type="search" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="search-body">Body style</label>
+        <select id="search-body" name="body">
+          <option value="">Any</option>
+          <option>SUV</option><option>Sedan</option><option>Truck</option><option>Hatchback</option><option>Coupe</option><option>Van</option>
+        </select>
+      </div>
+      {%- if fields.show_price %}
+      <div class="field">
+        <label for="search-price">Max price</label>
+        <select id="search-price" name="max_price">
+          <option value="">Any</option>
+          <option value="15000">{{ 15000 | money }}</option><option value="25000">{{ 25000 | money }}</option><option value="40000">{{ 40000 | money }}</option><option value="60000">{{ 60000 | money }}</option>
+        </select>
+      </div>
+      {%- endif %}
+      <button class="button" type="submit">{{ fields.button_label | default: "Search" }}</button>
+    </form>
+  </div>
+</section>

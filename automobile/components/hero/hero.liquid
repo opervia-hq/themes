@@ -1,0 +1,18 @@
+{%- assign cta = fields.cta_link | safe_url -%}
+{%- assign secondary = fields.secondary_link | safe_url -%}
+<section class="hero hero--{{ variant }}">
+  <div class="container hero__inner">
+    <div class="hero__text">
+      {%- if fields.eyebrow != blank %}<p class="hero__eyebrow">{{ fields.eyebrow }}</p>{% endif %}
+      <h1>{{ fields.headline | default: site.brand.tagline | default: site.brand.name | default: "Find your next vehicle" }}</h1>
+      {%- if fields.subtext != blank %}<p class="hero__subtext">{{ fields.subtext }}</p>{% endif %}
+      <div class="hero__actions">
+        {%- if fields.cta_label != blank and cta != blank %}<a class="button" href="{{ cta }}">{{ fields.cta_label }}</a>{% endif %}
+        {%- if fields.secondary_label != blank and secondary != blank %}<a class="button button--secondary" href="{{ secondary }}">{{ fields.secondary_label }}</a>{% endif %}
+      </div>
+    </div>
+    {%- if variant != "minimal" and fields.image.url != blank %}
+    <div class="hero__media"><img src="{{ fields.image.url | safe_url }}" alt="{{ fields.image.alt }}" width="{{ fields.image.width | default: 1200 }}" height="{{ fields.image.height | default: 700 }}"></div>
+    {%- endif %}
+  </div>
+</section>

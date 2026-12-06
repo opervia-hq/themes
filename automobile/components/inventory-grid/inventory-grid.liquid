@@ -1,0 +1,10 @@
+{%- if fields.heading != blank %}<h2 class="inventory__heading">{{ fields.heading }}</h2>{% endif -%}
+{%- if records.size > 0 -%}
+<ul class="inventory inventory--{{ variant }}">
+  {%- for vehicle in records -%}
+  <li>{% section "vehicle-card", vehicle: vehicle, eager: forloop.first %}</li>
+  {%- endfor -%}
+</ul>
+{%- else -%}
+<p class="inventory-empty">{{ fields.empty_text }}</p>
+{%- endif -%}

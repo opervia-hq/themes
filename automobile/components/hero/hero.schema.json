@@ -1,0 +1,14 @@
+{
+  "name": "hero",
+  "variants": ["split", "overlay", "minimal"],
+  "fields": {
+    "eyebrow":         { "type": "text", "maxLength": 40, "default": "Now in stock" },
+    "headline":        { "type": "text", "maxLength": 70, "default": "Find the right car at the right price" },
+    "subtext":         { "type": "text", "maxLength": 180, "default": "Every vehicle is inspected, fairly priced and ready for a test drive." },
+    "cta_label":       { "type": "text", "maxLength": 30, "default": "Browse inventory" },
+    "cta_link":        { "type": "link", "default": "/listing" },
+    "secondary_label": { "type": "text", "maxLength": 30, "default": "Contact us" },
+    "secondary_link":  { "type": "link", "default": "/contact" },
+    "image":           { "type": "image", "alt": "required", "default": { "url": "/assets/hero.svg", "alt": "A family SUV parked on a quiet street", "width": 1200, "height": 700 } }
+  }
+}

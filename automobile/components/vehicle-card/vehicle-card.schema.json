@@ -1,0 +1,10 @@
+{
+  "name": "vehicle-card",
+  "variants": ["standard", "inset"],
+  "fields": {
+    "show_mileage":   { "type": "boolean", "default": true },
+    "show_condition": { "type": "boolean", "default": true },
+    "no_price_label": { "type": "text", "maxLength": 30, "default": "Call for price" },
+    "details_label":  { "type": "text", "maxLength": 30, "default": "View details" }
+  }
+}

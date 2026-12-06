@@ -1,0 +1,18 @@
+{%- assign max = fields.max_photos | plus: 0 -%}{%- if max < 1 -%}{%- assign max = 12 -%}{%- endif -%}
+{%- capture title -%}{% render "vehicle-title", vehicle: record %}{%- endcapture -%}
+{%- capture items -%}
+  {%- assign shown = 0 -%}
+  {%- for photo in record.photos -%}
+    {%- assign url = photo.url | safe_url -%}
+    {%- if url == blank or shown >= max -%}{%- continue -%}{%- endif -%}
+    <li class="gallery__item"><img src="{{ url }}" alt="{{ photo.alt | default: title }}" width="{{ photo.width | plus: 0 | default: 800 }}" height="{{ photo.height | plus: 0 | default: 500 }}"{% if shown > 0 %} loading="lazy"{% endif %}></li>
+    {%- assign shown = shown | plus: 1 -%}
+  {%- endfor -%}
+{%- endcapture -%}
+<section class="gallery gallery--{{ variant }}" aria-label="Photos">
+  {%- if items != blank -%}
+  <ul class="gallery__list">{{ items }}</ul>
+  {%- else -%}
+  <img class="gallery__placeholder" src="{{ "no-photo.svg" | asset_url }}" alt="No photos yet for this {{ title }}" width="800" height="500">
+  {%- endif -%}
+</section>

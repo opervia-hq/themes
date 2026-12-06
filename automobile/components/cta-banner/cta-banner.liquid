@@ -1,0 +1,10 @@
+{%- assign link = fields.button_link | safe_url -%}
+<section class="cta cta--{{ variant }}" aria-labelledby="cta-heading">
+  <div class="container cta__inner">
+    <div>
+      <h2 id="cta-heading">{{ fields.heading | default: "Get in touch" }}</h2>
+      {%- if fields.text != blank %}<p>{{ fields.text }}</p>{% endif %}
+    </div>
+    {%- if fields.button_label != blank and link != blank %}<a class="button" href="{{ link }}">{{ fields.button_label }}</a>{% endif %}
+  </div>
+</section>

@@ -1,0 +1,105 @@
+{
+  "tokens": {
+    "color.primary": "#B5291C",
+    "color.accent": "#F2C14E",
+    "color.text": "#121212",
+    "color.background": "#FAFAF7",
+    "color.surface": "#ECEBE6",
+    "font.heading": "Oswald",
+    "font.body": "Work Sans",
+    "radius": "0px",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": {
+      "url": "/assets/samples/summit-trucks.svg",
+      "alt": "Summit Trucks and Auto",
+      "width": 220,
+      "height": 48
+    },
+    "name": "Summit Trucks & Auto",
+    "tagline": "Built for work. Priced to move.",
+    "phone": "+1 555 0142",
+    "address": "42 Quarry Lane, Rockford Valley, EX 00042"
+  },
+  "sections": {
+    "site-header": {
+      "variant": "topbar"
+    },
+    "hero": {
+      "variant": "overlay",
+      "fields": {
+        "eyebrow": "Trucks, vans and 4x4s",
+        "headline": "Work trucks that earn their keep",
+        "subtext": "Over 100 pickups and commercial vehicles, inspected by people who drive them.",
+        "cta_label": "Shop trucks",
+        "secondary_label": "Sell us your truck"
+      }
+    },
+    "search-panel": {
+      "variant": "card",
+      "fields": {
+        "heading": "Find your truck",
+        "button_label": "Find it"
+      }
+    },
+    "inventory-grid": {
+      "variant": "list"
+    },
+    "home-inventory": {
+      "fields": {
+        "heading": "Just in"
+      }
+    },
+    "vehicle-card": {
+      "fields": {
+        "no_price_label": "Ask for today's price",
+        "details_label": "Full specs"
+      }
+    },
+    "vehicle-gallery": {
+      "variant": "stacked"
+    },
+    "spec-table": {
+      "variant": "tiles",
+      "fields": {
+        "heading": "The numbers"
+      }
+    },
+    "cta-banner": {
+      "variant": "card",
+      "fields": {
+        "heading": "Fleet buyer?",
+        "text": "We supply local trades and contractors. Ask about volume pricing.",
+        "button_label": "Talk to fleet sales"
+      }
+    },
+    "testimonials": {
+      "variant": "spotlight",
+      "fields": {
+        "heading": "From the job site",
+        "quotes": [
+          { "quote": "Bought three vans in one afternoon. Paperwork was done before lunch.", "author": "Riley, plumbing contractor" }
+        ]
+      }
+    },
+    "dealer-info": {
+      "variant": "inline",
+      "fields": {
+        "heading": "Yard hours",
+        "hours_saturday": "8:00 am to 2:00 pm"
+      }
+    },
+    "about-story": {
+      "variant": "highlight",
+      "fields": {
+        "heading": "Truck people, since day one",
+        "stat_value": "4,000+",
+        "stat_label": "work vehicles sold"
+      }
+    },
+    "site-footer": {
+      "variant": "simple"
+    }
+  }
+}

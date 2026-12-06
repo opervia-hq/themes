@@ -1,0 +1,67 @@
+{
+  "inventory": [
+    {
+      "slug": "2023-example-extremely-long-name",
+      "year": 2023,
+      "make": "Example Automotive Manufacturing Company International",
+      "model": "Grand Touring Super Long Wheelbase Executive Limited Edition",
+      "trim": "Platinum Reserve All-Wheel-Drive Hybrid Performance Package With Extended Range",
+      "price": 0,
+      "mileage": 0,
+      "description": "AAAAAAAAAAAAAAAAAAAA very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going very long description that keeps going ",
+      "features": [
+        "Feature with a really long name that wraps across several lines of the page without breaking anything at all, hopefully"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-silver-1.svg"
+        }
+      ]
+    },
+    {
+      "slug": "no-price-no-photos",
+      "year": 2019,
+      "make": "Example",
+      "model": "Basic",
+      "photos": []
+    },
+    {
+      "slug": "string-numbers",
+      "year": "2018",
+      "make": "Example",
+      "model": "Strings",
+      "price": "15990",
+      "mileage": "45000",
+      "photos": null,
+      "features": []
+    },
+    {
+      "slug": "hostile-values",
+      "year": 2022,
+      "make": "<script>alert(1)</script>",
+      "model": "Model \"quoted\" & <b>bold</b>",
+      "price": -5,
+      "mileage": null,
+      "exterior_color": "\" onmouseover=\"alert(1)",
+      "description": "<img src=x onerror=alert(1)>",
+      "photos": [
+        {
+          "url": "javascript:alert(1)",
+          "alt": "\"><script>x</script>",
+          "width": "800\" onload=\"x",
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "only-slug"
+    },
+    {
+      "year": 2021,
+      "make": "Example",
+      "model": "No Slug",
+      "price": 9900,
+      "photos": []
+    }
+  ]
+}

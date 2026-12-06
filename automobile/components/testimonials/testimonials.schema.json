@@ -1,0 +1,20 @@
+{
+  "name": "testimonials",
+  "variants": ["grid", "spotlight"],
+  "fields": {
+    "heading": { "type": "text", "maxLength": 50, "default": "What our customers say" },
+    "quotes": {
+      "type": "list",
+      "maxItems": 6,
+      "item": {
+        "quote": { "type": "text", "maxLength": 280 },
+        "author": { "type": "text", "maxLength": 50 }
+      },
+      "default": [
+        { "quote": "No pressure, no surprises. The price on the website was the price I paid.", "author": "Sam, first-time buyer" },
+        { "quote": "They found exactly the truck I wanted and had it ready the same week.", "author": "Jordan, contractor" },
+        { "quote": "Straight answers about the car's history. I'd buy here again.", "author": "Alex, returning customer" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "brand": {
+    "logo": {
+      "url": "/assets/samples/example-motors.svg",
+      "alt": "Example Motors",
+      "width": 200,
+      "height": 48
+    },
+    "name": "Example Motors",
+    "tagline": "Honest prices on quality used cars",
+    "phone": "+1 555 0100",
+    "address": "100 Example Road, Sampletown, EX 00000"
+  },
+  "sections": {
+    "site-header": {
+      "variant": "classic"
+    },
+    "site-footer": {
+      "variant": "columns"
+    }
+  }
+}

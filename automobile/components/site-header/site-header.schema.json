@@ -1,0 +1,20 @@
+{
+  "name": "site-header",
+  "variants": ["classic", "centered", "topbar"],
+  "fields": {
+    "show_phone": { "type": "boolean", "default": true },
+    "nav": {
+      "type": "list",
+      "maxItems": 8,
+      "item": {
+        "label": { "type": "text", "maxLength": 24 },
+        "link": { "type": "link" }
+      },
+      "default": [
+        { "label": "Inventory", "link": "/listing" },
+        { "label": "About", "link": "/about" },
+        { "label": "Contact", "link": "/contact" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "inventory": [
+    {
+      "slug": "2024-example-trailblazer-xl",
+      "year": 2024,
+      "make": "Example",
+      "model": "Trailblazer",
+      "trim": "XL AWD",
+      "condition": "Used",
+      "body": "SUV",
+      "price": 32990,
+      "mileage": 12450,
+      "exterior_color": "Deep Blue",
+      "interior_color": "Black",
+      "engine": "2.0L 4-cylinder turbo",
+      "transmission": "8-speed automatic",
+      "drivetrain": "AWD",
+      "fuel": "Gasoline",
+      "vin": "1EXMP00000A000001",
+      "stock": "A1001",
+      "description": "One-owner SUV with a clean history report, heated seats and a power liftgate. Serviced on schedule since new.",
+      "features": [
+        "Heated front seats",
+        "Power liftgate",
+        "Apple CarPlay and Android Auto",
+        "Blind-spot monitoring",
+        "Adaptive cruise control"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/suv-blue-1.svg",
+          "alt": "Blue SUV, side view",
+          "width": 800,
+          "height": 500
+        },
+        {
+          "url": "/assets/samples/vehicles/suv-blue-2.svg",
+          "alt": "Blue SUV in warm light",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    }
+  ]
+}

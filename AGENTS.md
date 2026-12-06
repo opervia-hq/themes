@@ -23,7 +23,7 @@ The **format specification** is `../theme-kit/spec/theme-format.md`. It is the o
 4. **No JavaScript** unless the spec allows it. Themes are server-rendered HTML + CSS.
 5. **CSS uses token variables only** for brand-dependent values (`var(--color-primary)`), never hard-coded brand colours or fonts.
 6. **Every theme passes** `opervia-theme validate <theme>` with zero problems and renders every layout with its sample data.
-7. **One theme slice at a time.** Stop after each slice and suggest a conventional commit message (`feat(dealer):`, `fix(realty):`); the human commits (§0).
+7. **One theme slice at a time.** Stop after each slice and suggest a conventional commit message (`feat(automobile):`, `fix(realty):`); the human commits (§0).
 
 ## 3. Layout of this repository
 
@@ -48,7 +48,7 @@ themes/
 
 | # | Theme | Purpose | Layouts |
 |---|---|---|---|
-| 1 | `dealer` | Automotive inventory site | `home`, `listing` (list of vehicles), `vehicle` (record), `about`, `contact` |
+| 1 | `automobile` | Automotive inventory site | `home`, `listing` (list of vehicles), `vehicle` (record), `about`, `contact` |
 | 2 | `realty` | Real-estate listings, proves the format is not automotive-only | `home`, `listing`, `property` (record), `agent`, `contact` |
 | 3 | `minimal` | Smallest useful theme; teaching reference, heavily commented | `home`, `page` |
 
@@ -64,8 +64,8 @@ Do not start theme N+1 until theme N meets §6.
 **Proving variety (the point of the product)**
 - Provide **3 sample brands** in `dev/sites/` that use the same theme and look clearly distinct through tokens, variants and fields only. Screenshot-level difference, zero markup changes.
 
-**Components** (dealer example; realty mirrors them)
-- `header`, `hero`, `search-panel`, `vehicle-card`, `vehicle-gallery`, `spec-table`, `cta-banner`, `testimonials`, `dealer-info`, `footer`.
+**Components** (automobile example; realty mirrors them)
+- `site-header`, `hero`, `search-panel`, `inventory-grid` (cards via the `vehicle-card` snippet), `vehicle-gallery`, `spec-table`, `cta-banner`, `testimonials`, `dealer-info`, `about-story`, `site-footer`.
 - Fields have sensible `default`s so a site renders well before a brand team touches it, and `maxLength` where layout breaks on long text.
 
 **Data robustness** (sample data must include these cases)

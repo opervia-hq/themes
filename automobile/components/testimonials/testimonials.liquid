@@ -1,0 +1,16 @@
+{%- if variant == "spotlight" -%}{%- assign count = 1 -%}{%- else -%}{%- assign count = 6 -%}{%- endif -%}
+<section class="testimonials testimonials--{{ variant }}" aria-labelledby="testimonials-heading">
+  <div class="container">
+    <h2 id="testimonials-heading">{{ fields.heading | default: "What our customers say" }}</h2>
+    <div class="testimonials__list">
+      {%- for item in fields.quotes limit: count -%}
+        {%- if item.quote != blank %}
+        <figure class="testimonial">
+          <blockquote><p>{{ item.quote }}</p></blockquote>
+          {%- if item.author != blank %}<figcaption>{{ item.author }}</figcaption>{% endif %}
+        </figure>
+        {%- endif -%}
+      {%- endfor %}
+    </div>
+  </div>
+</section>

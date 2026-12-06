@@ -1,0 +1,898 @@
+{
+  "inventory": [
+    {
+      "slug": "2016-example-trailblazer-001",
+      "year": 2016,
+      "make": "Example",
+      "model": "Trailblazer",
+      "body": "SUV",
+      "condition": "Used",
+      "price": 28500,
+      "mileage": 24000,
+      "exterior_color": "Black",
+      "photos": []
+    },
+    {
+      "slug": "2017-example-meridian-002",
+      "year": 2017,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "Used",
+      "price": 45300,
+      "mileage": 11000,
+      "exterior_color": "Blue",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-silver-1.svg",
+          "alt": "2017 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2018-example-pip-003",
+      "year": 2018,
+      "make": "Example",
+      "model": "Pip",
+      "body": "Hatchback",
+      "condition": "Used",
+      "price": 39400,
+      "mileage": 17000,
+      "exterior_color": "Red",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/hatch-red-1.svg",
+          "alt": "2018 Example Pip",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2019-example-haulmaster-004",
+      "year": 2019,
+      "make": "Example",
+      "model": "Haulmaster",
+      "body": "Truck",
+      "condition": "Used",
+      "price": 41800,
+      "mileage": 12000,
+      "exterior_color": "White",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/truck-black-1.svg",
+          "alt": "2019 Example Haulmaster",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2020-example-meridian-005",
+      "year": 2020,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "Used",
+      "price": 22900,
+      "mileage": 9000,
+      "exterior_color": "Blue",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-white-1.svg",
+          "alt": "2020 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2021-example-trailblazer-006",
+      "year": 2021,
+      "make": "Example",
+      "model": "Trailblazer",
+      "body": "SUV",
+      "condition": "Used",
+      "price": 34200,
+      "mileage": 58000,
+      "exterior_color": "Blue",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/suv-blue-1.svg",
+          "alt": "2021 Example Trailblazer",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2022-example-meridian-007",
+      "year": 2022,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "Used",
+      "price": 24300,
+      "mileage": 16000,
+      "exterior_color": "White",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-silver-1.svg",
+          "alt": "2022 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2023-example-pip-008",
+      "year": 2023,
+      "make": "Example",
+      "model": "Pip",
+      "body": "Hatchback",
+      "condition": "Used",
+      "price": 33700,
+      "mileage": 12000,
+      "exterior_color": "White",
+      "photos": []
+    },
+    {
+      "slug": "2024-example-haulmaster-009",
+      "year": 2024,
+      "make": "Example",
+      "model": "Haulmaster",
+      "body": "Truck",
+      "condition": "Used",
+      "price": 18300,
+      "mileage": 33000,
+      "exterior_color": "White",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/truck-black-1.svg",
+          "alt": "2024 Example Haulmaster",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2025-example-meridian-010",
+      "year": 2025,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "New",
+      "price": 15100,
+      "mileage": 0,
+      "exterior_color": "White",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-white-1.svg",
+          "alt": "2025 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2016-example-trailblazer-011",
+      "year": 2016,
+      "make": "Example",
+      "model": "Trailblazer",
+      "body": "SUV",
+      "condition": "Used",
+      "price": 41900,
+      "mileage": 55000,
+      "exterior_color": "Blue",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/suv-blue-1.svg",
+          "alt": "2016 Example Trailblazer",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2017-example-meridian-012",
+      "year": 2017,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "Used",
+      "price": 23300,
+      "mileage": 10000,
+      "exterior_color": "White",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-silver-1.svg",
+          "alt": "2017 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2018-example-pip-013",
+      "year": 2018,
+      "make": "Example",
+      "model": "Pip",
+      "body": "Hatchback",
+      "condition": "Used",
+      "price": 18800,
+      "mileage": 42000,
+      "exterior_color": "Black",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/hatch-red-1.svg",
+          "alt": "2018 Example Pip",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2019-example-haulmaster-014",
+      "year": 2019,
+      "make": "Example",
+      "model": "Haulmaster",
+      "body": "Truck",
+      "condition": "Used",
+      "price": 19300,
+      "mileage": 74000,
+      "exterior_color": "Blue",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/truck-black-1.svg",
+          "alt": "2019 Example Haulmaster",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2020-example-meridian-015",
+      "year": 2020,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "Used",
+      "price": 41200,
+      "mileage": 44000,
+      "exterior_color": "White",
+      "photos": []
+    },
+    {
+      "slug": "2021-example-trailblazer-016",
+      "year": 2021,
+      "make": "Example",
+      "model": "Trailblazer",
+      "body": "SUV",
+      "condition": "Used",
+      "price": 46900,
+      "mileage": 28000,
+      "exterior_color": "Blue",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/suv-blue-1.svg",
+          "alt": "2021 Example Trailblazer",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2022-example-meridian-017",
+      "year": 2022,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "Used",
+      "price": 41700,
+      "mileage": 78000,
+      "exterior_color": "Silver",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-silver-1.svg",
+          "alt": "2022 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2023-example-pip-018",
+      "year": 2023,
+      "make": "Example",
+      "model": "Pip",
+      "body": "Hatchback",
+      "condition": "Used",
+      "price": 31000,
+      "mileage": 17000,
+      "exterior_color": "White",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/hatch-red-1.svg",
+          "alt": "2023 Example Pip",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2024-example-haulmaster-019",
+      "year": 2024,
+      "make": "Example",
+      "model": "Haulmaster",
+      "body": "Truck",
+      "condition": "Used",
+      "price": 48400,
+      "mileage": 13000,
+      "exterior_color": "White",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/truck-black-1.svg",
+          "alt": "2024 Example Haulmaster",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2025-example-meridian-020",
+      "year": 2025,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "New",
+      "price": 15000,
+      "mileage": 0,
+      "exterior_color": "White",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-white-1.svg",
+          "alt": "2025 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2016-example-trailblazer-021",
+      "year": 2016,
+      "make": "Example",
+      "model": "Trailblazer",
+      "body": "SUV",
+      "condition": "Used",
+      "price": 22500,
+      "mileage": 68000,
+      "exterior_color": "White",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/suv-blue-1.svg",
+          "alt": "2016 Example Trailblazer",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2017-example-meridian-022",
+      "year": 2017,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "Used",
+      "price": 33800,
+      "mileage": 104000,
+      "exterior_color": "Red",
+      "photos": []
+    },
+    {
+      "slug": "2018-example-pip-023",
+      "year": 2018,
+      "make": "Example",
+      "model": "Pip",
+      "body": "Hatchback",
+      "condition": "Used",
+      "price": 35800,
+      "mileage": 79000,
+      "exterior_color": "Black",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/hatch-red-1.svg",
+          "alt": "2018 Example Pip",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2019-example-haulmaster-024",
+      "year": 2019,
+      "make": "Example",
+      "model": "Haulmaster",
+      "body": "Truck",
+      "condition": "Used",
+      "price": 30500,
+      "mileage": 43000,
+      "exterior_color": "Silver",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/truck-black-1.svg",
+          "alt": "2019 Example Haulmaster",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2020-example-meridian-025",
+      "year": 2020,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "Used",
+      "price": 21200,
+      "mileage": 94000,
+      "exterior_color": "Silver",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-white-1.svg",
+          "alt": "2020 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2021-example-trailblazer-026",
+      "year": 2021,
+      "make": "Example",
+      "model": "Trailblazer",
+      "body": "SUV",
+      "condition": "Used",
+      "price": 16100,
+      "mileage": 78000,
+      "exterior_color": "Red",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/suv-blue-1.svg",
+          "alt": "2021 Example Trailblazer",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2022-example-meridian-027",
+      "year": 2022,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "Used",
+      "price": 38800,
+      "mileage": 68000,
+      "exterior_color": "Red",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-silver-1.svg",
+          "alt": "2022 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2023-example-pip-028",
+      "year": 2023,
+      "make": "Example",
+      "model": "Pip",
+      "body": "Hatchback",
+      "condition": "Used",
+      "price": 49300,
+      "mileage": 62000,
+      "exterior_color": "Red",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/hatch-red-1.svg",
+          "alt": "2023 Example Pip",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2024-example-haulmaster-029",
+      "year": 2024,
+      "make": "Example",
+      "model": "Haulmaster",
+      "body": "Truck",
+      "condition": "Used",
+      "price": 43100,
+      "mileage": 14000,
+      "exterior_color": "Blue",
+      "photos": []
+    },
+    {
+      "slug": "2025-example-meridian-030",
+      "year": 2025,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "New",
+      "price": 38200,
+      "mileage": 0,
+      "exterior_color": "Black",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-white-1.svg",
+          "alt": "2025 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2016-example-trailblazer-031",
+      "year": 2016,
+      "make": "Example",
+      "model": "Trailblazer",
+      "body": "SUV",
+      "condition": "Used",
+      "price": 20400,
+      "mileage": 101000,
+      "exterior_color": "Red",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/suv-blue-1.svg",
+          "alt": "2016 Example Trailblazer",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2017-example-meridian-032",
+      "year": 2017,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "Used",
+      "price": 19700,
+      "mileage": 67000,
+      "exterior_color": "Black",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-silver-1.svg",
+          "alt": "2017 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2018-example-pip-033",
+      "year": 2018,
+      "make": "Example",
+      "model": "Pip",
+      "body": "Hatchback",
+      "condition": "Used",
+      "price": 14000,
+      "mileage": 90000,
+      "exterior_color": "Blue",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/hatch-red-1.svg",
+          "alt": "2018 Example Pip",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2019-example-haulmaster-034",
+      "year": 2019,
+      "make": "Example",
+      "model": "Haulmaster",
+      "body": "Truck",
+      "condition": "Used",
+      "price": 51100,
+      "mileage": 76000,
+      "exterior_color": "White",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/truck-black-1.svg",
+          "alt": "2019 Example Haulmaster",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2020-example-meridian-035",
+      "year": 2020,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "Used",
+      "price": 28000,
+      "mileage": 48000,
+      "exterior_color": "Red",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-white-1.svg",
+          "alt": "2020 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2021-example-trailblazer-036",
+      "year": 2021,
+      "make": "Example",
+      "model": "Trailblazer",
+      "body": "SUV",
+      "condition": "Used",
+      "price": 42400,
+      "mileage": 68000,
+      "exterior_color": "White",
+      "photos": []
+    },
+    {
+      "slug": "2022-example-meridian-037",
+      "year": 2022,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "Used",
+      "price": 35300,
+      "mileage": 13000,
+      "exterior_color": "Blue",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-silver-1.svg",
+          "alt": "2022 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2023-example-pip-038",
+      "year": 2023,
+      "make": "Example",
+      "model": "Pip",
+      "body": "Hatchback",
+      "condition": "Used",
+      "price": 25800,
+      "mileage": 65000,
+      "exterior_color": "Blue",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/hatch-red-1.svg",
+          "alt": "2023 Example Pip",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2024-example-haulmaster-039",
+      "year": 2024,
+      "make": "Example",
+      "model": "Haulmaster",
+      "body": "Truck",
+      "condition": "Used",
+      "price": 15100,
+      "mileage": 98000,
+      "exterior_color": "Red",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/truck-black-1.svg",
+          "alt": "2024 Example Haulmaster",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2025-example-meridian-040",
+      "year": 2025,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "New",
+      "price": 45100,
+      "mileage": 0,
+      "exterior_color": "White",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-white-1.svg",
+          "alt": "2025 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2016-example-trailblazer-041",
+      "year": 2016,
+      "make": "Example",
+      "model": "Trailblazer",
+      "body": "SUV",
+      "condition": "Used",
+      "price": 46800,
+      "mileage": 110000,
+      "exterior_color": "Black",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/suv-blue-1.svg",
+          "alt": "2016 Example Trailblazer",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2017-example-meridian-042",
+      "year": 2017,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "Used",
+      "price": 26500,
+      "mileage": 96000,
+      "exterior_color": "Black",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-silver-1.svg",
+          "alt": "2017 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2018-example-pip-043",
+      "year": 2018,
+      "make": "Example",
+      "model": "Pip",
+      "body": "Hatchback",
+      "condition": "Used",
+      "price": 46200,
+      "mileage": 49000,
+      "exterior_color": "Blue",
+      "photos": []
+    },
+    {
+      "slug": "2019-example-haulmaster-044",
+      "year": 2019,
+      "make": "Example",
+      "model": "Haulmaster",
+      "body": "Truck",
+      "condition": "Used",
+      "price": 35600,
+      "mileage": 50000,
+      "exterior_color": "Silver",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/truck-black-1.svg",
+          "alt": "2019 Example Haulmaster",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2020-example-meridian-045",
+      "year": 2020,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "Used",
+      "price": 43200,
+      "mileage": 19000,
+      "exterior_color": "Black",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-white-1.svg",
+          "alt": "2020 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2021-example-trailblazer-046",
+      "year": 2021,
+      "make": "Example",
+      "model": "Trailblazer",
+      "body": "SUV",
+      "condition": "Used",
+      "price": 15000,
+      "mileage": 32000,
+      "exterior_color": "Red",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/suv-blue-1.svg",
+          "alt": "2021 Example Trailblazer",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2022-example-meridian-047",
+      "year": 2022,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "Used",
+      "price": 18600,
+      "mileage": 99000,
+      "exterior_color": "Silver",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/sedan-silver-1.svg",
+          "alt": "2022 Example Meridian",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2023-example-pip-048",
+      "year": 2023,
+      "make": "Example",
+      "model": "Pip",
+      "body": "Hatchback",
+      "condition": "Used",
+      "price": 32300,
+      "mileage": 55000,
+      "exterior_color": "Black",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/hatch-red-1.svg",
+          "alt": "2023 Example Pip",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2024-example-haulmaster-049",
+      "year": 2024,
+      "make": "Example",
+      "model": "Haulmaster",
+      "body": "Truck",
+      "condition": "Used",
+      "price": 16100,
+      "mileage": 26000,
+      "exterior_color": "Black",
+      "photos": [
+        {
+          "url": "/assets/samples/vehicles/truck-black-1.svg",
+          "alt": "2024 Example Haulmaster",
+          "width": 800,
+          "height": 500
+        }
+      ]
+    },
+    {
+      "slug": "2025-example-meridian-050",
+      "year": 2025,
+      "make": "Example",
+      "model": "Meridian",
+      "body": "Sedan",
+      "condition": "New",
+      "price": 32500,
+      "mileage": 0,
+      "exterior_color": "White",
+      "photos": []
+    }
+  ]
+}

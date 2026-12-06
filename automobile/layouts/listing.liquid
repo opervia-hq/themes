@@ -1,0 +1,19 @@
+---
+{ "data": { "source": "inventory", "mode": "list", "pageSize": 48 } }
+---
+<!doctype html>
+<html lang="en">
+{% render "head", title: "Inventory", description: "Browse every vehicle currently for sale.", canonical: "/listing" %}
+<body class="density-{{ site.tokens.density }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% section "site-header" %}
+  <main id="main" class="container page">
+    <h1>Inventory</h1>
+    {%- if records.size > 0 %}
+    <p class="page__lead">{{ records.size }} {% if records.size == 1 %}vehicle{% else %}vehicles{% endif %} available</p>
+    {%- endif %}
+    {% section "inventory-grid" %}
+  </main>
+  {% section "site-footer" %}
+</body>
+</html>

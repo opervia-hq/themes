@@ -1,0 +1,8 @@
+{
+  "name": "inventory-grid",
+  "variants": ["grid", "list"],
+  "fields": {
+    "heading":    { "type": "text", "maxLength": 60 },
+    "empty_text": { "type": "text", "maxLength": 160, "default": "No vehicles are listed right now. Please check back soon or give us a call." }
+  }
+}

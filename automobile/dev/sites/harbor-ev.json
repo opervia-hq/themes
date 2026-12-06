@@ -27,10 +27,12 @@
       "variant": "centered",
       "fields": {
         "show_phone": false,
-        "nav_3_label": "Charging guide",
-        "nav_3_link": "/about",
-        "nav_4_label": "Contact",
-        "nav_4_link": "/contact"
+        "nav": [
+          { "label": "Inventory", "link": "/listing" },
+          { "label": "About", "link": "/about" },
+          { "label": "Charging guide", "link": "/about" },
+          { "label": "Contact", "link": "/contact" }
+        ]
       }
     },
     "hero": {
@@ -49,7 +51,10 @@
       }
     },
     "inventory-grid": {
-      "variant": "grid",
+      "variant": "grid"
+    },
+    "vehicle-card": {
+      "variant": "inset",
       "fields": {
         "show_condition": false
       }
@@ -88,7 +93,7 @@
       "variant": "prose",
       "fields": {
         "heading": "Why Harbor Electric",
-        "paragraph_3": "We only sell electric and hybrid vehicles, so every question about charging, batteries or range is one we've answered before."
+        "body": "We are an independent dealership that believes buying a car should be simple. Every vehicle we sell is **inspected, priced fairly and described honestly**.\n\nOur team has helped thousands of local drivers find cars, trucks and SUVs that fit their lives and their budgets.\n\nWe only sell *electric and hybrid* vehicles, so every question about charging, batteries or range is one we've answered before. Read about [what we check](/about) on every battery."
       }
     },
     "site-footer": {

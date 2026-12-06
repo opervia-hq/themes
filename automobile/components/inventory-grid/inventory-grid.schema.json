@@ -2,10 +2,7 @@
   "name": "inventory-grid",
   "variants": ["grid", "list"],
   "fields": {
-    "show_mileage":   { "type": "boolean", "default": true },
-    "show_condition": { "type": "boolean", "default": true },
-    "no_price_label": { "type": "text", "maxLength": 30, "default": "Call for price" },
-    "details_label":  { "type": "text", "maxLength": 30, "default": "View details" },
-    "empty_text":     { "type": "text", "maxLength": 160, "default": "No vehicles are listed right now. Please check back soon or give us a call." }
+    "heading":    { "type": "text", "maxLength": 60 },
+    "empty_text": { "type": "text", "maxLength": 160, "default": "No vehicles are listed right now. Please check back soon or give us a call." }
   }
 }

@@ -2,14 +2,19 @@
   "name": "site-header",
   "variants": ["classic", "centered", "topbar"],
   "fields": {
-    "show_phone":  { "type": "boolean", "default": true },
-    "nav_1_label": { "type": "text", "maxLength": 24, "default": "Inventory" },
-    "nav_1_link":  { "type": "link", "default": "/listing" },
-    "nav_2_label": { "type": "text", "maxLength": 24, "default": "About" },
-    "nav_2_link":  { "type": "link", "default": "/about" },
-    "nav_3_label": { "type": "text", "maxLength": 24, "default": "Contact" },
-    "nav_3_link":  { "type": "link", "default": "/contact" },
-    "nav_4_label": { "type": "text", "maxLength": 24 },
-    "nav_4_link":  { "type": "link" }
+    "show_phone": { "type": "boolean", "default": true },
+    "nav": {
+      "type": "list",
+      "maxItems": 8,
+      "item": {
+        "label": { "type": "text", "maxLength": 24 },
+        "link": { "type": "link" }
+      },
+      "default": [
+        { "label": "Inventory", "link": "/listing" },
+        { "label": "About", "link": "/about" },
+        { "label": "Contact", "link": "/contact" }
+      ]
+    }
   }
 }

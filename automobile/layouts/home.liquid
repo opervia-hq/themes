@@ -10,9 +10,8 @@
   <main id="main">
     {% section "hero" %}
     {% section "search-panel" %}
-    <section class="container block" aria-labelledby="latest-heading">
-      <h2 id="latest-heading">Latest arrivals</h2>
-      {% section "inventory-grid" %}
+    <section class="container block">
+      {% section "inventory-grid", id: "home-inventory" %}
       {%- if records.size > 0 %}<p><a class="button button--secondary" href="/listing">See all inventory</a></p>{% endif %}
     </section>
     {% section "cta-banner" %}

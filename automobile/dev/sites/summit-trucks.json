@@ -44,7 +44,14 @@
       }
     },
     "inventory-grid": {
-      "variant": "list",
+      "variant": "list"
+    },
+    "home-inventory": {
+      "fields": {
+        "heading": "Just in"
+      }
+    },
+    "vehicle-card": {
       "fields": {
         "no_price_label": "Ask for today's price",
         "details_label": "Full specs"
@@ -71,8 +78,9 @@
       "variant": "spotlight",
       "fields": {
         "heading": "From the job site",
-        "quote_1": "Bought three vans in one afternoon. Paperwork was done before lunch.",
-        "author_1": "Riley, plumbing contractor"
+        "quotes": [
+          { "quote": "Bought three vans in one afternoon. Paperwork was done before lunch.", "author": "Riley, plumbing contractor" }
+        ]
       }
     },
     "dealer-info": {

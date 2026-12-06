@@ -5,8 +5,10 @@
   {%- if description != blank -%}
   <meta name="description" content="{{ description | strip_newlines | truncate: 160 }}">
   {%- endif -%}
-  {%- if canonical != blank -%}
-  <link rel="canonical" href="{{ canonical | safe_url }}">
+  {%- assign canonical_url = canonical | absolute_url -%}
+  {%- if canonical_url != blank -%}
+  <link rel="canonical" href="{{ canonical_url }}">
+  <meta property="og:url" content="{{ canonical_url }}">
   {%- endif -%}
   {%- theme_styles -%}
 </head>

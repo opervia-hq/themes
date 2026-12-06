@@ -17,12 +17,9 @@
     </a>
     <nav class="site-header__nav" aria-label="Main">
       <ul>
-        {%- for i in (1..4) -%}
-          {%- assign label_key = "nav_" | append: i | append: "_label" -%}
-          {%- assign link_key = "nav_" | append: i | append: "_link" -%}
-          {%- assign label = fields[label_key] -%}
-          {%- assign link = fields[link_key] | safe_url -%}
-          {%- if label != blank and link != blank -%}<li><a href="{{ link | safe_url }}">{{ label }}</a></li>{%- endif -%}
+        {%- for item in fields.nav -%}
+          {%- assign link = item.link | safe_url -%}
+          {%- if item.label != blank and link != blank -%}<li><a href="{{ link }}">{{ item.label }}</a></li>{%- endif -%}
         {%- endfor -%}
       </ul>
     </nav>

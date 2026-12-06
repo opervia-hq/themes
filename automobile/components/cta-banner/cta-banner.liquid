@@ -5,6 +5,6 @@
       <h2 id="cta-heading">{{ fields.heading | default: "Get in touch" }}</h2>
       {%- if fields.text != blank %}<p>{{ fields.text }}</p>{% endif %}
     </div>
-    {%- if fields.button_label != blank and link != blank %}<a class="button" href="{{ fields.button_link | safe_url }}">{{ fields.button_label }}</a>{% endif %}
+    {%- if fields.button_label != blank and link != blank %}<a class="button" href="{{ link }}">{{ fields.button_label }}</a>{% endif %}
   </div>
 </section>

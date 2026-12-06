@@ -1,4 +1,3 @@
-{%- assign legal_link = fields.legal_link | safe_url -%}
 <footer class="site-footer site-footer--{{ variant }}">
   <div class="container site-footer__inner">
     {%- if variant == "columns" -%}
@@ -15,7 +14,10 @@
     {%- endif -%}
     <p class="site-footer__legal">
       <span>&copy; {{ site.brand.name | default: "Vehicles" }}. {{ fields.copyright }}</span>
-      {%- if fields.legal_label != blank and legal_link != blank -%}<a href="{{ legal_link | safe_url }}">{{ fields.legal_label }}</a>{%- endif -%}
+      {%- for item in fields.links -%}
+        {%- assign link = item.link | safe_url -%}
+        {%- if item.label != blank and link != blank -%}<a href="{{ link }}">{{ item.label }}</a>{%- endif -%}
+      {%- endfor -%}
     </p>
   </div>
 </footer>

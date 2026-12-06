@@ -8,8 +8,8 @@
     "color.text":       { "type": "color",  "default": "#1B1F24" },
     "color.background": { "type": "color",  "default": "#FFFFFF" },
     "color.surface":    { "type": "color",  "default": "#F3F5F8" },
-    "font.heading":     { "type": "font",   "options": ["Inter", "Montserrat", "Oswald", "Merriweather", "Lora", "Work Sans"], "default": "Montserrat" },
-    "font.body":        { "type": "font",   "options": ["Inter", "Open Sans", "Work Sans", "Merriweather", "Lora"], "default": "Inter" },
+    "font.heading":     { "type": "font",   "options": ["Inter", "Montserrat", "Oswald", { "name": "Merriweather", "fallback": "serif" }, { "name": "Lora", "fallback": "serif" }, "Work Sans"], "default": "Montserrat" },
+    "font.body":        { "type": "font",   "options": ["Inter", "Open Sans", "Work Sans", { "name": "Merriweather", "fallback": "serif" }, { "name": "Lora", "fallback": "serif" }], "default": "Inter" },
     "radius":           { "type": "length", "default": "6px" },
     "density":          { "type": "choice", "options": ["compact", "comfortable", "spacious"], "default": "comfortable" }
   },
@@ -19,6 +19,9 @@
     "tagline": { "type": "text", "maxLength": 90 },
     "phone":   { "type": "text", "maxLength": 30 },
     "address": { "type": "text", "maxLength": 160 }
+  },
+  "defaults": {
+    "home-inventory": { "fields": { "heading": "Latest arrivals" } }
   },
   "guardrails": { "contrast": "AA" }
 }

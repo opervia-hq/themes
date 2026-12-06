@@ -7,7 +7,7 @@
       <strong>{{ site.brand.name | default: "Our showroom" }}</strong>
       {%- if site.brand.address != blank %}<span>{{ site.brand.address }}</span>{% endif %}
       {%- if site.brand.phone != blank %}<a href="tel:{{ site.brand.phone | remove: " " }}">{{ site.brand.phone }}</a>{% endif %}
-      {%- if directions != blank %}<a href="{{ fields.directions_link | safe_url }}">Get directions</a>{% endif %}
+      {%- if directions != blank %}<a href="{{ directions }}">Get directions</a>{% endif %}
     </address>
     {%- endif %}
     {%- if fields.hours_weekdays != blank or fields.hours_saturday != blank or fields.hours_sunday != blank %}

@@ -1,9 +1,7 @@
 <section class="about about--{{ variant }}">
   <h1>{{ fields.heading | default: "About us" }}</h1>
   <div class="about__body">
-    <div class="about__text">
-      {%- for i in (1..3) -%}{%- assign key = "paragraph_" | append: i -%}{%- if fields[key] != blank %}<p>{{ fields[key] }}</p>{% endif -%}{%- endfor %}
-    </div>
+    <div class="about__text">{{ fields.body }}</div>
     {%- if variant == "highlight" and fields.stat_value != blank %}
     <p class="about__stat"><strong>{{ fields.stat_value }}</strong> <span>{{ fields.stat_label }}</span></p>
     {%- endif %}

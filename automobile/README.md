@@ -7,7 +7,7 @@ One set of templates; brand teams change the look through tokens, variants and f
 
 | Layout | Type | Shows |
 |---|---|---|
-| `home` | list, 6 records | hero, search panel, latest arrivals, CTA banner, testimonials |
+| `home` | list, 6 records | hero, search panel, latest arrivals (`inventory-grid` placed as `home-inventory`), CTA banner, testimonials |
 | `listing` | list, 48 records | inventory count and grid, empty state |
 | `vehicle` | record by `slug` | gallery, price, actions, description, features, specifications |
 | `about` | no data | about story, testimonials, dealer info, CTA banner |
@@ -27,12 +27,13 @@ A price of 0, missing, negative or not a number shows the "no price" label. Phot
 | `color.text` | color | `#1B1F24` | body text, dark footer, overlay hero |
 | `color.background` | color | `#FFFFFF` | page background, text on primary |
 | `color.surface` | color | `#F3F5F8` | cards, panels, hero background |
-| `font.heading` | font | `Montserrat` | options: Inter, Montserrat, Oswald, Merriweather, Lora, Work Sans |
-| `font.body` | font | `Inter` | options: Inter, Open Sans, Work Sans, Merriweather, Lora |
+| `font.heading` | font | `Montserrat` | options: Inter, Montserrat, Oswald, Merriweather (serif), Lora (serif), Work Sans |
+| `font.body` | font | `Inter` | options: Inter, Open Sans, Work Sans, Merriweather (serif), Lora (serif) |
 | `radius` | length | `6px` | corners of buttons, cards and panels |
 | `density` | choice | `comfortable` | compact, comfortable, spacious: the spacing scale |
 
-Fonts are named, not loaded: the theme falls back to the system font when a font isn't installed.
+Fonts are named, not loaded yet: the theme ships no font files, so a font that isn't installed falls back to the option's
+generic family (`serif` for Merriweather and Lora, `sans-serif` for the rest).
 Each sample brand passes WCAG AA (4.5:1) for every colour pairing the theme uses; a new brand must be checked the same way,
 because the format accepts `guardrails.contrast` but doesn't enforce it yet.
 
@@ -44,19 +45,31 @@ because the format accepts `guardrails.contrast` but doesn't enforce it yet.
 
 | Component | Variants | Fields |
 |---|---|---|
-| `site-header` | classic, centered, topbar | `show_phone`, `nav_1…4_label`, `nav_1…4_link` |
-| `site-footer` | simple, columns | `show_contact`, `about_text`, `copyright`, `legal_label`, `legal_link` |
+| `site-header` | classic, centered, topbar | `show_phone`, `nav` (list of `label`, `link`; up to 8) |
+| `site-footer` | simple, columns | `show_contact`, `about_text`, `copyright`, `links` (list of `label`, `link`; up to 6) |
 | `hero` | split, overlay, minimal | `eyebrow`, `headline`, `subtext`, `cta_label`, `cta_link`, `secondary_label`, `secondary_link`, `image` |
 | `search-panel` | bar, card | `heading`, `button_label`, `show_price` |
-| `inventory-grid` | grid, list | `show_mileage`, `show_condition`, `no_price_label`, `details_label`, `empty_text` |
+| `inventory-grid` | grid, list | `heading`, `empty_text`. Places one `vehicle-card` per record. |
+| `vehicle-card` | standard, inset (details on a raised panel over the photo) | `show_mileage`, `show_condition`, `no_price_label`, `details_label`. Data arguments: `vehicle` (the record), `eager` (don't lazy-load the photo). |
 | `vehicle-gallery` | feature, stacked | `max_photos` |
 | `spec-table` | table, tiles | `heading`, `show_vin` |
 | `cta-banner` | band, card | `heading`, `text`, `button_label`, `button_link` |
-| `testimonials` | grid (3 quotes), spotlight (first quote) | `heading`, `quote_1…3`, `author_1…3` |
+| `testimonials` | grid (all quotes), spotlight (first quote) | `heading`, `quotes` (list of `quote`, `author`; up to 6) |
 | `dealer-info` | panel, inline | `heading`, `hours_weekdays`, `hours_saturday`, `hours_sunday`, `directions_link` |
-| `about-story` | prose, highlight | `heading`, `paragraph_1…3`, `stat_value`, `stat_label` |
+| `about-story` | prose, highlight | `heading`, `body` (rich text: paragraphs, bold, italic, links, lists), `stat_value`, `stat_label` |
 
-Snippets: `head`, `vehicle-card`, `vehicle-title`, `vehicle-price`.
+Snippets: `head`, `vehicle-title`, `vehicle-price`.
+
+### Section ids
+
+The home page places `inventory-grid` with the id `home-inventory`. `theme.json` gives that placement the heading
+"Latest arrivals"; the listing page's grid has none, because the page's `<h1>` says it. A site sets values for every grid
+under `sections.inventory-grid` and for the home one only under `sections.home-inventory` (Summit Trucks calls it "Just in").
+
+### Canonical links
+
+`head` writes the canonical link and `og:url` with `absolute_url`, so they are absolute when the host supplies the site's
+address (`opervia-theme render --url https://www.example.com`, or the `dev` server's own address) and relative otherwise.
 
 ## Sample brands and data
 
@@ -64,7 +77,7 @@ Snippets: `head`, `vehicle-card`, `vehicle-title`, `vehicle-price`.
 |---|---|
 | `dev/sites/example-motors.json` | Used-car lot: theme defaults, classic header, split hero, dark footer |
 | `dev/sites/summit-trucks.json` | Work trucks: red and yellow, Oswald, square corners, compact; top bar, overlay hero, list inventory, spec tiles |
-| `dev/sites/harbor-ev.json` | EV specialist: green, Lora, round corners, spacious; centered header, minimal hero, no condition badges |
+| `dev/sites/harbor-ev.json` | EV specialist: green, Lora, round corners, spacious; centered header with its own nav, minimal hero, inset cards without condition badges |
 | `dev/site.json` | Same as Example Motors |
 | `dev/data.json` | Six realistic vehicles, deliberately uneven |
 | `dev/data-empty.json`, `data-one.json`, `data-fifty.json` | 0, 1 and 50 records |
@@ -80,5 +93,5 @@ opervia-theme dev . --site dev/sites/summit-trucks.json --data dev/data.json
 
 ## Known limits
 
-Forms are static (the format has no endpoint), the listing doesn't filter, canonical links are relative, and navigation and
-testimonials use numbered slots. See `../docs/format-requests.md`.
+Forms are static (the format has no endpoint), the listing doesn't filter, the hero image default is a literal `/assets/` path,
+fonts aren't shipped, and colour contrast is checked by hand. See `../docs/format-requests.md`.

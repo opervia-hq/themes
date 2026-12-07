@@ -65,7 +65,7 @@ Do not start theme N+1 until theme N meets §6.
 - Provide **3 sample brands** in `dev/sites/` that use the same theme and look clearly distinct through tokens, variants and fields only. Screenshot-level difference, zero markup changes.
 
 **Components** (automobile example; realty mirrors them)
-- `site-header`, `hero`, `search-panel`, `inventory-grid` (cards via the `vehicle-card` snippet), `vehicle-gallery`, `spec-table`, `cta-banner`, `testimonials`, `dealer-info`, `about-story`, `site-footer`.
+- `site-header`, `hero`, `search-panel`, `inventory-grid` (places one `vehicle-card` per record), `vehicle-card` (a component with variants, given its record as a data argument), `vehicle-gallery`, `spec-table`, `cta-banner`, `testimonials`, `dealer-info`, `about-story`, `site-footer`.
 - Fields have sensible `default`s so a site renders well before a brand team touches it, and `maxLength` where layout breaks on long text.
 
 **Data robustness** (sample data must include these cases)

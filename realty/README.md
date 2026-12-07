@@ -3,8 +3,6 @@
 A real-estate theme for agencies that sell and let homes, built on the Opervia Theme Kit format v1 with no format changes.
 One set of templates; brand teams change the look through tokens, variants and fields only.
 
-> Work in progress: this README is completed with the theme's last slice.
-
 ## Layouts
 
 | Layout | Type | Shows |
@@ -100,6 +98,27 @@ listing, whose `<h1>` heads it. `search-panel` is placed as `listing-search` on 
 `amenities` is placed as `property-amenities` on property pages, with its own items (what every listing includes), while the home
 page's amenities describe the area. `agent-card` is placed as `property-agent` (inline, labelled "Your agent", no job title) and as
 `contact-agents` (portrait). `testimonials` is placed as `agent-testimonials` (spotlight, no heading) on agent pages.
+
+## Accessibility
+
+- Landmarks on every page: `header`, labelled `nav`s (main, footer, breadcrumb), `main`, `footer`, and a skip link to `#main`.
+- One `<h1>` per page (the hero headline, the page title, the property title or the agent's name) and no skipped heading levels:
+  `property-grid` gives its cards `<h3>` under its own heading and `<h2>` when it has none; `agent-card` takes a `level` argument.
+- Every form control has a `<label>`; the contact form's radio buttons are grouped in a `fieldset` with a `legend`, and required fields are marked.
+- Visible focus: a 3px outline in the primary colour, switched to the background colour on dark and primary bands. Cards with a
+  stretched link show the outline around the whole card.
+- Every image has `alt`: from the data, the field, or the record's title; the agent's portrait in a card is decorative (`alt=""`)
+  because the name follows it. Placeholders say "Photos coming soon".
+- Contrast: see Fonts above. Status tags never rely on colour alone, and input placeholders take their colour from the text token.
+
+## Performance
+
+- No JavaScript. `theme.css` is about 30 KB; fonts are `.woff2`, only the chosen pair is loaded, with `font-display: swap`.
+- Every image has `width` and `height`. The first content image on a page (hero, the first card on the listing, the first
+  gallery photo, the agent's portrait) loads eagerly; every other image has `loading="lazy"`. The home page's grid starts below
+  the hero, so it passes `below_fold: true` and all its photos are lazy.
+- Clean URLs: `/listing`, `/property/<slug>`, `/agent/<slug>`, `/contact`. Record pages put the record in `<title>`, the meta
+  description and `og:` tags, with one canonical link.
 
 ## Sample brands and data
 

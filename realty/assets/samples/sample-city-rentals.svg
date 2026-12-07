@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 48" width="230" height="48" role="img" aria-label="Sample City Rentals">
+  <rect x="0" y="4" width="40" height="40" fill="#D62828"/>
+  <path d="M8 36 V20 H16 V12 H24 V20 H32 V36Z" fill="#FFFFFF"/>
+  <text x="50" y="24" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="18" fill="#111111">SAMPLE CITY</text>
+  <text x="50" y="42" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="13" letter-spacing="3.4" fill="#111111">RENTALS</text>
+</svg>

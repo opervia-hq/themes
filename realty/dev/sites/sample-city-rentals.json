@@ -1,0 +1,96 @@
+{
+  "tokens": {
+    "color.primary": "#C21F1F",
+    "color.accent": "#FFD60A",
+    "color.text": "#111111",
+    "color.background": "#FFFFFF",
+    "color.surface": "#F0F0F0",
+    "font.heading": "Archivo",
+    "font.body": "Inter",
+    "heading-case": "uppercase",
+    "radius": "0px",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": { "url": "/assets/samples/sample-city-rentals.svg", "alt": "Sample City Rentals", "width": 230, "height": 48 },
+    "name": "Sample City Rentals",
+    "tagline": "Flats and studios to rent across the city, ready to move into",
+    "phone": "+1 555 0170",
+    "address": "Unit 4, 88 Market Street, Example City, EX 00020"
+  },
+  "sections": {
+    "site-header": {
+      "variant": "inline",
+      "fields": {
+        "nav": [
+          { "label": "To rent", "link": "/listing" },
+          { "label": "Landlords", "link": "/contact" },
+          { "label": "Team", "link": "/contact#agents" },
+          { "label": "Contact", "link": "/contact" }
+        ],
+        "cta_label": "Book a viewing"
+      }
+    },
+    "hero": {
+      "variant": "plain",
+      "fields": {
+        "eyebrow": "No hidden fees",
+        "headline": "Rent in the city, minus the runaround",
+        "subtext": "Verified flats and studios near the stations, with viewings tonight and keys in a week.",
+        "cta_label": "See rentals",
+        "secondary_label": "Let your flat"
+      }
+    },
+    "search-panel": { "variant": "bar", "fields": { "heading": "Find a rental", "show_status": false } },
+    "home-featured": { "variant": "grid", "fields": { "heading": "Just listed", "intro": "" } },
+    "property-grid": { "variant": "list" },
+    "property-card": { "variant": "wide", "fields": { "rent_suffix": "/ month", "no_price_label": "Ask for rent" } },
+    "property-gallery": { "variant": "stack", "fields": { "max_photos": 4 } },
+    "facts-table": { "variant": "tiles", "fields": { "heading": "The basics", "rent_suffix": "/ month", "no_price_label": "Ask for rent" } },
+    "amenities": {
+      "variant": "grid",
+      "fields": {
+        "heading": "Every rental includes",
+        "items": [
+          { "label": "Fast broadband", "text": "Fibre installed and working on move-in day." },
+          { "label": "Repairs in 48 hours", "text": "Report it online; we fix it within two working days." },
+          { "label": "Deposit protected", "text": "Held in a government-backed scheme from day one." }
+        ]
+      }
+    },
+    "about-story": {
+      "variant": "split",
+      "fields": {
+        "heading": "Built for renters",
+        "body": "We only do lettings, so we answer the phone when you call.\n\n- No admin fees\n- Viewings until 9pm\n- Digital contracts, signed in minutes",
+        "stat_value": "48h",
+        "stat_label": "average time to a viewing",
+        "link_label": "Meet the team"
+      }
+    },
+    "testimonials": { "variant": "cards", "fields": { "heading": "Renters on renting with us" } },
+    "agent-profile": { "variant": "side", "fields": { "cta_label": "Let your flat" } },
+    "contact-form": { "variant": "split", "fields": { "heading": "Ask us anything" } },
+    "office-info": {
+      "variant": "inline",
+      "fields": {
+        "heading": "Find us",
+        "hours": [
+          { "days": "Monday to Friday", "times": "8am to 9pm" },
+          { "days": "Weekends", "times": "10am to 6pm" }
+        ]
+      }
+    },
+    "site-footer": {
+      "variant": "compact",
+      "fields": {
+        "links": [
+          { "label": "To rent", "link": "/listing" },
+          { "label": "Landlords", "link": "/contact" },
+          { "label": "Contact", "link": "/contact" }
+        ],
+        "disclaimer": "Rents are per calendar month. A holding deposit of one week's rent applies."
+      }
+    }
+  }
+}

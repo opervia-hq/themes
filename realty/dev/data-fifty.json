@@ -1,0 +1,2108 @@
+{
+  "properties": [
+    {
+      "slug": "3-oak-road-exampleton",
+      "title": "2-bedroom apartment on Oak Road",
+      "status": "for-rent",
+      "price": 955,
+      "type": "apartment",
+      "beds": 2,
+      "baths": 2,
+      "area": 585,
+      "address": {
+        "street": "3 Oak Road",
+        "city": "Exampleton",
+        "region": "EX"
+      },
+      "description": "An apartment in Exampleton. Listing 1 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "2-bedroom apartment on Oak Road, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "priya-example",
+        "name": "Priya Example",
+        "phone": "+1 555 0152",
+        "photo": {
+          "url": "/assets/samples/agents/priya-example.svg",
+          "alt": "Priya Example",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "5-station-road-port-example",
+      "title": "3-bedroom townhouse on Station Road",
+      "status": "for-sale",
+      "price": 139000,
+      "type": "townhouse",
+      "beds": 3,
+      "baths": 3,
+      "area": 670,
+      "address": {
+        "street": "5 Station Road",
+        "city": "Port Example",
+        "region": "EX"
+      },
+      "description": "A townhouse in Port Example. Listing 2 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/townhouse-terrace-1.svg",
+          "alt": "3-bedroom townhouse on Station Road, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "sam-placeholder",
+        "name": "Sam Placeholder",
+        "phone": "+1 555 0153",
+        "photo": {
+          "url": "/assets/samples/agents/sam-placeholder.svg",
+          "alt": "Sam Placeholder",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "7-mill-lane-little-example",
+      "title": "Building plot on Mill Lane",
+      "status": "under-offer",
+      "price": 148500,
+      "type": "land",
+      "area": 10700,
+      "address": {
+        "street": "7 Mill Lane",
+        "city": "Little Example",
+        "region": "EX"
+      },
+      "description": "A building plot in Little Example. Listing 3 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/land-meadow-1.svg",
+          "alt": "Building plot on Mill Lane, front",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "jordan-doe",
+        "name": "Jordan Doe",
+        "phone": "+1 555 0154"
+      }
+    },
+    {
+      "slug": "9-church-street-example-city",
+      "title": "5-bedroom house on Church Street",
+      "status": "for-sale",
+      "price": 158000,
+      "type": "house",
+      "beds": 5,
+      "baths": 2,
+      "area": 840,
+      "address": {
+        "street": "9 Church Street",
+        "city": "Example City",
+        "region": "EX"
+      },
+      "description": "A house in Example City. Listing 4 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/house-brick-1.svg",
+          "alt": "5-bedroom house on Church Street, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "alex-sample",
+        "name": "Alex Sample",
+        "phone": "+1 555 0151",
+        "photo": {
+          "url": "/assets/samples/agents/alex-sample.svg",
+          "alt": "Alex Sample",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "11-park-road-sampletown",
+      "title": "1-bedroom apartment on Park Road",
+      "status": "sold",
+      "price": 167500,
+      "type": "apartment",
+      "beds": 1,
+      "baths": 3,
+      "area": 925,
+      "address": {
+        "street": "11 Park Road",
+        "city": "Sampletown",
+        "region": "EX"
+      },
+      "description": "An apartment in Sampletown. Listing 5 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "1-bedroom apartment on Park Road, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "priya-example",
+        "name": "Priya Example",
+        "phone": "+1 555 0152",
+        "photo": {
+          "url": "/assets/samples/agents/priya-example.svg",
+          "alt": "Priya Example",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "13-high-street-exampleton",
+      "title": "2-bedroom house on High Street",
+      "status": "for-rent",
+      "price": 1230,
+      "type": "house",
+      "beds": 2,
+      "baths": 1,
+      "area": 1010,
+      "address": {
+        "street": "13 High Street",
+        "city": "Exampleton",
+        "region": "EX"
+      },
+      "description": "A house in Exampleton. Listing 6 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/house-blue-1.svg",
+          "alt": "2-bedroom house on High Street, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "sam-placeholder",
+        "name": "Sam Placeholder",
+        "phone": "+1 555 0153",
+        "photo": {
+          "url": "/assets/samples/agents/sam-placeholder.svg",
+          "alt": "Sam Placeholder",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "15-victoria-terrace-port-example",
+      "title": "3-bedroom apartment on Victoria Terrace",
+      "status": "for-sale",
+      "price": 186500,
+      "type": "apartment",
+      "beds": 3,
+      "baths": 2,
+      "area": 1095,
+      "address": {
+        "street": "15 Victoria Terrace",
+        "city": "Port Example",
+        "region": "EX"
+      },
+      "description": "An apartment in Port Example. Listing 7 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "3-bedroom apartment on Victoria Terrace, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "jordan-doe",
+        "name": "Jordan Doe",
+        "phone": "+1 555 0154"
+      }
+    },
+    {
+      "slug": "17-orchard-row-little-example",
+      "title": "4-bedroom townhouse on Orchard Row",
+      "status": "for-rent",
+      "price": 1340,
+      "type": "townhouse",
+      "beds": 4,
+      "baths": 3,
+      "area": 1180,
+      "address": {
+        "street": "17 Orchard Row",
+        "city": "Little Example",
+        "region": "EX"
+      },
+      "description": "A townhouse in Little Example. Listing 8 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/townhouse-terrace-1.svg",
+          "alt": "4-bedroom townhouse on Orchard Row, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "alex-sample",
+        "name": "Alex Sample",
+        "phone": "+1 555 0151",
+        "photo": {
+          "url": "/assets/samples/agents/alex-sample.svg",
+          "alt": "Alex Sample",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "19-river-walk-example-city",
+      "title": "Building plot on River Walk",
+      "status": "for-sale",
+      "price": 205500,
+      "type": "land",
+      "area": 16100,
+      "address": {
+        "street": "19 River Walk",
+        "city": "Example City",
+        "region": "EX"
+      },
+      "description": "A building plot in Example City. Listing 9 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "agent": {
+        "slug": "priya-example",
+        "name": "Priya Example",
+        "phone": "+1 555 0152",
+        "photo": {
+          "url": "/assets/samples/agents/priya-example.svg",
+          "alt": "Priya Example",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "21-maple-avenue-sampletown",
+      "title": "1-bedroom house on Maple Avenue",
+      "status": "under-offer",
+      "price": 215000,
+      "type": "house",
+      "beds": 1,
+      "baths": 2,
+      "area": 1350,
+      "address": {
+        "street": "21 Maple Avenue",
+        "city": "Sampletown",
+        "region": "EX"
+      },
+      "description": "A house in Sampletown. Listing 10 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/house-brick-1.svg",
+          "alt": "1-bedroom house on Maple Avenue, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "sam-placeholder",
+        "name": "Sam Placeholder",
+        "phone": "+1 555 0153",
+        "photo": {
+          "url": "/assets/samples/agents/sam-placeholder.svg",
+          "alt": "Sam Placeholder",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "23-oak-road-exampleton",
+      "title": "2-bedroom apartment on Oak Road",
+      "status": "for-sale",
+      "price": 224500,
+      "type": "apartment",
+      "beds": 2,
+      "baths": 3,
+      "area": 1435,
+      "address": {
+        "street": "23 Oak Road",
+        "city": "Exampleton",
+        "region": "EX"
+      },
+      "description": "An apartment in Exampleton. Listing 11 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "2-bedroom apartment on Oak Road, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ]
+    },
+    {
+      "slug": "25-station-road-port-example",
+      "title": "3-bedroom house on Station Road",
+      "status": "sold",
+      "price": 234000,
+      "type": "house",
+      "beds": 3,
+      "baths": 1,
+      "area": 1520,
+      "address": {
+        "street": "25 Station Road",
+        "city": "Port Example",
+        "region": "EX"
+      },
+      "description": "A house in Port Example. Listing 12 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/house-blue-1.svg",
+          "alt": "3-bedroom house on Station Road, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "alex-sample",
+        "name": "Alex Sample",
+        "phone": "+1 555 0151",
+        "photo": {
+          "url": "/assets/samples/agents/alex-sample.svg",
+          "alt": "Alex Sample",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "27-mill-lane-little-example",
+      "title": "4-bedroom apartment on Mill Lane",
+      "status": "for-rent",
+      "price": 1615,
+      "type": "apartment",
+      "beds": 4,
+      "baths": 2,
+      "area": 1605,
+      "address": {
+        "street": "27 Mill Lane",
+        "city": "Little Example",
+        "region": "EX"
+      },
+      "description": "An apartment in Little Example. Listing 13 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "4-bedroom apartment on Mill Lane, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "priya-example",
+        "name": "Priya Example",
+        "phone": "+1 555 0152",
+        "photo": {
+          "url": "/assets/samples/agents/priya-example.svg",
+          "alt": "Priya Example",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "29-church-street-example-city",
+      "title": "5-bedroom townhouse on Church Street",
+      "status": "for-sale",
+      "price": 253000,
+      "type": "townhouse",
+      "beds": 5,
+      "baths": 3,
+      "area": 1690,
+      "address": {
+        "street": "29 Church Street",
+        "city": "Example City",
+        "region": "EX"
+      },
+      "description": "A townhouse in Example City. Listing 14 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/townhouse-terrace-1.svg",
+          "alt": "5-bedroom townhouse on Church Street, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "sam-placeholder",
+        "name": "Sam Placeholder",
+        "phone": "+1 555 0153",
+        "photo": {
+          "url": "/assets/samples/agents/sam-placeholder.svg",
+          "alt": "Sam Placeholder",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "31-park-road-sampletown",
+      "title": "Building plot on Park Road",
+      "status": "for-sale",
+      "price": 262500,
+      "type": "land",
+      "area": 21500,
+      "address": {
+        "street": "31 Park Road",
+        "city": "Sampletown",
+        "region": "EX"
+      },
+      "description": "A building plot in Sampletown. Listing 15 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/land-meadow-1.svg",
+          "alt": "Building plot on Park Road, front",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "jordan-doe",
+        "name": "Jordan Doe",
+        "phone": "+1 555 0154"
+      }
+    },
+    {
+      "slug": "33-high-street-exampleton",
+      "title": "2-bedroom house on High Street",
+      "status": "for-sale",
+      "price": 272000,
+      "type": "house",
+      "beds": 2,
+      "baths": 2,
+      "area": 1860,
+      "address": {
+        "street": "33 High Street",
+        "city": "Exampleton",
+        "region": "EX"
+      },
+      "description": "A house in Exampleton. Listing 16 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/house-brick-1.svg",
+          "alt": "2-bedroom house on High Street, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "alex-sample",
+        "name": "Alex Sample",
+        "phone": "+1 555 0151",
+        "photo": {
+          "url": "/assets/samples/agents/alex-sample.svg",
+          "alt": "Alex Sample",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "35-victoria-terrace-port-example",
+      "title": "3-bedroom apartment on Victoria Terrace",
+      "status": "under-offer",
+      "price": 281500,
+      "type": "apartment",
+      "beds": 3,
+      "baths": 3,
+      "area": 1945,
+      "address": {
+        "street": "35 Victoria Terrace",
+        "city": "Port Example",
+        "region": "EX"
+      },
+      "description": "An apartment in Port Example. Listing 17 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "3-bedroom apartment on Victoria Terrace, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "priya-example",
+        "name": "Priya Example",
+        "phone": "+1 555 0152",
+        "photo": {
+          "url": "/assets/samples/agents/priya-example.svg",
+          "alt": "Priya Example",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "37-orchard-row-little-example",
+      "title": "4-bedroom house on Orchard Row",
+      "status": "for-sale",
+      "price": 291000,
+      "type": "house",
+      "beds": 4,
+      "baths": 1,
+      "area": 2030,
+      "address": {
+        "street": "37 Orchard Row",
+        "city": "Little Example",
+        "region": "EX"
+      },
+      "description": "A house in Little Example. Listing 18 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "agent": {
+        "slug": "sam-placeholder",
+        "name": "Sam Placeholder",
+        "phone": "+1 555 0153",
+        "photo": {
+          "url": "/assets/samples/agents/sam-placeholder.svg",
+          "alt": "Sam Placeholder",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "39-river-walk-example-city",
+      "title": "5-bedroom apartment on River Walk",
+      "status": "sold",
+      "price": 300500,
+      "type": "apartment",
+      "beds": 5,
+      "baths": 2,
+      "area": 2115,
+      "address": {
+        "street": "39 River Walk",
+        "city": "Example City",
+        "region": "EX"
+      },
+      "description": "An apartment in Example City. Listing 19 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "5-bedroom apartment on River Walk, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "jordan-doe",
+        "name": "Jordan Doe",
+        "phone": "+1 555 0154"
+      }
+    },
+    {
+      "slug": "41-maple-avenue-sampletown",
+      "title": "1-bedroom townhouse on Maple Avenue",
+      "status": "for-rent",
+      "price": 2000,
+      "type": "townhouse",
+      "beds": 1,
+      "baths": 3,
+      "area": 2200,
+      "address": {
+        "street": "41 Maple Avenue",
+        "city": "Sampletown",
+        "region": "EX"
+      },
+      "description": "A townhouse in Sampletown. Listing 20 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/townhouse-terrace-1.svg",
+          "alt": "1-bedroom townhouse on Maple Avenue, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "alex-sample",
+        "name": "Alex Sample",
+        "phone": "+1 555 0151",
+        "photo": {
+          "url": "/assets/samples/agents/alex-sample.svg",
+          "alt": "Alex Sample",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "43-oak-road-exampleton",
+      "title": "Building plot on Oak Road",
+      "status": "for-sale",
+      "price": 319500,
+      "type": "land",
+      "area": 26900,
+      "address": {
+        "street": "43 Oak Road",
+        "city": "Exampleton",
+        "region": "EX"
+      },
+      "description": "A building plot in Exampleton. Listing 21 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/land-meadow-1.svg",
+          "alt": "Building plot on Oak Road, front",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "priya-example",
+        "name": "Priya Example",
+        "phone": "+1 555 0152",
+        "photo": {
+          "url": "/assets/samples/agents/priya-example.svg",
+          "alt": "Priya Example",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "45-station-road-port-example",
+      "title": "3-bedroom house on Station Road",
+      "status": "for-rent",
+      "price": 2110,
+      "type": "house",
+      "beds": 3,
+      "baths": 2,
+      "area": 2370,
+      "address": {
+        "street": "45 Station Road",
+        "city": "Port Example",
+        "region": "EX"
+      },
+      "description": "A house in Port Example. Listing 22 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/house-brick-1.svg",
+          "alt": "3-bedroom house on Station Road, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ]
+    },
+    {
+      "slug": "47-mill-lane-little-example",
+      "title": "4-bedroom apartment on Mill Lane",
+      "status": "for-sale",
+      "price": 338500,
+      "type": "apartment",
+      "beds": 4,
+      "baths": 3,
+      "area": 2455,
+      "address": {
+        "street": "47 Mill Lane",
+        "city": "Little Example",
+        "region": "EX"
+      },
+      "description": "An apartment in Little Example. Listing 23 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "4-bedroom apartment on Mill Lane, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "jordan-doe",
+        "name": "Jordan Doe",
+        "phone": "+1 555 0154"
+      }
+    },
+    {
+      "slug": "49-church-street-example-city",
+      "title": "5-bedroom house on Church Street",
+      "status": "under-offer",
+      "price": 348000,
+      "type": "house",
+      "beds": 5,
+      "baths": 1,
+      "area": 2540,
+      "address": {
+        "street": "49 Church Street",
+        "city": "Example City",
+        "region": "EX"
+      },
+      "description": "A house in Example City. Listing 24 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/house-blue-1.svg",
+          "alt": "5-bedroom house on Church Street, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "alex-sample",
+        "name": "Alex Sample",
+        "phone": "+1 555 0151",
+        "photo": {
+          "url": "/assets/samples/agents/alex-sample.svg",
+          "alt": "Alex Sample",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "51-park-road-sampletown",
+      "title": "1-bedroom apartment on Park Road",
+      "status": "for-sale",
+      "price": 357500,
+      "type": "apartment",
+      "beds": 1,
+      "baths": 2,
+      "area": 2625,
+      "address": {
+        "street": "51 Park Road",
+        "city": "Sampletown",
+        "region": "EX"
+      },
+      "description": "An apartment in Sampletown. Listing 25 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "1-bedroom apartment on Park Road, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "priya-example",
+        "name": "Priya Example",
+        "phone": "+1 555 0152",
+        "photo": {
+          "url": "/assets/samples/agents/priya-example.svg",
+          "alt": "Priya Example",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "53-high-street-exampleton",
+      "title": "2-bedroom townhouse on High Street",
+      "status": "sold",
+      "price": 367000,
+      "type": "townhouse",
+      "beds": 2,
+      "baths": 3,
+      "area": 2710,
+      "address": {
+        "street": "53 High Street",
+        "city": "Exampleton",
+        "region": "EX"
+      },
+      "description": "A townhouse in Exampleton. Listing 26 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/townhouse-terrace-1.svg",
+          "alt": "2-bedroom townhouse on High Street, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "sam-placeholder",
+        "name": "Sam Placeholder",
+        "phone": "+1 555 0153",
+        "photo": {
+          "url": "/assets/samples/agents/sam-placeholder.svg",
+          "alt": "Sam Placeholder",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "55-victoria-terrace-port-example",
+      "title": "Building plot on Victoria Terrace",
+      "status": "for-sale",
+      "price": 376500,
+      "type": "land",
+      "area": 32300,
+      "address": {
+        "street": "55 Victoria Terrace",
+        "city": "Port Example",
+        "region": "EX"
+      },
+      "description": "A building plot in Port Example. Listing 27 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "agent": {
+        "slug": "jordan-doe",
+        "name": "Jordan Doe",
+        "phone": "+1 555 0154"
+      }
+    },
+    {
+      "slug": "57-orchard-row-little-example",
+      "title": "4-bedroom house on Orchard Row",
+      "status": "for-sale",
+      "price": 386000,
+      "type": "house",
+      "beds": 4,
+      "baths": 2,
+      "area": 2880,
+      "address": {
+        "street": "57 Orchard Row",
+        "city": "Little Example",
+        "region": "EX"
+      },
+      "description": "A house in Little Example. Listing 28 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/house-brick-1.svg",
+          "alt": "4-bedroom house on Orchard Row, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "alex-sample",
+        "name": "Alex Sample",
+        "phone": "+1 555 0151",
+        "photo": {
+          "url": "/assets/samples/agents/alex-sample.svg",
+          "alt": "Alex Sample",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "59-river-walk-example-city",
+      "title": "5-bedroom apartment on River Walk",
+      "status": "for-rent",
+      "price": 2495,
+      "type": "apartment",
+      "beds": 5,
+      "baths": 3,
+      "area": 2965,
+      "address": {
+        "street": "59 River Walk",
+        "city": "Example City",
+        "region": "EX"
+      },
+      "description": "An apartment in Example City. Listing 29 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "5-bedroom apartment on River Walk, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "priya-example",
+        "name": "Priya Example",
+        "phone": "+1 555 0152",
+        "photo": {
+          "url": "/assets/samples/agents/priya-example.svg",
+          "alt": "Priya Example",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "61-maple-avenue-sampletown",
+      "title": "1-bedroom house on Maple Avenue",
+      "status": "for-sale",
+      "price": 405000,
+      "type": "house",
+      "beds": 1,
+      "baths": 1,
+      "area": 3050,
+      "address": {
+        "street": "61 Maple Avenue",
+        "city": "Sampletown",
+        "region": "EX"
+      },
+      "description": "A house in Sampletown. Listing 30 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/house-blue-1.svg",
+          "alt": "1-bedroom house on Maple Avenue, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "sam-placeholder",
+        "name": "Sam Placeholder",
+        "phone": "+1 555 0153",
+        "photo": {
+          "url": "/assets/samples/agents/sam-placeholder.svg",
+          "alt": "Sam Placeholder",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "63-oak-road-exampleton",
+      "title": "2-bedroom apartment on Oak Road",
+      "status": "under-offer",
+      "price": 414500,
+      "type": "apartment",
+      "beds": 2,
+      "baths": 2,
+      "area": 3135,
+      "address": {
+        "street": "63 Oak Road",
+        "city": "Exampleton",
+        "region": "EX"
+      },
+      "description": "An apartment in Exampleton. Listing 31 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "2-bedroom apartment on Oak Road, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "jordan-doe",
+        "name": "Jordan Doe",
+        "phone": "+1 555 0154"
+      }
+    },
+    {
+      "slug": "65-station-road-port-example",
+      "title": "3-bedroom townhouse on Station Road",
+      "status": "for-sale",
+      "price": 424000,
+      "type": "townhouse",
+      "beds": 3,
+      "baths": 3,
+      "area": 3220,
+      "address": {
+        "street": "65 Station Road",
+        "city": "Port Example",
+        "region": "EX"
+      },
+      "description": "A townhouse in Port Example. Listing 32 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/townhouse-terrace-1.svg",
+          "alt": "3-bedroom townhouse on Station Road, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "alex-sample",
+        "name": "Alex Sample",
+        "phone": "+1 555 0151",
+        "photo": {
+          "url": "/assets/samples/agents/alex-sample.svg",
+          "alt": "Alex Sample",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "67-mill-lane-little-example",
+      "title": "Building plot on Mill Lane",
+      "status": "sold",
+      "price": 433500,
+      "type": "land",
+      "area": 37700,
+      "address": {
+        "street": "67 Mill Lane",
+        "city": "Little Example",
+        "region": "EX"
+      },
+      "description": "A building plot in Little Example. Listing 33 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/land-meadow-1.svg",
+          "alt": "Building plot on Mill Lane, front",
+          "width": 1200,
+          "height": 800
+        }
+      ]
+    },
+    {
+      "slug": "69-church-street-example-city",
+      "title": "5-bedroom house on Church Street",
+      "status": "for-rent",
+      "price": 2770,
+      "type": "house",
+      "beds": 5,
+      "baths": 2,
+      "area": 3390,
+      "address": {
+        "street": "69 Church Street",
+        "city": "Example City",
+        "region": "EX"
+      },
+      "description": "A house in Example City. Listing 34 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/house-brick-1.svg",
+          "alt": "5-bedroom house on Church Street, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "sam-placeholder",
+        "name": "Sam Placeholder",
+        "phone": "+1 555 0153",
+        "photo": {
+          "url": "/assets/samples/agents/sam-placeholder.svg",
+          "alt": "Sam Placeholder",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "71-park-road-sampletown",
+      "title": "1-bedroom apartment on Park Road",
+      "status": "for-sale",
+      "price": 452500,
+      "type": "apartment",
+      "beds": 1,
+      "baths": 3,
+      "area": 3475,
+      "address": {
+        "street": "71 Park Road",
+        "city": "Sampletown",
+        "region": "EX"
+      },
+      "description": "An apartment in Sampletown. Listing 35 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "1-bedroom apartment on Park Road, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "jordan-doe",
+        "name": "Jordan Doe",
+        "phone": "+1 555 0154"
+      }
+    },
+    {
+      "slug": "73-high-street-exampleton",
+      "title": "2-bedroom house on High Street",
+      "status": "for-rent",
+      "price": 2880,
+      "type": "house",
+      "beds": 2,
+      "baths": 1,
+      "area": 3560,
+      "address": {
+        "street": "73 High Street",
+        "city": "Exampleton",
+        "region": "EX"
+      },
+      "description": "A house in Exampleton. Listing 36 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "agent": {
+        "slug": "alex-sample",
+        "name": "Alex Sample",
+        "phone": "+1 555 0151",
+        "photo": {
+          "url": "/assets/samples/agents/alex-sample.svg",
+          "alt": "Alex Sample",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "75-victoria-terrace-port-example",
+      "title": "3-bedroom apartment on Victoria Terrace",
+      "status": "for-sale",
+      "price": 471500,
+      "type": "apartment",
+      "beds": 3,
+      "baths": 2,
+      "area": 3645,
+      "address": {
+        "street": "75 Victoria Terrace",
+        "city": "Port Example",
+        "region": "EX"
+      },
+      "description": "An apartment in Port Example. Listing 37 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "3-bedroom apartment on Victoria Terrace, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "priya-example",
+        "name": "Priya Example",
+        "phone": "+1 555 0152",
+        "photo": {
+          "url": "/assets/samples/agents/priya-example.svg",
+          "alt": "Priya Example",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "77-orchard-row-little-example",
+      "title": "4-bedroom townhouse on Orchard Row",
+      "status": "under-offer",
+      "price": 481000,
+      "type": "townhouse",
+      "beds": 4,
+      "baths": 3,
+      "area": 3730,
+      "address": {
+        "street": "77 Orchard Row",
+        "city": "Little Example",
+        "region": "EX"
+      },
+      "description": "A townhouse in Little Example. Listing 38 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/townhouse-terrace-1.svg",
+          "alt": "4-bedroom townhouse on Orchard Row, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "sam-placeholder",
+        "name": "Sam Placeholder",
+        "phone": "+1 555 0153",
+        "photo": {
+          "url": "/assets/samples/agents/sam-placeholder.svg",
+          "alt": "Sam Placeholder",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "79-river-walk-example-city",
+      "title": "Building plot on River Walk",
+      "status": "for-sale",
+      "price": 490500,
+      "type": "land",
+      "area": 43100,
+      "address": {
+        "street": "79 River Walk",
+        "city": "Example City",
+        "region": "EX"
+      },
+      "description": "A building plot in Example City. Listing 39 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/land-meadow-1.svg",
+          "alt": "Building plot on River Walk, front",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "jordan-doe",
+        "name": "Jordan Doe",
+        "phone": "+1 555 0154"
+      }
+    },
+    {
+      "slug": "81-maple-avenue-sampletown",
+      "title": "1-bedroom house on Maple Avenue",
+      "status": "sold",
+      "price": 500000,
+      "type": "house",
+      "beds": 1,
+      "baths": 2,
+      "area": 3900,
+      "address": {
+        "street": "81 Maple Avenue",
+        "city": "Sampletown",
+        "region": "EX"
+      },
+      "description": "A house in Sampletown. Listing 40 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/house-brick-1.svg",
+          "alt": "1-bedroom house on Maple Avenue, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "alex-sample",
+        "name": "Alex Sample",
+        "phone": "+1 555 0151",
+        "photo": {
+          "url": "/assets/samples/agents/alex-sample.svg",
+          "alt": "Alex Sample",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "83-oak-road-exampleton",
+      "title": "2-bedroom apartment on Oak Road",
+      "status": "for-rent",
+      "price": 3155,
+      "type": "apartment",
+      "beds": 2,
+      "baths": 3,
+      "area": 3985,
+      "address": {
+        "street": "83 Oak Road",
+        "city": "Exampleton",
+        "region": "EX"
+      },
+      "description": "An apartment in Exampleton. Listing 41 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "2-bedroom apartment on Oak Road, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "priya-example",
+        "name": "Priya Example",
+        "phone": "+1 555 0152",
+        "photo": {
+          "url": "/assets/samples/agents/priya-example.svg",
+          "alt": "Priya Example",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "85-station-road-port-example",
+      "title": "3-bedroom house on Station Road",
+      "status": "for-sale",
+      "price": 519000,
+      "type": "house",
+      "beds": 3,
+      "baths": 1,
+      "area": 4070,
+      "address": {
+        "street": "85 Station Road",
+        "city": "Port Example",
+        "region": "EX"
+      },
+      "description": "A house in Port Example. Listing 42 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/house-blue-1.svg",
+          "alt": "3-bedroom house on Station Road, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "sam-placeholder",
+        "name": "Sam Placeholder",
+        "phone": "+1 555 0153",
+        "photo": {
+          "url": "/assets/samples/agents/sam-placeholder.svg",
+          "alt": "Sam Placeholder",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "87-mill-lane-little-example",
+      "title": "4-bedroom apartment on Mill Lane",
+      "status": "for-rent",
+      "price": 3265,
+      "type": "apartment",
+      "beds": 4,
+      "baths": 2,
+      "area": 4155,
+      "address": {
+        "street": "87 Mill Lane",
+        "city": "Little Example",
+        "region": "EX"
+      },
+      "description": "An apartment in Little Example. Listing 43 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "4-bedroom apartment on Mill Lane, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "jordan-doe",
+        "name": "Jordan Doe",
+        "phone": "+1 555 0154"
+      }
+    },
+    {
+      "slug": "89-church-street-example-city",
+      "title": "5-bedroom townhouse on Church Street",
+      "status": "for-sale",
+      "price": 538000,
+      "type": "townhouse",
+      "beds": 5,
+      "baths": 3,
+      "area": 4240,
+      "address": {
+        "street": "89 Church Street",
+        "city": "Example City",
+        "region": "EX"
+      },
+      "description": "A townhouse in Example City. Listing 44 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/townhouse-terrace-1.svg",
+          "alt": "5-bedroom townhouse on Church Street, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ]
+    },
+    {
+      "slug": "91-park-road-sampletown",
+      "title": "Building plot on Park Road",
+      "status": "under-offer",
+      "price": 547500,
+      "type": "land",
+      "area": 48500,
+      "address": {
+        "street": "91 Park Road",
+        "city": "Sampletown",
+        "region": "EX"
+      },
+      "description": "A building plot in Sampletown. Listing 45 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "agent": {
+        "slug": "priya-example",
+        "name": "Priya Example",
+        "phone": "+1 555 0152",
+        "photo": {
+          "url": "/assets/samples/agents/priya-example.svg",
+          "alt": "Priya Example",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "93-high-street-exampleton",
+      "title": "2-bedroom house on High Street",
+      "status": "for-sale",
+      "price": 557000,
+      "type": "house",
+      "beds": 2,
+      "baths": 2,
+      "area": 4410,
+      "address": {
+        "street": "93 High Street",
+        "city": "Exampleton",
+        "region": "EX"
+      },
+      "description": "A house in Exampleton. Listing 46 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/house-brick-1.svg",
+          "alt": "2-bedroom house on High Street, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "sam-placeholder",
+        "name": "Sam Placeholder",
+        "phone": "+1 555 0153",
+        "photo": {
+          "url": "/assets/samples/agents/sam-placeholder.svg",
+          "alt": "Sam Placeholder",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "95-victoria-terrace-port-example",
+      "title": "3-bedroom apartment on Victoria Terrace",
+      "status": "sold",
+      "price": 566500,
+      "type": "apartment",
+      "beds": 3,
+      "baths": 3,
+      "area": 4495,
+      "address": {
+        "street": "95 Victoria Terrace",
+        "city": "Port Example",
+        "region": "EX"
+      },
+      "description": "An apartment in Port Example. Listing 47 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "3-bedroom apartment on Victoria Terrace, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "jordan-doe",
+        "name": "Jordan Doe",
+        "phone": "+1 555 0154"
+      }
+    },
+    {
+      "slug": "97-orchard-row-little-example",
+      "title": "4-bedroom house on Orchard Row",
+      "status": "for-rent",
+      "price": 3540,
+      "type": "house",
+      "beds": 4,
+      "baths": 1,
+      "area": 4580,
+      "address": {
+        "street": "97 Orchard Row",
+        "city": "Little Example",
+        "region": "EX"
+      },
+      "description": "A house in Little Example. Listing 48 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/house-blue-1.svg",
+          "alt": "4-bedroom house on Orchard Row, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "alex-sample",
+        "name": "Alex Sample",
+        "phone": "+1 555 0151",
+        "photo": {
+          "url": "/assets/samples/agents/alex-sample.svg",
+          "alt": "Alex Sample",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "99-river-walk-example-city",
+      "title": "5-bedroom apartment on River Walk",
+      "status": "for-sale",
+      "price": 585500,
+      "type": "apartment",
+      "beds": 5,
+      "baths": 2,
+      "area": 4665,
+      "address": {
+        "street": "99 River Walk",
+        "city": "Example City",
+        "region": "EX"
+      },
+      "description": "An apartment in Example City. Listing 49 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/apartment-sand-1.svg",
+          "alt": "5-bedroom apartment on River Walk, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "priya-example",
+        "name": "Priya Example",
+        "phone": "+1 555 0152",
+        "photo": {
+          "url": "/assets/samples/agents/priya-example.svg",
+          "alt": "Priya Example",
+          "width": 400,
+          "height": 400
+        }
+      }
+    },
+    {
+      "slug": "101-maple-avenue-sampletown",
+      "title": "1-bedroom townhouse on Maple Avenue",
+      "status": "for-rent",
+      "price": 3650,
+      "type": "townhouse",
+      "beds": 1,
+      "baths": 3,
+      "area": 4750,
+      "address": {
+        "street": "101 Maple Avenue",
+        "city": "Sampletown",
+        "region": "EX"
+      },
+      "description": "A townhouse in Sampletown. Listing 50 of 50 in the sample data.",
+      "features": [
+        "Close to transport",
+        "Recently listed"
+      ],
+      "photos": [
+        {
+          "url": "/assets/samples/properties/townhouse-terrace-1.svg",
+          "alt": "1-bedroom townhouse on Maple Avenue, front",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "url": "/assets/samples/properties/interior-living-1.svg",
+          "alt": "Living room",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "agent": {
+        "slug": "sam-placeholder",
+        "name": "Sam Placeholder",
+        "phone": "+1 555 0153",
+        "photo": {
+          "url": "/assets/samples/agents/sam-placeholder.svg",
+          "alt": "Sam Placeholder",
+          "width": 400,
+          "height": 400
+        }
+      }
+    }
+  ],
+  "agents": [
+    {
+      "slug": "alex-sample",
+      "name": "Alex Sample",
+      "title": "Senior sales agent",
+      "phone": "+1 555 0151",
+      "email": "alex@example.com",
+      "photo": {
+        "url": "/assets/samples/agents/alex-sample.svg",
+        "alt": "Alex Sample",
+        "width": 400,
+        "height": 400
+      },
+      "bio": "I have sold homes in Sampletown for twelve years, most of them to families moving up or moving in.\n\nI'll give you an **honest price**, a clear plan and a call every week until the keys change hands.",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "areas": [
+        "Sampletown",
+        "Orchard Hill"
+      ]
+    },
+    {
+      "slug": "priya-example",
+      "name": "Priya Example",
+      "title": "Head of lettings and fine homes",
+      "phone": "+1 555 0152",
+      "email": "priya@example.com",
+      "photo": {
+        "url": "/assets/samples/agents/priya-example.svg",
+        "alt": "Priya Example",
+        "width": 400,
+        "height": 400
+      },
+      "bio": "I look after our larger homes and our lettings team. Before joining, I spent eight years in building surveying, so I can tell you *what a house needs* as well as what it's worth.\n\nWhat clients ask me for most:\n\n- a realistic view of the market, in writing\n- viewings that fit around their week\n- one person to call, from the first visit to the last signature\n\nRead about our [valuation service](/contact) or call me directly.",
+      "languages": [
+        "English",
+        "Hindi",
+        "Gujarati"
+      ],
+      "areas": [
+        "Exampleton",
+        "Port Example",
+        "Hillcrest"
+      ]
+    },
+    {
+      "slug": "sam-placeholder",
+      "name": "Sam Placeholder",
+      "title": "Land and new homes",
+      "phone": "+1 555 0153",
+      "email": "sam@example.com",
+      "photo": {
+        "url": "/assets/samples/agents/sam-placeholder.svg",
+        "alt": "Sam Placeholder",
+        "width": 400,
+        "height": 400
+      },
+      "bio": "Plots, barns and first homes. I work with buyers who want to build, and with sellers who want to know what their land could be.",
+      "languages": [
+        "English"
+      ],
+      "areas": [
+        "Little Example",
+        "Meadow Vale"
+      ]
+    },
+    {
+      "slug": "jordan-doe",
+      "name": "Jordan Doe",
+      "title": "Lettings negotiator",
+      "phone": "+1 555 0154",
+      "email": "jordan@example.com",
+      "bio": "I find tenants for city apartments and studios, usually within a fortnight.",
+      "areas": [
+        "Example City"
+      ]
+    }
+  ]
+}

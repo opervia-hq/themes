@@ -1,0 +1,34 @@
+{
+  "properties": [
+    {
+      "slug": "1-willow-close",
+      "title": "Three-bedroom house on Willow Close",
+      "status": "for-sale",
+      "price": 415000,
+      "type": "house",
+      "beds": 3,
+      "baths": 2,
+      "area": 1480,
+      "address": { "street": "1 Willow Close", "city": "Sampletown", "region": "EX" },
+      "description": "A detached house at the end of a quiet close, with a garage and a garden on three sides.",
+      "features": ["Corner plot", "Garage", "Recently redecorated"],
+      "photos": [
+        { "url": "/assets/samples/properties/house-blue-1.svg", "alt": "The house from the close", "width": 1200, "height": 800 }
+      ],
+      "agent": { "slug": "alex-sample", "name": "Alex Sample", "phone": "+1 555 0151", "photo": { "url": "/assets/samples/agents/alex-sample.svg", "alt": "Alex Sample", "width": 400, "height": 400 } }
+    }
+  ],
+  "agents": [
+    {
+      "slug": "alex-sample",
+      "name": "Alex Sample",
+      "title": "Senior sales agent",
+      "phone": "+1 555 0151",
+      "email": "alex@example.com",
+      "photo": { "url": "/assets/samples/agents/alex-sample.svg", "alt": "Alex Sample", "width": 400, "height": 400 },
+      "bio": "I have sold homes in Sampletown for twelve years.",
+      "languages": ["English"],
+      "areas": ["Sampletown"]
+    }
+  ]
+}

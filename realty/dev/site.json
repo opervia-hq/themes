@@ -40,6 +40,41 @@
         "secondary_label": "Request a valuation"
       }
     },
+    "home-featured": { "variant": "feature", "fields": { "heading": "Selected residences", "intro": "A private selection from our current instructions." } },
+    "property-card": { "fields": { "show_type": false } },
+    "facts-table": { "variant": "table", "fields": { "heading": "Particulars", "show_reference": true, "no_price_label": "Price on application" } },
+    "about-story": {
+      "variant": "split",
+      "fields": {
+        "heading": "Discretion, by design",
+        "body": "Many of our clients prefer not to advertise. We keep a **private register** of buyers and introduce homes quietly, before they reach the open market.\n\nEvery instruction is led by a partner, from the first appraisal to completion.",
+        "stat_value": "38",
+        "stat_label": "private sales last year",
+        "link_label": "Meet our partners"
+      }
+    },
+    "amenities": {
+      "variant": "checklist",
+      "fields": {
+        "heading": "The service our clients expect",
+        "items": [
+          { "label": "Private viewings", "text": "Accompanied by a partner, at a time that suits you." },
+          { "label": "Off-market introductions", "text": "Homes shown to vetted buyers before they are advertised." },
+          { "label": "Architectural photography", "text": "Commissioned for every residence we represent." },
+          { "label": "Discreet negotiation", "text": "Offers handled in confidence, start to finish." }
+        ]
+      }
+    },
+    "testimonials": {
+      "variant": "spotlight",
+      "fields": {
+        "heading": "",
+        "quotes": [
+          { "quote": "They found a buyer for our house without a single advertisement. Exactly what we asked for.", "author": "A private client", "detail": "Country house, sold off-market" }
+        ]
+      }
+    },
+    "agent-profile": { "variant": "side", "fields": { "cta_label": "Arrange an appraisal" } },
     "site-footer": {
       "variant": "columns",
       "fields": {

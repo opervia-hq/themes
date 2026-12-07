@@ -1,0 +1,84 @@
+{
+  "tokens": {
+    "color.primary": "#2F6B4F",
+    "color.accent": "#F4B860",
+    "color.text": "#3B2F2A",
+    "color.background": "#FFFBF4",
+    "color.surface": "#F8EEDF",
+    "font.heading": "Nunito",
+    "font.body": "Nunito",
+    "heading-case": "none",
+    "radius": "18px",
+    "density": "comfortable"
+  },
+  "brand": {
+    "logo": { "url": "/assets/samples/example-family-homes.svg", "alt": "Example Family Homes", "width": 250, "height": 56 },
+    "name": "Example Family Homes",
+    "tagline": "Helping families find room to grow in Sampletown and the villages",
+    "phone": "+1 555 0190",
+    "address": "12 Green Lane, Sampletown, EX 00030"
+  },
+  "sections": {
+    "site-header": {
+      "variant": "inline",
+      "fields": {
+        "nav": [
+          { "label": "Homes for sale", "link": "/listing" },
+          { "label": "Meet the team", "link": "/contact#agents" },
+          { "label": "Contact", "link": "/contact" }
+        ],
+        "cta_label": "Free valuation"
+      }
+    },
+    "hero": {
+      "variant": "split",
+      "fields": {
+        "eyebrow": "Family homes, friendly people",
+        "headline": "More room for everyone, closer to good schools",
+        "subtext": "Gardens, quiet streets and a team that remembers your children's names.",
+        "cta_label": "Browse homes",
+        "secondary_label": "Get a free valuation"
+      }
+    },
+    "search-panel": { "variant": "card", "fields": { "heading": "What are you looking for?", "button_label": "Show homes" } },
+    "home-featured": { "variant": "grid", "fields": { "heading": "Homes we love right now" } },
+    "property-card": { "variant": "stacked", "fields": { "show_address": true } },
+    "property-gallery": { "variant": "mosaic" },
+    "facts-table": { "variant": "tiles", "fields": { "heading": "At a glance" } },
+    "amenities": {
+      "variant": "grid",
+      "fields": {
+        "heading": "Why families choose Sampletown",
+        "items": [
+          { "label": "Outstanding schools", "text": "Three primaries and a secondary within walking distance." },
+          { "label": "Parks everywhere", "text": "Playgrounds, a lake and miles of safe cycle paths." },
+          { "label": "Village feel", "text": "A weekly market, a library and friendly neighbours." },
+          { "label": "Easy commute", "text": "Twenty-five minutes to the city by train." }
+        ]
+      }
+    },
+    "about-story": {
+      "variant": "centered",
+      "fields": {
+        "heading": "A family business, helping families",
+        "body": "We started in a spare room in 2004 and still live a few streets from most of the homes we sell.\n\nWe'll help you *sell, buy or both*, and we'll be honest about which to do first.",
+        "stat_value": "1,200+",
+        "stat_label": "families moved"
+      }
+    },
+    "testimonials": { "variant": "cards", "fields": { "heading": "Happy movers" } },
+    "agent-profile": { "variant": "banner" },
+    "contact-form": { "variant": "stacked", "fields": { "heading": "Say hello" } },
+    "office-info": { "variant": "panel", "fields": { "heading": "Pop in for a coffee" } },
+    "site-footer": {
+      "variant": "columns",
+      "fields": {
+        "links": [
+          { "label": "Homes for sale", "link": "/listing" },
+          { "label": "Meet the team", "link": "/contact#agents" },
+          { "label": "Contact", "link": "/contact" }
+        ]
+      }
+    }
+  }
+}

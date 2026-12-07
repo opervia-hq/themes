@@ -57,7 +57,14 @@ Every option is self-hosted in `assets/fonts/<family>/` (Latin subset, `.woff2`,
 | Lato | | yes | `sans-serif` | 46,620 |
 | Inter | | yes | `sans-serif` | 48,020 |
 
+At most, a brand loads its two fonts' files: Example Estates (Playfair Display + Lato) 91,700 bytes, Sample City Rentals
+(Archivo + Inter) 77,228, Example Family Homes (Nunito for both) 32,544. The heaviest pairing, Playfair Display with Inter, is 93,100.
 Sources and licences (SIL OFL 1.1) are in `../ATTRIBUTION.md`.
+
+Each sample brand passes WCAG AA (4.5:1) for every colour pair the theme uses: text on background and on surface, primary on
+background and on surface, background on primary and on text, and text on accent. Lowest ratios: Example Estates 7.33,
+Sample City Rentals 5.25, Example Family Homes 5.48, theme defaults 8.57. A new brand must be checked the same way, because the
+format accepts `guardrails.contrast` but doesn't enforce it yet.
 
 ## Brand
 
@@ -72,7 +79,7 @@ Sources and licences (SIL OFL 1.1) are in `../ATTRIBUTION.md`.
 | `hero` | split (copy beside a framed image), cover (wide image, copy on an overlapping card), plain (centred copy, no image) | `eyebrow`, `headline`, `subtext`, `cta_label`, `cta_link`, `secondary_label`, `secondary_link`, `image` |
 | `search-panel` | bar (one row on the primary colour), card (fields in a raised surface card) | `heading`, `button_label`, `show_status`, `show_beds` |
 | `property-grid` | grid (even columns), list (one column), feature (first property twice the size) | `heading`, `intro`, `empty_text`. Places one `property-card` per record. Data argument: `below_fold` (lazy-load even the first photo). |
-| `property-card` | stacked (photo above details, status tag on the photo), wide (photo beside details, price on the right) | `show_type`, `show_address`, `no_price_label`, `rent_suffix`, `area_unit`. Data arguments: `property` (the record), `eager`, `level` (title heading level). |
+| `property-card` | stacked (photo above details, status tag on the photo), wide (photo beside details, price on the right, when the card is at least 36rem wide; stacked in narrower grid cells and on phones) | `show_type`, `show_address`, `no_price_label`, `rent_suffix`, `area_unit`. Data arguments: `property` (the record), `eager`, `level` (title heading level). |
 | `property-gallery` | mosaic (first photo large, the rest in a grid beside it), stack (every photo full width) | `max_photos`. Data argument: `property`. |
 | `facts-table` | table (ruled label and value rows), tiles (one tile per fact, value large) | `heading`, `area_unit`, `no_price_label`, `rent_suffix`, `show_reference`. Data argument: `property`. |
 | `amenities` | grid (cards on the surface colour), checklist (two columns of ticked items) | `heading`, `items` (list of `label`, `text`; up to 8) |
@@ -94,10 +101,32 @@ listing, whose `<h1>` heads it. `search-panel` is placed as `listing-search` on 
 page's amenities describe the area. `agent-card` is placed as `property-agent` (inline, labelled "Your agent", no job title) and as
 `contact-agents` (portrait). `testimonials` is placed as `agent-testimonials` (spotlight, no heading) on agent pages.
 
-## Sample brands
+## Sample brands and data
 
 | File | What it is |
 |---|---|
-| `dev/sites/example-estates.json` | Luxury brokerage: navy and champagne, Playfair Display with Lato, square corners, spacious; stacked header, cover hero, dark footer |
+| `dev/sites/example-estates.json` | Luxury brokerage: navy and champagne, Playfair Display with Lato, square corners, spacious. Stacked header, cover hero, featured grid, split story, checklist amenities, spotlight testimonial, particulars table, dark footer. |
+| `dev/sites/sample-city-rentals.json` | Urban rentals agency: red and yellow, Archivo in capitals with Inter, square corners, compact. Inline header, plain hero, red search bar without buy/rent, list of wide cards, stacked gallery, fact tiles, light footer. |
+| `dev/sites/example-family-homes.json` | Family suburban agency: green and amber, Nunito, 18px rounded corners, comfortable. Inline header, split hero with an offset frame, search card, mosaic gallery, centred story, banner agent profile, warm dark footer. |
 | `dev/site.json` | Same as Example Estates |
 | `dev/data.json` | Eight properties, deliberately uneven: every status, land, price on request, a price as a string, no photos, no agent, an agent without a photo; four agents, one without a photo and one with a long Markdown bio |
+| `dev/data-empty.json`, `data-one.json`, `data-fifty.json` | 0, 1 and 50 properties (with agents; the 50 include every status, land, records without photos and without an agent) |
+| `dev/data-edge.json` | Very long titles, addresses and names; hostile HTML and URLs (`<script>`, `javascript:`, `data:`, a tab inside a scheme); numbers as strings; prices of 0, negative and words; a record with only a slug, one without a slug, a slug with spaces; sold with no photos; land under offer with zero beds; unknown status and type; fields of the wrong shape (address as text, photos as an object, agent as text); accents and symbols; empty strings everywhere; agents with no photo, no slug, only a slug, or hostile contact details |
+
+With `data-empty.json` the record layouts have nothing to show, and `render` reports the record as not found.
+
+## Preview
+
+From this folder:
+
+```text
+opervia-theme dev . --site dev/sites/sample-city-rentals.json --data dev/data.json
+```
+
+Pages: `/`, `/listing`, `/property/<slug>`, `/agent/<slug>`, `/contact`.
+
+## Known limits
+
+The listing doesn't filter, forms are static (no endpoint), a property's agent is a copy embedded in the property, an agent's page
+can't list the agent's properties, the hero image default is a literal `/assets/` path, titles of one very long word aren't shortened in
+`<title>`, and colour contrast is checked by hand. See `../docs/format-requests.md`.

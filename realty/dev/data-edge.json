@@ -1,0 +1,238 @@
+{
+  "properties": [
+    {
+      "slug": "very-long-title",
+      "title": "An exceptionally spacious and thoughtfully extended five-bedroom detached family residence with a self-contained annexe, a double garage and landscaped gardens backing onto open farmland on the edge of the village",
+      "status": "for-sale",
+      "price": 1875000,
+      "type": "house",
+      "beds": 5,
+      "baths": 4,
+      "area": 4320,
+      "address": { "street": "The Old Rectory, Long Lane, off the Northern Bypass behind the Village Green", "city": "Great Example-on-the-Water-Meadows", "region": "Exampleshire and the Western Districts" },
+      "description": "This description runs on deliberately. It is one paragraph long enough to wrap many times on a phone and to test that the meta description is cut cleanly at a word rather than in the middle of a word or an encoded character such as & or é.\n\nSupercalifragilisticexpialidociousandthensomeunbrokenwordthatkeepsgoingwithoutanyspacesatall.",
+      "features": ["A very long feature that describes the triple-aspect sitting room with its original fireplace and window seats", "Annexe", "Double garage"],
+      "photos": [
+        { "url": "/assets/samples/properties/house-white-1.svg", "alt": "", "width": 1200, "height": 800 },
+        { "url": "/assets/samples/properties/interior-living-1.svg", "alt": "Sitting room", "width": 1200, "height": 800 },
+        { "url": "/assets/samples/properties/interior-kitchen-1.svg", "alt": "Kitchen", "width": 1200, "height": 800 },
+        { "url": "/assets/samples/properties/interior-bedroom-1.svg", "alt": "Bedroom", "width": 1200, "height": 800 },
+        { "url": "/assets/samples/properties/land-meadow-1.svg", "alt": "Gardens", "width": 1200, "height": 800 },
+        { "url": "/assets/samples/properties/house-blue-1.svg", "alt": "Annexe", "width": 1200, "height": 800 },
+        { "url": "/assets/samples/properties/house-brick-1.svg", "alt": "Garage", "width": 1200, "height": 800 }
+      ],
+      "agent": { "slug": "long-name-agent", "name": "Maximiliana Alexandrina Placeholder-Examplesworth", "phone": "+1 555 0199 extension 2041" }
+    },
+    {
+      "slug": "hostile-html",
+      "title": "<script>alert('title')</script> Penthouse & \"Terrace\"",
+      "status": "for-rent",
+      "price": 4200,
+      "type": "apartment",
+      "beds": 3,
+      "baths": 2,
+      "area": 1600,
+      "address": { "street": "<img src=x onerror=alert(1)>", "city": "Example City", "region": "EX" },
+      "description": "<script>alert('description')</script>\n\n**Bold** with a [bad link](javascript:alert(1)) and a [good link](/contact).\n\n<iframe src=\"https://example.com\"></iframe>",
+      "features": ["<b>Not bold</b>", "javascript:alert(1)"],
+      "photos": [
+        { "url": "javascript:alert(1)", "alt": "Unsafe photo", "width": 1200, "height": 800 },
+        { "url": "data:image/svg+xml;base64,PHN2Zz48L3N2Zz4=", "alt": "Data URL photo", "width": 1200, "height": 800 },
+        { "url": "java\tscript:alert(1)", "alt": "Tab in scheme", "width": 1200, "height": 800 },
+        { "url": "/assets/samples/properties/apartment-grey-1.svg", "alt": "\" onload=\"alert(1)", "width": 1200, "height": 800 }
+      ],
+      "agent": { "slug": "../../etc/passwd", "name": "<b>Agent</b> \"Quote\"", "phone": "javascript:alert(1)", "photo": { "url": "javascript:alert(1)", "alt": "x" } }
+    },
+    {
+      "slug": "numbers-as-strings",
+      "title": "Townhouse with every number as a string",
+      "status": "for-sale",
+      "price": "389500",
+      "type": "townhouse",
+      "beds": "3",
+      "baths": "2",
+      "area": "1340",
+      "address": { "street": "5 String Street", "city": "Sampletown", "region": "EX" },
+      "photos": [
+        { "url": "/assets/samples/properties/townhouse-terrace-1.svg", "alt": "Front", "width": "1200", "height": "800" }
+      ]
+    },
+    {
+      "title": "Listed without a slug, so it can't be linked",
+      "status": "for-sale",
+      "price": 275000,
+      "type": "apartment",
+      "beds": 2,
+      "baths": 1,
+      "address": { "city": "Sampletown" },
+      "photos": [
+        { "url": "/assets/samples/properties/apartment-sand-1.svg", "alt": "Building", "width": 1200, "height": 800 }
+      ]
+    },
+    {
+      "slug": "only-a-slug"
+    },
+    {
+      "slug": "price-zero",
+      "title": "Price zero shows the no-price label",
+      "status": "for-sale",
+      "price": 0,
+      "type": "house",
+      "beds": 4,
+      "baths": 2,
+      "area": 2100,
+      "address": { "city": "Exampleton" }
+    },
+    {
+      "slug": "price-not-a-number",
+      "title": "Price as words shows the no-price label",
+      "status": "for-sale",
+      "price": "call us",
+      "type": "house",
+      "beds": 3,
+      "baths": 1
+    },
+    {
+      "slug": "price-negative",
+      "title": "Negative price shows the no-price label",
+      "status": "for-rent",
+      "price": -50,
+      "type": "apartment",
+      "beds": 1,
+      "baths": 1
+    },
+    {
+      "slug": "sold-no-photos",
+      "title": "Sold, with no photos and no agent",
+      "status": "sold",
+      "price": 312000,
+      "type": "house",
+      "beds": 2,
+      "baths": 1,
+      "area": 980,
+      "address": { "street": "9 Mill Lane", "city": "Sampletown", "region": "EX" },
+      "photos": []
+    },
+    {
+      "slug": "under-offer-land",
+      "title": "Paddock under offer, with zero beds and baths",
+      "status": "under-offer",
+      "price": 95000,
+      "type": "land",
+      "beds": 0,
+      "baths": 0,
+      "area": 21780,
+      "address": { "street": "Off Meadow Lane", "city": "Little Example" },
+      "photos": [
+        { "url": "/assets/samples/properties/land-meadow-1.svg", "alt": "The paddock", "width": 1200, "height": 800 }
+      ],
+      "agent": { "name": "Agent Without Photo Or Slug", "phone": "+1 555 0177" }
+    },
+    {
+      "slug": "unknown-status-and-type",
+      "title": "Unknown status and type show no tag and no type",
+      "status": "let-agreed",
+      "price": 1100,
+      "type": "houseboat",
+      "beds": 1,
+      "baths": 1,
+      "photos": [
+        { "url": "/assets/samples/properties/house-blue-1.svg" }
+      ]
+    },
+    {
+      "slug": "wrong-shapes",
+      "title": "Fields of the wrong shape",
+      "status": "for-sale",
+      "price": 199000,
+      "type": "apartment",
+      "beds": 1,
+      "address": "12 High Street, Sampletown",
+      "description": 12345,
+      "features": "Balcony",
+      "photos": { "url": "/assets/samples/properties/apartment-grey-1.svg" },
+      "agent": "Alex Sample"
+    },
+    {
+      "slug": "flat 3 high street",
+      "status": "for-rent",
+      "price": 1350,
+      "type": "apartment",
+      "beds": 1,
+      "baths": 1,
+      "area": 540,
+      "address": { "street": "Flat 3, 41 High Street", "city": "Example City" },
+      "description": "A slug with spaces is escaped in links."
+    },
+    {
+      "slug": "accents-and-symbols",
+      "title": "Château Rouge: 3 chambres & jardin, « vue mer »",
+      "status": "for-sale",
+      "price": 640000,
+      "type": "house",
+      "beds": 3,
+      "baths": 2,
+      "area": 1900,
+      "address": { "street": "4 Rue de l'Église", "city": "Saint-Étienne-sur-Mer", "region": "EX" },
+      "description": "Une maison *lumineuse* près de la plage. Prix « à débattre ».",
+      "photos": [
+        { "url": "/assets/samples/properties/house-brick-1.svg", "alt": "Façade", "width": 1200, "height": 800 }
+      ]
+    },
+    {
+      "slug": "empty-strings",
+      "title": "",
+      "status": "",
+      "price": "",
+      "type": "",
+      "beds": "",
+      "baths": "",
+      "area": "",
+      "address": { "street": "", "city": "", "region": "" },
+      "description": "",
+      "features": ["", ""],
+      "photos": [ { "url": "", "alt": "" } ],
+      "agent": { "slug": "", "name": "", "phone": "" }
+    }
+  ],
+  "agents": [
+    {
+      "slug": "long-name-agent",
+      "name": "Maximiliana Alexandrina Placeholder-Examplesworth",
+      "title": "Senior Partner, Head of Country Houses, Equestrian Property and New Developments across the Western Districts",
+      "phone": "+1 555 0199 extension 2041",
+      "email": "maximiliana.alexandrina.placeholder-examplesworth@long-subdomain.example.com",
+      "bio": "A long bio.\n\n- one\n- two\n- three\n\nSupercalifragilisticexpialidociousandthensomeunbrokenwordthatkeepsgoingwithoutanyspacesatall.",
+      "languages": ["English", "French", "German", "Italian", "Portuguese", "Spanish", "Dutch", "Polish"],
+      "areas": ["Great Example-on-the-Water-Meadows", "Little Example", "Exampleton", "Port Example"]
+    },
+    {
+      "slug": "hostile-agent",
+      "name": "<script>alert('name')</script> Hostile",
+      "title": "<b>Title</b>",
+      "phone": "javascript:alert(1)",
+      "email": "javascript:alert(1)",
+      "photo": { "url": "javascript:alert(1)", "alt": "<script>" },
+      "bio": "<script>alert('bio')</script>\n\n[bad](javascript:alert(1))",
+      "languages": "English",
+      "areas": null
+    },
+    {
+      "name": "Agent Without A Slug",
+      "title": "Listed, not linked",
+      "phone": "+1 555 0178"
+    },
+    {
+      "slug": "only-a-slug-agent"
+    },
+    {
+      "slug": "numbers-agent",
+      "name": "Numeric Photo Sizes",
+      "phone": 15550179,
+      "photo": { "url": "/assets/samples/agents/sam-placeholder.svg", "alt": "Numeric", "width": "400", "height": "400" },
+      "bio": 42,
+      "languages": [1, 2],
+      "areas": ["", "Sampletown"]
+    }
+  ]
+}

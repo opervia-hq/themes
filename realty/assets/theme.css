@@ -224,21 +224,15 @@ ul { margin: 0; padding: 0; }
 
 .card--stacked .card__body { padding-inline: 0.125rem; }
 
-.card--wide {
-  display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr) auto; gap: calc(var(--gap) * 1.25);
-  align-items: center; padding-bottom: calc(var(--gap) * 1.25);
-  border-bottom: 1px solid color-mix(in srgb, var(--color-text) 14%, transparent);
-}
-.card--wide .card__body { padding: 0; }
-.card--wide .card__price { order: 0; grid-column: 3; grid-row: 1; text-align: right; font-size: 1.5rem; white-space: nowrap; }
-.card--wide .card__title { font-size: 1.3rem; }
-@media (max-width: 700px) {
-  .card--wide { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
-  .card--wide .card__price { grid-column: 2; grid-row: auto; text-align: left; font-size: 1.2rem; white-space: normal; }
-}
-@media (max-width: 460px) {
-  .card--wide { grid-template-columns: 1fr; }
-  .card--wide .card__price { grid-column: auto; }
+/* wide: photo beside the details when the card has room (a list, a wide column); stacked in a narrow grid cell or on a phone,
+   so a brand can choose it for every card without breaking grids. The card's grid cell is the container. */
+.listings__items > li { container-type: inline-size; }
+.card--wide { padding-bottom: calc(var(--gap) * 1.25); border-bottom: 1px solid color-mix(in srgb, var(--color-text) 14%, transparent); }
+@container (min-width: 36rem) {
+  .card--wide { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: calc(var(--gap) * 1.25); align-items: center; }
+  .card--wide .card__body { padding: 0; }
+  .card--wide .card__price { align-self: flex-end; text-align: right; font-size: 1.5rem; }
+  .card--wide .card__title { font-size: 1.3rem; }
 }
 
 /* ---------- search-panel ---------- */

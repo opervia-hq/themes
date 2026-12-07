@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 56" width="250" height="56" role="img" aria-label="Example Family Homes">
+  <path d="M6 30 L28 10 L50 30 V48 Q50 52 46 52 H10 Q6 52 6 48Z" fill="#2F6B4F"/>
+  <path d="M20 52 V40 Q20 34 28 34 Q36 34 36 40 V52Z" fill="#F4B860"/>
+  <circle cx="28" cy="24" r="4" fill="#FFFBF4"/>
+  <text x="60" y="28" font-family="'Trebuchet MS', Verdana, sans-serif" font-weight="700" font-size="20" fill="#2F6B4F">Example</text>
+  <text x="60" y="47" font-family="'Trebuchet MS', Verdana, sans-serif" font-size="14" fill="#3B2F2A">Family Homes</text>
+</svg>

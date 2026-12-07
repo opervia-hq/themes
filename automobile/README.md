@@ -27,13 +27,29 @@ A price of 0, missing, negative or not a number shows the "no price" label. Phot
 | `color.text` | color | `#1B1F24` | body text, dark footer, overlay hero |
 | `color.background` | color | `#FFFFFF` | page background, text on primary |
 | `color.surface` | color | `#F3F5F8` | cards, panels, hero background |
-| `font.heading` | font | `Montserrat` | options: Inter, Montserrat, Oswald, Merriweather (serif), Lora (serif), Work Sans |
-| `font.body` | font | `Inter` | options: Inter, Open Sans, Work Sans, Merriweather (serif), Lora (serif) |
+| `font.heading` | font | `Montserrat` | headings, brand name, spotlight quote, stat (options below) |
+| `font.body` | font | `Inter` | body text (options below) |
 | `radius` | length | `6px` | corners of buttons, cards and panels |
 | `density` | choice | `comfortable` | compact, comfortable, spacious: the spacing scale |
 
-Fonts are named, not loaded yet: the theme ships no font files, so a font that isn't installed falls back to the option's
-generic family (`serif` for Merriweather and Lora, `sans-serif` for the rest).
+### Fonts
+
+Every font option is self-hosted in `assets/fonts/<family>/` (Latin subset, `.woff2`, normal style). `{% theme_styles %}`
+writes `@font-face` rules only for the heading and body fonts a site chooses, and the browser downloads only the weights it uses.
+
+| Font | `font.heading` | `font.body` | Fallback | Weights shipped | Bytes |
+|---|---|---|---|---|---|
+| Inter | yes | yes | `sans-serif` | 400, 700 | 48,020 |
+| Montserrat | yes | | `sans-serif` | 400, 700 | 37,604 |
+| Oswald | yes | | `sans-serif` | 700 (heading only) | 12,672 |
+| Merriweather | yes | yes | `serif` | 400, 700 | 97,828 |
+| Lora | yes | yes | `serif` | 400, 700 | 42,192 |
+| Work Sans | yes | yes | `sans-serif` | 400, 700 | 40,740 |
+| Open Sans | | yes | `sans-serif` | 400, 700 | 36,844 |
+
+At most, a brand loads its two fonts' files: Example Motors (Montserrat + Inter) 85,624 bytes, Summit Trucks (Oswald +
+Work Sans) 53,412, Harbor Electric (Lora + Work Sans) 82,932. The heaviest pairing, Merriweather headings with Inter body,
+is 145,848 bytes. Sources and licences (SIL OFL 1.1) are in `../ATTRIBUTION.md`.
 Each sample brand passes WCAG AA (4.5:1) for every colour pairing the theme uses; a new brand must be checked the same way,
 because the format accepts `guardrails.contrast` but doesn't enforce it yet.
 
@@ -94,4 +110,4 @@ opervia-theme dev . --site dev/sites/summit-trucks.json --data dev/data.json
 ## Known limits
 
 Forms are static (the format has no endpoint), the listing doesn't filter, the hero image default is a literal `/assets/` path,
-fonts aren't shipped, and colour contrast is checked by hand. See `../docs/format-requests.md`.
+and colour contrast is checked by hand. See `../docs/format-requests.md`.

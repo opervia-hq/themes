@@ -17,10 +17,6 @@ Things a theme needed that the Theme Kit spec does not support yet. One entry pe
 - **Need:** a brand team can pick token colours that fail WCAG AA; nothing warns them.
 - **Workaround:** contrast checked by hand for the three sample brands (all pairs pass 4.5:1). The README tells brand teams to check.
 
-### Font files aren't shipped yet
-- **Need:** Summit picks Oswald and Harbor picks Lora, but unless the visitor has them installed both show a generic font, so brands look more alike than designed.
-- **Status:** format v1 now supports self-hosted fonts per option (`files` in a `font` option, `@font-face` for the chosen option only). The theme uses option objects for their `fallback` (Merriweather and Lora fall back to `serif`) but ships no `.woff2` files yet: bundling third-party fonts needs a licensing decision (all options are SIL Open Font License fonts) and an `ATTRIBUTION.md` entry per font.
-
 ## Resolved in format v1
 
 Settled by the Theme Kit's decision 0003 and used by `automobile`:
@@ -34,3 +30,4 @@ Settled by the Theme Kit's decision 0003 and used by `automobile`:
 | No absolute site URL for canonical links and sharing | `site.url` and `absolute_url`: `head` writes an absolute canonical link and `og:url` when the host supplies the address. |
 | A component can't be placed twice with different settings, or be given a record | Section ids (`inventory-grid` as `home-inventory`) and data arguments (`{% section "vehicle-card", vehicle: vehicle %}`; the card is now a component with variants). |
 | Rich text is encoded as plain text | `richtext` is a Markdown subset: `about-story.body` replaces `paragraph_1…3`. |
+| Font tokens name fonts but nothing loads them | Self-hosted fonts per option: every option ships its `.woff2` files in `assets/fonts/`, and only the chosen fonts get `@font-face` rules. |

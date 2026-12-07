@@ -1,0 +1,7 @@
+{%- comment -%}
+  Argument: property. Street, city and region joined by commas; blank parts are left out.
+{%- endcomment -%}
+{%- assign sep = "" -%}
+{%- if property.address.street != blank -%}{{ property.address.street }}{%- assign sep = ", " -%}{%- endif -%}
+{%- if property.address.city != blank -%}{{ sep }}{{ property.address.city }}{%- assign sep = ", " -%}{%- endif -%}
+{%- if property.address.region != blank -%}{{ sep }}{{ property.address.region }}{%- endif -%}

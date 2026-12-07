@@ -1,3 +1,6 @@
+---
+{ "data": { "source": "properties", "mode": "list", "pageSize": 6 } }
+---
 <!doctype html>
 <html lang="en">
 {% render "head", title: "", description: site.brand.tagline, path: "/" %}
@@ -6,6 +9,14 @@
   {% section "site-header" %}
   <main id="main">
     {% section "hero" %}
+    {% section "search-panel" %}
+    <section class="band">
+      <div class="wrap">
+        {% section "property-grid", id: "home-featured", below_fold: true %}
+        {%- if records.size > 0 %}<p class="band__more"><a class="btn btn--line" href="/listing">See all properties</a></p>{% endif %}
+      </div>
+    </section>
+    {% section "amenities" %}
   </main>
   {% section "site-footer" %}
 </body>

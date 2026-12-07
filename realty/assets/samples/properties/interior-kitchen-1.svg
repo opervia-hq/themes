@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Illustration of a kitchen with an island">
+  <rect width="1200" height="800" fill="#F6F3EE"/>
+  <rect y="600" width="1200" height="200" fill="#D9D2C5"/>
+  <rect x="100" y="200" width="1000" height="120" fill="#E9E4DA" stroke="#B9B0A0" stroke-width="6"/>
+  <rect x="100" y="420" width="1000" height="180" fill="#40566A"/>
+  <rect x="100" y="410" width="1000" height="16" fill="#F4F1EA"/>
+  <rect x="350" y="560" width="500" height="140" fill="#40566A"/>
+  <rect x="340" y="548" width="520" height="16" fill="#F4F1EA"/>
+</svg>

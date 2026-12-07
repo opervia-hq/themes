@@ -1,0 +1,7 @@
+{
+  "name": "property-gallery",
+  "variants": ["mosaic", "stack"],
+  "fields": {
+    "max_photos": { "type": "number", "default": 9 }
+  }
+}

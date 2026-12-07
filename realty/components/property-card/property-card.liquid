@@ -1,0 +1,43 @@
+{%- comment -%}
+  One property. Data arguments: property (the record), eager (don't lazy-load the photo),
+  level (heading level of the title: 2 or 3, default 3).
+  stacked: photo above the details, status tag on the photo.
+  wide:    photo beside the details, price set large on the right.
+  Only the title is a link; the whole card is clickable through it. A record without a slug is shown, not linked.
+{%- endcomment -%}
+{%- capture title -%}{% render "property-title", property: property %}{%- endcapture -%}
+{%- capture address -%}{% render "property-address", property: property %}{%- endcapture -%}
+{%- capture facts -%}{% render "property-facts", property: property, area_unit: fields.area_unit %}{%- endcapture -%}
+{%- capture kind -%}{% if fields.show_type %}{% render "property-type", property: property %}{% endif %}{%- endcapture -%}
+{%- assign photo = nil -%}
+{%- for p in property.photos -%}
+  {%- assign candidate = p.url | safe_url -%}
+  {%- if candidate != blank -%}{%- assign photo = p -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{%- assign photo_url = photo.url | safe_url -%}
+{%- if level == 2 -%}{%- assign h = "h2" -%}{%- else -%}{%- assign h = "h3" -%}{%- endif -%}
+<article class="card card--{{ variant }}">
+  <div class="card__media">
+    {%- if photo_url != blank -%}
+      {%- assign w = photo.width | plus: 0 -%}{%- assign ht = photo.height | plus: 0 -%}
+      {%- if w < 1 or ht < 1 -%}{%- assign w = 1200 -%}{%- assign ht = 800 -%}{%- endif -%}
+      <img src="{{ photo_url }}" alt="{% if photo.alt != blank %}{{ photo.alt }}{% else %}{{ title }}{% endif %}" width="{{ w }}" height="{{ ht }}"{% unless eager %} loading="lazy"{% endunless %}>
+    {%- else -%}
+      <img src="{{ "no-photo.svg" | asset_url }}" alt="" width="1200" height="800"{% unless eager %} loading="lazy"{% endunless %}>
+    {%- endif -%}
+    {%- render "property-status", status: property.status -%}
+  </div>
+  <div class="card__body">
+    <p class="card__price">{% render "property-price", property: property, no_price_label: fields.no_price_label, rent_suffix: fields.rent_suffix %}</p>
+    <{{ h }} class="card__title">
+      {%- if property.slug != blank -%}<a href="/property/{{ property.slug | url_encode }}">{{ title }}</a>{%- else -%}{{ title }}{%- endif -%}
+    </{{ h }}>
+    {%- if fields.show_address and address != blank -%}<p class="card__address">{{ address }}</p>{%- endif -%}
+    {%- if facts != blank or kind != blank -%}
+    <ul class="card__facts">
+      {%- if kind != blank -%}<li>{{ kind }}</li>{%- endif -%}
+      {{- facts -}}
+    </ul>
+    {%- endif -%}
+  </div>
+</article>

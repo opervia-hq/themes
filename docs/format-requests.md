@@ -24,6 +24,21 @@ Things a theme needed that the Theme Kit spec does not support yet. One entry pe
 - **Why:** same as `automobile`: a field default is a plain URL, not resolved like `asset_url`.
 - **Workaround:** literal `/assets/hero-home.svg` in the schema default.
 
+### A record layout can't look up a related record
+- **Need:** a `property` page shows its listing agent (name, photo, phone, link to the agent's page), and the agent's full record lives in the `agents` list.
+- **Why:** a layout's front matter names one `data.source`, and templates only see `records` or `record` from it. There is no way to fetch a record from another list by key.
+- **Workaround:** each property embeds a summary of its agent (`agent: { slug, name, phone, photo }`), copied from `agents` by whoever produces the data. No join is faked in Liquid. Each copy can drift from the agent's own record, and the data is bigger. A second, named data source per layout, or a lookup filter by list and key, would fix it.
+
+### Search can't filter the listing
+- **Need:** `search-panel` sends type, status, bedrooms and location to `/listing`, which should show only matching properties.
+- **Why:** same as `automobile`: templates can't read the query string, and front matter can't filter a list.
+- **Workaround:** a complete, labelled `GET /listing` form; the listing shows every property.
+
+### No plain-text form of captured markup
+- **Need:** the meta description of a property page is built from captured snippet output (title, address, facts, price) and should be plain text.
+- **Why:** captured text is encoded once; a filter such as `strip_html` turns it back into ordinary text, which is encoded again, so `&` came out as `&amp;amp;` in the meta tag. Rich text has the same rule.
+- **Workaround:** `head` doesn't filter the description with `strip_html`; callers build it from plain values. A filter that turns markup into plain text without re-encoding would make this safe to write.
+
 ## Resolved in format v1
 
 Settled by the Theme Kit's decision 0003 and used by `automobile`:

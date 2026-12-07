@@ -9,7 +9,8 @@
   <title>{{ page_title }}</title>
   <meta property="og:title" content="{{ page_title }}">
   {%- if description != blank -%}
-  {%- assign summary = description | strip_html | strip_newlines | truncate: 158 -%}
+  {%- comment -%} description is plain text (callers strip markup), so it isn't filtered with strip_html, which would encode captured text twice. {%- endcomment -%}
+  {%- assign summary = description | strip_newlines | truncate: 158 -%}
   <meta name="description" content="{{ summary }}">
   <meta property="og:description" content="{{ summary }}">
   {%- endif -%}

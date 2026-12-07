@@ -1,0 +1,9 @@
+{%- comment -%}
+  Argument: property. The type as a label; an unknown type writes nothing.
+{%- endcomment -%}
+{%- case property.type -%}
+  {%- when "house" -%}House
+  {%- when "apartment" -%}Apartment
+  {%- when "townhouse" -%}Townhouse
+  {%- when "land" -%}Land
+{%- endcase -%}

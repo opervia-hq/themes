@@ -1,0 +1,50 @@
+{%- comment -%}
+  A property search form that sends GET /listing. The format has no request context, so the listing
+  can't filter yet (see docs/format-requests.md); the form is still complete and labelled.
+  bar:  one row of fields across the page on the primary colour.
+  card: fields stacked in a raised card.
+{%- endcomment -%}
+<section class="finder finder--{{ variant }}" aria-labelledby="finder-title">
+  <div class="wrap">
+    <form class="finder__form" action="/listing" method="get">
+      <h2 id="finder-title" class="finder__title">{{ fields.heading | default: "Search properties" }}</h2>
+      <div class="finder__field finder__field--wide">
+        <label for="finder-where">Location</label>
+        <input id="finder-where" name="where" type="search" placeholder="Town, area or street" autocomplete="off">
+      </div>
+      <div class="finder__field">
+        <label for="finder-type">Type</label>
+        <select id="finder-type" name="type">
+          <option value="">Any type</option>
+          <option value="house">House</option>
+          <option value="apartment">Apartment</option>
+          <option value="townhouse">Townhouse</option>
+          <option value="land">Land</option>
+        </select>
+      </div>
+      {%- if fields.show_status -%}
+      <div class="finder__field">
+        <label for="finder-status">Buy or rent</label>
+        <select id="finder-status" name="status">
+          <option value="">Buy or rent</option>
+          <option value="for-sale">To buy</option>
+          <option value="for-rent">To rent</option>
+        </select>
+      </div>
+      {%- endif -%}
+      {%- if fields.show_beds -%}
+      <div class="finder__field">
+        <label for="finder-beds">Bedrooms</label>
+        <select id="finder-beds" name="beds">
+          <option value="">Any</option>
+          <option value="1">1+</option>
+          <option value="2">2+</option>
+          <option value="3">3+</option>
+          <option value="4">4+</option>
+        </select>
+      </div>
+      {%- endif -%}
+      <button class="btn btn--solid finder__submit" type="submit">{{ fields.button_label | default: "Search" }}</button>
+    </form>
+  </div>
+</section>

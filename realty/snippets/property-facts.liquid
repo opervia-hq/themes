@@ -1,0 +1,10 @@
+{%- comment -%}
+  Arguments: property, area_unit. List items for bedrooms, bathrooms and floor area; each is left out
+  when missing, zero or not a number (so land shows only its area, or nothing).
+{%- endcomment -%}
+{%- assign beds = property.beds | plus: 0 -%}
+{%- assign baths = property.baths | plus: 0 -%}
+{%- assign area = property.area | plus: 0 -%}
+{%- if beds > 0 -%}<li>{{ beds }} {% if beds == 1 %}bed{% else %}beds{% endif %}</li>{%- endif -%}
+{%- if baths > 0 -%}<li>{{ baths }} {% if baths == 1 %}bath{% else %}baths{% endif %}</li>{%- endif -%}
+{%- if area > 0 -%}<li>{{ area | number }} {{ area_unit | default: "sq ft" }}</li>{%- endif -%}

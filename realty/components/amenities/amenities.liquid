@@ -1,0 +1,22 @@
+{%- comment -%}
+  A list of amenities from the site: what the area offers, or what every home includes.
+  grid:      cards with a bold label and a line of text.
+  checklist: two columns of ticked items, label then text.
+  Items without a label are skipped; the component writes nothing when no item has one.
+{%- endcomment -%}
+{%- assign count = 0 -%}
+{%- for item in fields.items -%}{%- if item.label != blank -%}{%- assign count = count | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- if count > 0 -%}
+<section class="perks perks--{{ variant }}">
+  <div class="wrap">
+    {%- if fields.heading != blank -%}<h2>{{ fields.heading }}</h2>{%- endif -%}
+    <ul class="perks__items">
+      {%- for item in fields.items -%}
+        {%- if item.label != blank -%}
+        <li><strong>{{ item.label }}</strong>{%- if item.text != blank -%}<span>{{ item.text }}</span>{%- endif -%}</li>
+        {%- endif -%}
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+{%- endif -%}

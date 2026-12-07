@@ -1,0 +1,139 @@
+{
+  "properties": [
+    {
+      "slug": "14-maple-avenue",
+      "title": "Four-bedroom family home on Maple Avenue",
+      "status": "for-sale",
+      "price": 625000,
+      "type": "house",
+      "beds": 4,
+      "baths": 3,
+      "area": 2450,
+      "address": { "street": "14 Maple Avenue", "city": "Sampletown", "region": "EX" },
+      "description": "A bright, well-kept family home on a quiet, tree-lined avenue, a short walk from the park and both local schools.\n\nThe ground floor is **open plan at the back**, with a kitchen that looks onto the garden. Upstairs are four double bedrooms, two with their own bathrooms.\n\n- Garden of about 90 feet, facing south\n- Garage and driveway for two cars\n- New boiler and windows in the last five years",
+      "features": ["South-facing garden", "Garage", "Open-plan kitchen", "Two en-suite bathrooms", "Close to schools"],
+      "photos": [
+        { "url": "/assets/samples/properties/house-blue-1.svg", "alt": "Front of the house with its blue door", "width": 1200, "height": 800 },
+        { "url": "/assets/samples/properties/interior-living-1.svg", "alt": "Living room with garden views", "width": 1200, "height": 800 },
+        { "url": "/assets/samples/properties/interior-kitchen-1.svg", "alt": "Kitchen with central island", "width": 1200, "height": 800 },
+        { "url": "/assets/samples/properties/interior-bedroom-1.svg", "alt": "Main bedroom", "width": 1200, "height": 800 }
+      ],
+      "agent": { "slug": "alex-sample", "name": "Alex Sample", "phone": "+1 555 0151", "photo": { "url": "/assets/samples/agents/alex-sample.svg", "alt": "Alex Sample", "width": 400, "height": 400 } }
+    },
+    {
+      "slug": "harbour-view-apartment",
+      "title": "Two-bedroom apartment with harbour views",
+      "status": "for-rent",
+      "price": 2350,
+      "type": "apartment",
+      "beds": 2,
+      "baths": 2,
+      "area": 980,
+      "address": { "street": "Apartment 9, 2 Quay Street", "city": "Port Example", "region": "EX" },
+      "description": "A seventh-floor apartment with a balcony over the harbour. Available unfurnished from the first of next month, on a twelve-month lease.\n\nThe building has a concierge, a gym and secure bike storage.",
+      "features": ["Balcony", "Concierge", "Gym in the building", "Bike storage", "Pets considered"],
+      "photos": [
+        { "url": "/assets/samples/properties/apartment-grey-1.svg", "alt": "The apartment building from the street", "width": 1200, "height": 800 },
+        { "url": "/assets/samples/properties/interior-living-1.svg", "alt": "Living room opening onto the balcony", "width": 1200, "height": 800 }
+      ],
+      "agent": { "slug": "priya-example", "name": "Priya Example", "phone": "+1 555 0152", "photo": { "url": "/assets/samples/agents/priya-example.svg", "alt": "Priya Example", "width": 400, "height": 400 } }
+    },
+    {
+      "slug": "3-orchard-row",
+      "title": "Three-bedroom townhouse in Orchard Row",
+      "status": "under-offer",
+      "price": 489000,
+      "type": "townhouse",
+      "beds": 3,
+      "baths": 2,
+      "area": 1620,
+      "address": { "street": "3 Orchard Row", "city": "Sampletown", "region": "EX" },
+      "description": "The middle house of a smart terrace of three, finished in 2019. An offer has been accepted, but we are still taking viewings as a backup.",
+      "features": ["Built in 2019", "Roof terrace", "Allocated parking"],
+      "photos": [
+        { "url": "/assets/samples/properties/townhouse-terrace-1.svg", "alt": "The terrace of three townhouses", "width": 1200, "height": 800 },
+        { "url": "/assets/samples/properties/interior-kitchen-1.svg", "alt": "Kitchen", "width": 1200, "height": 800 }
+      ],
+      "agent": { "slug": "alex-sample", "name": "Alex Sample", "phone": "+1 555 0151", "photo": { "url": "/assets/samples/agents/alex-sample.svg", "alt": "Alex Sample", "width": 400, "height": 400 } }
+    },
+    {
+      "slug": "meadow-lane-plot",
+      "title": "One-acre building plot off Meadow Lane",
+      "status": "for-sale",
+      "price": 185000,
+      "type": "land",
+      "area": 43560,
+      "address": { "street": "Meadow Lane", "city": "Little Example", "region": "EX" },
+      "description": "A level, one-acre plot with outline planning permission for one detached home. Mains water and electricity at the boundary.",
+      "features": ["Outline planning permission", "Services at the boundary", "Open countryside views"],
+      "photos": [
+        { "url": "/assets/samples/properties/land-meadow-1.svg", "alt": "The plot, with the sale board at the gate", "width": 1200, "height": 800 }
+      ],
+      "agent": { "slug": "sam-placeholder", "name": "Sam Placeholder", "phone": "+1 555 0153", "photo": { "url": "/assets/samples/agents/sam-placeholder.svg", "alt": "Sam Placeholder", "width": 400, "height": 400 } }
+    },
+    {
+      "slug": "hillcrest-house",
+      "title": "Hillcrest House, a six-bedroom residence with grounds",
+      "status": "for-sale",
+      "type": "house",
+      "beds": 6,
+      "baths": 5,
+      "area": 5800,
+      "address": { "street": "Hillcrest Road", "city": "Exampleton", "region": "EX" },
+      "description": "A substantial detached residence set in **two acres of landscaped grounds**, with a pool house and a separate guest cottage.\n\nPrice on application. Viewings by appointment only.",
+      "features": ["Two acres of grounds", "Pool house", "Guest cottage", "Wine cellar", "Electric gates"],
+      "photos": [
+        { "url": "/assets/samples/properties/house-white-1.svg", "alt": "Hillcrest House from the lawn", "width": 1200, "height": 800 },
+        { "url": "/assets/samples/properties/interior-living-1.svg", "alt": "Drawing room", "width": 1200, "height": 800 },
+        { "url": "/assets/samples/properties/interior-kitchen-1.svg", "alt": "Kitchen and breakfast room", "width": 1200, "height": 800 },
+        { "url": "/assets/samples/properties/interior-bedroom-1.svg", "alt": "Principal bedroom", "width": 1200, "height": 800 },
+        { "url": "/assets/samples/properties/land-meadow-1.svg", "alt": "Grounds and paddock", "width": 1200, "height": 800 }
+      ],
+      "agent": { "slug": "priya-example", "name": "Priya Example", "phone": "+1 555 0152", "photo": { "url": "/assets/samples/agents/priya-example.svg", "alt": "Priya Example", "width": 400, "height": 400 } }
+    },
+    {
+      "slug": "22-elm-street",
+      "title": "Two-bedroom cottage on Elm Street",
+      "status": "sold",
+      "price": 342000,
+      "type": "house",
+      "beds": 2,
+      "baths": 1,
+      "area": 1100,
+      "address": { "street": "22 Elm Street", "city": "Sampletown", "region": "EX" },
+      "description": "Sold in nine days after a first open house.",
+      "photos": [
+        { "url": "/assets/samples/properties/house-brick-1.svg", "alt": "The brick cottage from the street", "width": 1200, "height": 800 }
+      ]
+    },
+    {
+      "slug": "city-studio-5b",
+      "title": "Studio apartment near Central Station",
+      "status": "for-rent",
+      "price": "1450",
+      "type": "apartment",
+      "baths": 1,
+      "area": 420,
+      "address": { "street": "Flat 5B, 40 Station Road", "city": "Example City" },
+      "description": "A compact studio two minutes from the station. Bills included except electricity.",
+      "features": ["Bills included", "Furnished"],
+      "photos": [
+        { "url": "/assets/samples/properties/apartment-sand-1.svg", "alt": "The building on Station Road", "width": 1200, "height": 800 }
+      ],
+      "agent": { "slug": "jordan-doe", "name": "Jordan Doe", "phone": "+1 555 0154" }
+    },
+    {
+      "slug": "garden-flat-7-park-road",
+      "title": "One-bedroom garden flat on Park Road",
+      "status": "for-sale",
+      "price": 299000,
+      "type": "apartment",
+      "beds": 1,
+      "baths": 1,
+      "area": 650,
+      "address": { "street": "7 Park Road", "city": "Sampletown", "region": "EX" },
+      "description": "A ground-floor flat with its own garden. Photos to follow.",
+      "agent": { "slug": "sam-placeholder", "name": "Sam Placeholder", "phone": "+1 555 0153", "photo": { "url": "/assets/samples/agents/sam-placeholder.svg", "alt": "Sam Placeholder", "width": 400, "height": 400 } }
+    }
+  ]
+}

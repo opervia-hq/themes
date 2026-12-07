@@ -1,0 +1,26 @@
+---
+{ "data": { "source": "properties", "mode": "list", "pageSize": 48 } }
+---
+<!doctype html>
+<html lang="en">
+{% render "head", title: "Properties", description: "Homes and land for sale and to rent.", path: "/listing" %}
+<body class="density-{{ site.tokens.density }}">
+  <a class="skip" href="#main">Skip to content</a>
+  {% section "site-header" %}
+  <main id="main">
+    <div class="wrap page-head">
+      <h1>Properties</h1>
+      {%- if records.size > 0 %}
+      <p class="page-head__count">Showing {{ records.size }} {% if records.size == 1 %}property{% else %}properties{% endif %}</p>
+      {%- endif %}
+    </div>
+    {% section "search-panel", id: "listing-search" %}
+    <section class="band band--tight" aria-label="Results">
+      <div class="wrap">
+        {% section "property-grid" %}
+      </div>
+    </section>
+  </main>
+  {% section "site-footer" %}
+</body>
+</html>

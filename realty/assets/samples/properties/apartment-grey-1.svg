@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Illustration of a modern apartment building">
+  <rect width="1200" height="800" fill="#D6E4EE"/>
+  <path d="M0 600 C300 570 700 590 1200 575 V800 H0Z" fill="#B5C9A8"/>
+  <path d="M0 660 C400 640 800 670 1200 650 V800 H0Z" fill="#9AB78D"/>
+  <rect x="350" y="130" width="500" height="500" fill="#B9C1C8"/>
+  <rect x="350" y="120" width="500" height="16" fill="#5E6B77"/>
+  <rect x="380" y="170" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="495" y="170" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="610" y="170" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="725" y="170" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="380" y="255" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="495" y="255" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="610" y="255" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="725" y="255" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="380" y="340" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="495" y="340" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="610" y="340" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="725" y="340" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="380" y="425" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="495" y="425" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="610" y="425" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="725" y="425" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="380" y="510" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="495" y="510" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="610" y="510" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="725" y="510" width="70" height="55" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="370" y="228" width="460" height="8" fill="#5E6B77"/>
+  <rect x="370" y="313" width="460" height="8" fill="#5E6B77"/>
+  <rect x="370" y="398" width="460" height="8" fill="#5E6B77"/>
+  <rect x="370" y="483" width="460" height="8" fill="#5E6B77"/>
+  <rect x="370" y="568" width="460" height="8" fill="#5E6B77"/>
+  <rect x="560" y="570" width="80" height="60" fill="#5E6B77"/>
+  <rect x="120" y="300" width="170" height="330" fill="#CBD3DA"/>
+  <rect x="910" y="250" width="180" height="380" fill="#C4CDD5"/>
+</svg>

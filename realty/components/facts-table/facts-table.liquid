@@ -1,0 +1,25 @@
+{%- comment -%}
+  A property's facts. Data argument: property.
+  table: a ruled two-column list of label and value.
+  tiles: each fact on its own tile, value large above its label.
+  Rows without a value are left out, so land has no bedroom or bathroom rows.
+{%- endcomment -%}
+{%- assign beds = property.beds | plus: 0 -%}
+{%- assign baths = property.baths | plus: 0 -%}
+{%- assign area = property.area | plus: 0 -%}
+{%- capture kind -%}{% render "property-type", property: property %}{%- endcapture -%}
+{%- capture status -%}{% render "property-status", status: property.status %}{%- endcapture -%}
+{%- capture location -%}{% if property.address.city != blank %}{{ property.address.city }}{% if property.address.region != blank %}, {{ property.address.region }}{% endif %}{% elsif property.address.region != blank %}{{ property.address.region }}{% endif %}{%- endcapture -%}
+<section class="facts facts--{{ variant }}" aria-labelledby="facts-title">
+  <h2 id="facts-title">{{ fields.heading | default: "Key facts" }}</h2>
+  <dl>
+    <div><dt>Price</dt><dd>{% render "property-price", property: property, no_price_label: fields.no_price_label, rent_suffix: fields.rent_suffix %}</dd></div>
+    {%- if status != blank -%}<div><dt>Status</dt><dd>{{ status }}</dd></div>{%- endif -%}
+    {%- if kind != blank -%}<div><dt>Type</dt><dd>{{ kind }}</dd></div>{%- endif -%}
+    {%- if beds > 0 -%}<div><dt>Bedrooms</dt><dd>{{ beds }}</dd></div>{%- endif -%}
+    {%- if baths > 0 -%}<div><dt>Bathrooms</dt><dd>{{ baths }}</dd></div>{%- endif -%}
+    {%- if area > 0 -%}<div><dt>{% if property.type == "land" %}Plot size{% else %}Floor area{% endif %}</dt><dd>{{ area | number }} {{ fields.area_unit | default: "sq ft" }}</dd></div>{%- endif -%}
+    {%- if location != blank -%}<div><dt>Location</dt><dd>{{ location }}</dd></div>{%- endif -%}
+    {%- if fields.show_reference and property.slug != blank -%}<div><dt>Reference</dt><dd>{{ property.slug }}</dd></div>{%- endif -%}
+  </dl>
+</section>

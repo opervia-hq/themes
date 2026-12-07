@@ -1,0 +1,79 @@
+---
+{ "data": { "source": "properties", "mode": "record", "key": "slug" } }
+---
+{%- capture title -%}{% render "property-title", property: record %}{%- endcapture -%}
+{%- capture address -%}{% render "property-address", property: record %}{%- endcapture -%}
+{%- capture kind -%}{% render "property-type", property: record %}{%- endcapture -%}
+{%- capture price -%}{% render "property-price", property: record %}{%- endcapture -%}
+{%- capture facts -%}{% render "property-facts", property: record %}{%- endcapture -%}
+{%- comment -%} Meta description. strip_html re-encodes its input, so it is used only on the facts and price, which are ASCII without & or quotes. {%- endcomment -%}
+{%- capture summary -%}
+  {%- if record.status == "for-rent" %}To rent{% elsif record.status == "sold" %}Sold{% elsif record.status == "under-offer" %}Under offer{% else %}For sale{% endif %}: {{ title }}
+  {%- if address != blank %}, {{ address }}{% endif %}. {{ facts | replace: "</li><li>", ", " | strip_html }}{% if facts != blank %}. {% endif %}{{ price | strip_html }}.
+{%- endcapture -%}
+<!doctype html>
+<html lang="en">
+{%- assign path = record.slug | url_encode | prepend: "/property/" -%}
+{% render "head", title: title, description: summary, path: path %}
+<body class="density-{{ site.tokens.density }}">
+  <a class="skip" href="#main">Skip to content</a>
+  {% section "site-header" %}
+  <main id="main">
+  <div class="wrap property">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol><li><a href="/listing">Properties</a></li><li aria-current="page">{{ title }}</li></ol>
+    </nav>
+    <header class="property__head">
+      <div>
+        {%- render "property-status", status: record.status -%}
+        <h1>{{ title }}</h1>
+        {%- if address != blank %}<p class="property__address">{{ address }}</p>{% endif %}
+      </div>
+      <p class="property__price">{{ price }}</p>
+    </header>
+    {% section "property-gallery", property: record %}
+    <div class="property__body">
+      <div class="property__main">
+        {%- if facts != blank or kind != blank %}
+        <ul class="property__facts">{% if kind != blank %}<li>{{ kind }}</li>{% endif %}{{ facts }}</ul>
+        {%- endif %}
+        {%- assign about = record.description | markdown -%}
+        {%- if about != blank %}
+        <section class="prose" aria-labelledby="about-title">
+          <h2 id="about-title">About this property</h2>
+          {{ about }}
+        </section>
+        {%- endif %}
+        {%- assign feature_count = 0 -%}
+        {%- for f in record.features -%}{%- if f != blank -%}{%- assign feature_count = feature_count | plus: 1 -%}{%- endif -%}{%- endfor -%}
+        {%- if feature_count > 0 %}
+        <section class="property__features" aria-labelledby="features-title">
+          <h2 id="features-title">Features</h2>
+          <ul>{% for f in record.features %}{% if f != blank %}<li>{{ f }}</li>{% endif %}{% endfor %}</ul>
+        </section>
+        {%- endif %}
+        {% section "facts-table", property: record %}
+      </div>
+      <aside class="property__aside" aria-label="Enquire">
+        <div class="enquire">
+          <p class="enquire__price">{{ price }}</p>
+          {%- if record.status == "sold" %}
+          <p>This home has sold. We have others like it.</p>
+          <a class="btn btn--solid" href="/listing">See similar properties</a>
+          {%- else %}
+          <p>Like what you see? Arrange a viewing or ask us anything about this {{ kind | downcase | default: "property" }}.</p>
+          <a class="btn btn--solid" href="/contact">Book a viewing</a>
+          {%- endif %}
+          {%- assign tel = site.brand.phone | remove: " " | prepend: "tel:" | safe_url -%}
+          {%- if site.brand.phone != blank and tel != blank %}
+          <a class="btn btn--line" href="{{ tel }}">Call {{ site.brand.phone }}</a>
+          {%- endif %}
+        </div>
+      </aside>
+    </div>
+  </div>
+  {% section "amenities", id: "property-amenities" %}
+  </main>
+  {% section "site-footer" %}
+</body>
+</html>

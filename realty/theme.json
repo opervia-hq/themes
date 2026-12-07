@@ -49,6 +49,21 @@
     "phone":   { "type": "text", "maxLength": 30 },
     "address": { "type": "text", "maxLength": 160 }
   },
-  "defaults": {},
+  "defaults": {
+    "home-featured": { "fields": { "heading": "Featured properties", "intro": "A few of the homes on our books this week." } },
+    "listing-search": { "variant": "bar", "fields": { "heading": "Refine your search" } },
+    "property-amenities": {
+      "variant": "checklist",
+      "fields": {
+        "heading": "Every property we list includes",
+        "items": [
+          { "label": "Accompanied viewings", "text": "An agent shows you round, evenings and weekends included." },
+          { "label": "Floor plans and photos", "text": "Measured plans and honest photos before you visit." },
+          { "label": "Local advice", "text": "Schools, transport and running costs, explained plainly." },
+          { "label": "One point of contact", "text": "The same agent from first viewing to moving day." }
+        ]
+      }
+    }
+  },
   "guardrails": { "contrast": "AA" }
 }

@@ -1,0 +1,21 @@
+{
+  "name": "amenities",
+  "variants": ["grid", "checklist"],
+  "fields": {
+    "heading": { "type": "text", "maxLength": 60, "default": "Why people love living here" },
+    "items": {
+      "type": "list",
+      "maxItems": 8,
+      "item": {
+        "label": { "type": "text", "maxLength": 40 },
+        "text": { "type": "text", "maxLength": 140 }
+      },
+      "default": [
+        { "label": "Good schools", "text": "Well-rated primary and secondary schools within a short walk of most homes we list." },
+        { "label": "Parks and trails", "text": "Green space on the doorstep, from playgrounds to riverside paths." },
+        { "label": "Easy commute", "text": "Regular trains and buses into the city centre." },
+        { "label": "Local shops", "text": "Independent cafes, a weekly market and everyday shopping nearby." }
+      ]
+    }
+  }
+}

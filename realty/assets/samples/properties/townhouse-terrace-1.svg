@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Illustration of a row of three townhouses">
+  <rect width="1200" height="800" fill="#DCE8EF"/>
+  <path d="M0 600 C300 570 700 590 1200 575 V800 H0Z" fill="#A9C59E"/>
+  <path d="M0 660 C400 640 800 670 1200 650 V800 H0Z" fill="#8DB386"/>
+  <rect x="240" y="250" width="240" height="380" fill="#D9B8A0" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M240 250 L360 170 L480 250Z" fill="#4E4A47"/>
+  <rect x="280" y="300" width="60" height="80" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="380" y="300" width="60" height="80" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="280" y="430" width="60" height="80" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="380" y="510" width="60" height="120" fill="#2F4858"/>
+  <rect x="480" y="250" width="240" height="380" fill="#C7D2C4" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M480 250 L600 170 L720 250Z" fill="#4E4A47"/>
+  <rect x="520" y="300" width="60" height="80" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="620" y="300" width="60" height="80" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="520" y="430" width="60" height="80" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="620" y="510" width="60" height="120" fill="#2F4858"/>
+  <rect x="720" y="250" width="240" height="380" fill="#E6D7B3" stroke="#FFFFFF" stroke-width="4"/>
+  <path d="M720 250 L840 170 L960 250Z" fill="#4E4A47"/>
+  <rect x="760" y="300" width="60" height="80" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="860" y="300" width="60" height="80" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="760" y="430" width="60" height="80" fill="#9DBBD0" stroke="#FFFFFF" stroke-width="8"/>
+  <rect x="860" y="510" width="60" height="120" fill="#2F4858"/>
+</svg>

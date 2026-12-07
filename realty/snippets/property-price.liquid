@@ -1,0 +1,12 @@
+{%- comment -%}
+  Arguments: property, no_price_label, rent_suffix.
+  A price of 0, missing, negative or not a number shows no_price_label. Numeric strings ("450000") are numbers.
+  Rentals ("for-rent") are monthly and get rent_suffix.
+{%- endcomment -%}
+{%- assign price = property.price | plus: 0 -%}
+{%- if price > 0 -%}
+  {{- price | money -}}
+  {%- if property.status == "for-rent" -%}<span class="price__per"> {{ rent_suffix | default: "per month" }}</span>{%- endif -%}
+{%- else -%}
+  {{- no_price_label | default: "Price on request" -}}
+{%- endif -%}

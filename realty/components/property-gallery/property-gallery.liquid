@@ -1,0 +1,26 @@
+{%- comment -%}
+  The property's photos. Data argument: property.
+  mosaic: the first photo large, the next ones in a grid beside and below it.
+  stack:  every photo full width, one under the other.
+  Photos with unsafe URLs are skipped. The first photo is above the fold and loads eagerly; the rest are lazy.
+{%- endcomment -%}
+{%- assign max = fields.max_photos | plus: 0 -%}{%- if max < 1 -%}{%- assign max = 9 -%}{%- endif -%}
+{%- capture title -%}{% render "property-title", property: property %}{%- endcapture -%}
+{%- capture items -%}
+  {%- assign shown = 0 -%}
+  {%- for photo in property.photos -%}
+    {%- assign url = photo.url | safe_url -%}
+    {%- if url == blank or shown >= max -%}{%- continue -%}{%- endif -%}
+    {%- assign w = photo.width | plus: 0 -%}{%- assign ht = photo.height | plus: 0 -%}
+    {%- if w < 1 or ht < 1 -%}{%- assign w = 1200 -%}{%- assign ht = 800 -%}{%- endif -%}
+    {%- assign shown = shown | plus: 1 -%}
+    <li><img src="{{ url }}" alt="{% if photo.alt != blank %}{{ photo.alt }}{% else %}{{ title }}, photo {{ shown }}{% endif %}" width="{{ w }}" height="{{ ht }}"{% if shown > 1 %} loading="lazy"{% endif %}></li>
+  {%- endfor -%}
+{%- endcapture -%}
+<section class="gallery gallery--{{ variant }}" aria-label="Photos">
+  {%- if items != blank -%}
+  <ul class="gallery__items">{{ items }}</ul>
+  {%- else -%}
+  <img class="gallery__none" src="{{ "no-photo.svg" | asset_url }}" alt="No photos yet of {{ title }}" width="1200" height="800">
+  {%- endif -%}
+</section>

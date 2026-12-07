@@ -1,0 +1,10 @@
+{%- comment -%}
+  Argument: status. Known values: for-sale, for-rent, under-offer, sold. Anything else writes nothing,
+  so the class name only ever comes from this list.
+{%- endcomment -%}
+{%- case status -%}
+  {%- when "for-sale" -%}<span class="tag tag--sale">For sale</span>
+  {%- when "for-rent" -%}<span class="tag tag--rent">For rent</span>
+  {%- when "under-offer" -%}<span class="tag tag--offer">Under offer</span>
+  {%- when "sold" -%}<span class="tag tag--sold">Sold</span>
+{%- endcase -%}

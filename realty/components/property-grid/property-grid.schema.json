@@ -1,0 +1,9 @@
+{
+  "name": "property-grid",
+  "variants": ["grid", "list", "feature"],
+  "fields": {
+    "heading": { "type": "text", "maxLength": 60 },
+    "intro": { "type": "text", "maxLength": 200 },
+    "empty_text": { "type": "text", "maxLength": 160, "default": "No properties match right now. New homes are listed every week, so check back soon." }
+  }
+}

@@ -1,0 +1,27 @@
+{%- comment -%}
+  Places one property-card per record.
+  grid:    even columns.
+  list:    one column; pair it with the card's "wide" variant.
+  feature: the first property spans two columns and two rows, the rest fill in around it.
+  Data argument: below_fold (true when the grid starts below the first screen, so even the first photo is lazy).
+  Card titles are h3 under this component's heading, h2 when it has none (the page's h1 heads them).
+{%- endcomment -%}
+{%- if fields.heading != blank -%}{%- assign level = 3 -%}{%- else -%}{%- assign level = 2 -%}{%- endif -%}
+<div class="listings listings--{{ variant }}">
+  {%- if fields.heading != blank or fields.intro != blank -%}
+  <div class="listings__head">
+    {%- if fields.heading != blank -%}<h2>{{ fields.heading }}</h2>{%- endif -%}
+    {%- if fields.intro != blank -%}<p>{{ fields.intro }}</p>{%- endif -%}
+  </div>
+  {%- endif -%}
+  {%- if records.size > 0 -%}
+  <ul class="listings__items">
+    {%- for property in records -%}
+    {%- assign eager = false -%}{%- if forloop.first and below_fold != true -%}{%- assign eager = true -%}{%- endif -%}
+    <li>{% section "property-card", property: property, eager: eager, level: level %}</li>
+    {%- endfor -%}
+  </ul>
+  {%- else -%}
+  <p class="listings__empty">{{ fields.empty_text }}</p>
+  {%- endif -%}
+</div>

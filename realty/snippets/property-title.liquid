@@ -1,0 +1,9 @@
+{%- comment -%}
+  Argument: property. Its title, or "<Type> in <city>", or "Property".
+{%- endcomment -%}
+{%- if property.title != blank -%}
+  {{- property.title -}}
+{%- else -%}
+  {%- capture kind -%}{% render "property-type", property: property %}{%- endcapture -%}
+  {{- kind | default: "Property" -}}{%- if property.address.city != blank %} in {{ property.address.city }}{%- endif -%}
+{%- endif -%}

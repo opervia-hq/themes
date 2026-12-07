@@ -1,0 +1,11 @@
+{
+  "name": "property-card",
+  "variants": ["stacked", "wide"],
+  "fields": {
+    "show_type": { "type": "boolean", "default": true },
+    "show_address": { "type": "boolean", "default": true },
+    "no_price_label": { "type": "text", "maxLength": 24, "default": "Price on request" },
+    "rent_suffix": { "type": "text", "maxLength": 16, "default": "per month" },
+    "area_unit": { "type": "text", "maxLength": 8, "default": "sq ft" }
+  }
+}

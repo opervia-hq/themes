@@ -1,0 +1,10 @@
+{
+  "name": "search-panel",
+  "variants": ["bar", "card"],
+  "fields": {
+    "heading": { "type": "text", "maxLength": 50, "default": "Search properties" },
+    "button_label": { "type": "text", "maxLength": 20, "default": "Search" },
+    "show_status": { "type": "boolean", "default": true },
+    "show_beds": { "type": "boolean", "default": true }
+  }
+}

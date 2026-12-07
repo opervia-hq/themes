@@ -1,0 +1,11 @@
+{
+  "name": "contact-form",
+  "variants": ["stacked", "split"],
+  "fields": {
+    "heading": { "type": "text", "maxLength": 50, "default": "Send us a message" },
+    "intro": { "type": "text", "maxLength": 200, "default": "Tell us what you're looking for and an agent will reply within one working day." },
+    "show_interest": { "type": "boolean", "default": true },
+    "button_label": { "type": "text", "maxLength": 24, "default": "Send message" },
+    "privacy_note": { "type": "text", "maxLength": 200, "default": "We only use your details to answer your enquiry." }
+  }
+}

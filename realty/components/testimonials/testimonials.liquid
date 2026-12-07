@@ -1,0 +1,34 @@
+{%- comment -%}
+  Client quotes from the site.
+  cards:     every quote on its own card, in columns.
+  spotlight: the first quote only, set large on the primary colour.
+  Quotes without text are skipped; the component writes nothing when none has text.
+{%- endcomment -%}
+{%- assign count = 0 -%}
+{%- for q in fields.quotes -%}{%- if q.quote != blank -%}{%- assign count = count | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- if count > 0 -%}
+<section class="voices voices--{{ variant }}">
+  <div class="wrap">
+    {%- if fields.heading != blank -%}<h2>{{ fields.heading }}</h2>{%- endif -%}
+    <ul class="voices__items">
+      {%- assign shown = 0 -%}
+      {%- for q in fields.quotes -%}
+        {%- if q.quote == blank -%}{%- continue -%}{%- endif -%}
+        {%- if variant == "spotlight" and shown >= 1 -%}{%- break -%}{%- endif -%}
+        {%- assign shown = shown | plus: 1 -%}
+        <li>
+          <figure>
+            <blockquote><p>{{ q.quote }}</p></blockquote>
+            {%- if q.author != blank or q.detail != blank -%}
+            <figcaption>
+              {%- if q.author != blank -%}<strong>{{ q.author }}</strong>{%- endif -%}
+              {%- if q.detail != blank -%}<span>{{ q.detail }}</span>{%- endif -%}
+            </figcaption>
+            {%- endif -%}
+          </figure>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+{%- endif -%}

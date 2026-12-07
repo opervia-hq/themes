@@ -69,6 +69,7 @@
           <a class="btn btn--line" href="{{ tel }}">Call {{ site.brand.phone }}</a>
           {%- endif %}
         </div>
+        {% section "agent-card", id: "property-agent", agent: record.agent, level: 2 %}
       </aside>
     </div>
   </div>

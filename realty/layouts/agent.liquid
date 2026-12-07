@@ -1,0 +1,31 @@
+---
+{ "data": { "source": "agents", "mode": "record", "key": "slug" } }
+---
+{%- comment -%}
+  An agent's page. It can't list the agent's properties: a layout reads one data source
+  (see docs/format-requests.md), so it links to the full listing instead.
+{%- endcomment -%}
+{%- capture title -%}{{ record.name | default: "Our agent" }}{% if record.title != blank %}, {{ record.title }}{% endif %}{%- endcapture -%}
+{%- capture summary -%}{{ record.name | default: "Our agent" }}{% if record.title != blank %}, {{ record.title }}{% endif %} at {{ site.brand.name | default: "our agency" }}.{% if record.areas.size > 0 %} Covers {{ record.areas | join: ", " }}.{% endif %}{% if record.phone != blank %} Call {{ record.phone }}.{% endif %}{%- endcapture -%}
+<!doctype html>
+<html lang="en">
+{%- assign path = record.slug | url_encode | prepend: "/agent/" -%}
+{% render "head", title: title, description: summary, path: path %}
+<body class="density-{{ site.tokens.density }}">
+  <a class="skip" href="#main">Skip to content</a>
+  {% section "site-header" %}
+  <main id="main">
+    <nav class="wrap crumbs" aria-label="Breadcrumb">
+      <ol><li><a href="/contact#agents">Our agents</a></li><li aria-current="page">{{ record.name | default: "Agent" }}</li></ol>
+    </nav>
+    {% section "agent-profile", agent: record %}
+    <section class="band band--tight">
+      <div class="wrap">
+        <p class="band__more"><a class="btn btn--line" href="/listing">See all our properties</a></p>
+      </div>
+    </section>
+    {% section "testimonials", id: "agent-testimonials" %}
+  </main>
+  {% section "site-footer" %}
+</body>
+</html>

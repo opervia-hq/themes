@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Portrait illustration of Priya Example">
+  <rect width="400" height="400" fill="#EFE2D2"/>
+  <path d="M70 400 C80 300 140 270 200 270 C260 270 320 300 330 400Z" fill="#7A3E48"/>
+  <rect x="178" y="220" width="44" height="60" fill="#B9825F"/>
+  <ellipse cx="200" cy="175" rx="72" ry="84" fill="#B9825F"/>
+  <path d="M126 170 C120 95 175 78 205 82 C260 86 285 120 274 172 C262 135 230 118 200 120 C168 122 140 138 126 170Z" fill="#1F1A17"/>
+</svg>

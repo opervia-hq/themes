@@ -1,0 +1,50 @@
+{%- comment -%}
+  An agent's own page. Data argument: agent (a record from "agents").
+  side:   portrait beside the name and contact details, bio below.
+  banner: name and details on a surface-coloured band with a round portrait, bio below in a narrow column.
+  The name is the page's h1. bio is Markdown, written with the markdown filter.
+{%- endcomment -%}
+{%- assign photo_url = agent.photo.url | safe_url -%}
+{%- assign tel = agent.phone | remove: " " | prepend: "tel:" | safe_url -%}
+{%- assign mail = agent.email | prepend: "mailto:" | safe_url -%}
+{%- assign cta = fields.cta_link | safe_url -%}
+{%- assign bio = agent.bio | markdown -%}
+{%- capture initials -%}{%- assign words = agent.name | split: " " -%}{{ words.first | slice: 0 | upcase }}{% if words.size > 1 %}{{ words.last | slice: 0 | upcase }}{% endif %}{%- endcapture -%}
+{%- capture languages -%}{%- for l in agent.languages -%}{%- if l != blank -%}<li>{{ l }}</li>{%- endif -%}{%- endfor -%}{%- endcapture -%}
+{%- capture areas -%}{%- for a in agent.areas -%}{%- if a != blank -%}<li>{{ a }}</li>{%- endif -%}{%- endfor -%}{%- endcapture -%}
+<article class="profile profile--{{ variant }}">
+  <header class="profile__head">
+    <div class="wrap profile__intro">
+      {%- if photo_url != blank -%}
+        {%- assign w = agent.photo.width | plus: 0 -%}{%- assign ht = agent.photo.height | plus: 0 -%}
+        {%- if w < 1 or ht < 1 -%}{%- assign w = 400 -%}{%- assign ht = 400 -%}{%- endif -%}
+        <img class="profile__photo" src="{{ photo_url }}" alt="{{ agent.photo.alt | default: agent.name }}" width="{{ w }}" height="{{ ht }}">
+      {%- else -%}
+        <span class="profile__photo profile__initials" aria-hidden="true">{{ initials }}</span>
+      {%- endif -%}
+      <div class="profile__who">
+        <h1>{{ agent.name | default: "Our agent" }}</h1>
+        {%- if agent.title != blank -%}<p class="profile__title">{{ agent.title }}</p>{%- endif -%}
+        <ul class="profile__contact">
+          {%- if agent.phone != blank and tel != blank -%}<li><span>Phone</span> <a href="{{ tel }}">{{ agent.phone }}</a></li>{%- endif -%}
+          {%- if fields.show_email and agent.email != blank and mail != blank -%}<li><span>Email</span> <a href="{{ mail }}">{{ agent.email }}</a></li>{%- endif -%}
+        </ul>
+        {%- if fields.cta_label != blank and cta != blank -%}<p><a class="btn btn--solid" href="{{ cta }}">{{ fields.cta_label }}</a></p>{%- endif -%}
+      </div>
+    </div>
+  </header>
+  <div class="wrap profile__body">
+    {%- if bio != blank -%}
+    <section class="prose profile__bio" aria-labelledby="bio-title">
+      <h2 id="bio-title">{{ fields.bio_heading | default: "About me" }}</h2>
+      {{ bio }}
+    </section>
+    {%- endif -%}
+    {%- if languages != blank or areas != blank -%}
+    <div class="profile__lists">
+      {%- if languages != blank -%}<section aria-labelledby="languages-title"><h2 id="languages-title">{{ fields.languages_label | default: "Languages" }}</h2><ul class="chips">{{ languages }}</ul></section>{%- endif -%}
+      {%- if areas != blank -%}<section aria-labelledby="areas-title"><h2 id="areas-title">{{ fields.areas_label | default: "Areas" }}</h2><ul class="chips">{{ areas }}</ul></section>{%- endif -%}
+    </div>
+    {%- endif -%}
+  </div>
+</article>

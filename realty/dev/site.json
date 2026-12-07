@@ -23,7 +23,7 @@
       "fields": {
         "nav": [
           { "label": "Residences", "link": "/listing" },
-          { "label": "Our agents", "link": "/contact" },
+          { "label": "Our agents", "link": "/contact#agents" },
           { "label": "Valuations", "link": "/contact" },
           { "label": "Contact", "link": "/contact" }
         ],

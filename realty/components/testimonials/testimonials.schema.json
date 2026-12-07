@@ -1,0 +1,21 @@
+{
+  "name": "testimonials",
+  "variants": ["cards", "spotlight"],
+  "fields": {
+    "heading": { "type": "text", "maxLength": 60, "default": "What our clients say" },
+    "quotes": {
+      "type": "list",
+      "maxItems": 6,
+      "item": {
+        "quote": { "type": "text", "maxLength": 320 },
+        "author": { "type": "text", "maxLength": 40 },
+        "detail": { "type": "text", "maxLength": 60 }
+      },
+      "default": [
+        { "quote": "They priced our house honestly, found a buyer in three weeks and kept us informed at every step.", "author": "A seller", "detail": "Sold a family home" },
+        { "quote": "We saw six flats in one afternoon and signed for the right one the next morning.", "author": "A tenant", "detail": "Rented an apartment" },
+        { "quote": "Clear advice on a plot we nearly walked away from. We start building in spring.", "author": "A buyer", "detail": "Bought land" }
+      ]
+    }
+  }
+}

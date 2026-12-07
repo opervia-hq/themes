@@ -44,11 +44,11 @@ Things a theme needed that the Theme Kit spec does not support yet. One entry pe
 - **Why:** same as `automobile`: templates can't read the query string, and front matter can't filter a list.
 - **Workaround:** a complete, labelled `GET /listing` form; the listing shows every property.
 
-### No plain-text form of captured markup
-- **Need:** the meta description of a property page is built from captured snippet output (title, address, facts, price) and should be plain text.
-- **Why:** captured text is encoded once; a filter such as `strip_html` turns it back into ordinary text, which is encoded again, so `&` came out as `&amp;amp;` in the meta tag. Rich text has the same rule.
-- **Also:** `truncate` on captured text counts its encoded characters, so it can cut an entity in half: a title ending in `&` came out as `Penthouse &am...` in `<title>`.
-- **Workaround:** `head` doesn't filter the description with `strip_html`; callers build it from plain values. Titles and descriptions are shortened with `truncatewords`, which cuts only at spaces, so an entity is never split (a title of one very long word isn't shortened at all). A filter that turns markup into plain text without re-encoding, and a `truncate` that counts decoded characters, would make this safe to write.
+## Resolved by Theme Kit fixes
+
+| Request | Now |
+|---|---|
+| No plain-text form of captured markup (`realty`): `strip_html` on captured text gave `&amp;amp;`, and `truncate` could cut an entity (`Penthouse &am...`) | Fixed in the renderer: filters on a `{% capture %}` value work on its visible text and encode the result once, so `strip_html` and `truncate` are safe on captured text. `realty`'s `head` still uses its workaround (`truncatewords`, no `strip_html`), which keeps working. |
 
 ## Resolved in format v1
 

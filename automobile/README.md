@@ -66,7 +66,7 @@ because the format accepts `guardrails.contrast` but doesn't enforce it yet.
 | `hero` | split, overlay, minimal | `eyebrow`, `headline`, `subtext`, `cta_label`, `cta_link`, `secondary_label`, `secondary_link`, `image` |
 | `search-panel` | bar, card | `heading`, `button_label`, `show_price` |
 | `inventory-grid` | grid, list | `heading`, `empty_text`. Places one `vehicle-card` per record. |
-| `vehicle-card` | standard, inset (details on a raised panel over the photo) | `show_mileage`, `show_condition`, `no_price_label`, `details_label`. Data arguments: `vehicle` (the record), `eager` (don't lazy-load the photo). |
+| `vehicle-card` | standard, inset (details on a raised panel just over the photo's lower edge, never covering the vehicle) | `show_mileage`, `show_condition`, `no_price_label`, `details_label`. Data arguments: `vehicle` (the record), `eager` (don't lazy-load the photo). |
 | `vehicle-gallery` | feature, stacked | `max_photos` |
 | `spec-table` | table, tiles | `heading`, `show_vin` |
 | `cta-banner` | band, card | `heading`, `text`, `button_label`, `button_link` |

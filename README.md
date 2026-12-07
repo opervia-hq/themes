@@ -17,6 +17,9 @@ themes/<theme>/
 
 Each theme's README documents its tokens, variants, fields, layouts and sample brands.
 
+[`tools/`](tools/) checks any theme: `render-matrix.ps1` renders every layout with every sample brand and data file, and
+`contrast.ps1` checks the colour contrast of each brand.
+
 Themes here use generic sample data only. Never copy a real customer's design, content, names or API.
 
 Licensed with the Theme Kit: MIT OR Apache-2.0.

@@ -1,0 +1,35 @@
+{%- comment -%}
+  columns: dark band with about, links and contact in three columns, disclaimer beneath.
+  compact: light, one ruled row of links and contact, disclaimer in small print.
+{%- endcomment -%}
+{%- assign tel = site.brand.phone | remove: " " | prepend: "tel:" | safe_url -%}
+<footer class="colophon colophon--{{ variant }}">
+  <div class="wrap colophon__grid">
+    <div class="colophon__about">
+      <p class="colophon__name">{{ site.brand.name | default: "Home" }}</p>
+      {%- if variant == "columns" and fields.about_text != blank -%}<p>{{ fields.about_text }}</p>{%- endif -%}
+    </div>
+    {%- if fields.links.size > 0 -%}
+    <nav class="colophon__links" aria-label="Footer">
+      <ul>
+        {%- for item in fields.links -%}
+          {%- assign link = item.link | safe_url -%}
+          {%- if item.label != blank and link != blank -%}<li><a href="{{ link }}">{{ item.label }}</a></li>{%- endif -%}
+        {%- endfor -%}
+      </ul>
+    </nav>
+    {%- endif -%}
+    {%- if fields.show_contact -%}
+      {%- if site.brand.address != blank or site.brand.phone != blank -%}
+      <address class="colophon__contact">
+        {%- if site.brand.address != blank -%}<span>{{ site.brand.address }}</span>{%- endif -%}
+        {%- if site.brand.phone != blank and tel != blank -%}<a href="{{ tel }}">{{ site.brand.phone }}</a>{%- endif -%}
+      </address>
+      {%- endif -%}
+    {%- endif -%}
+  </div>
+  <div class="wrap colophon__legal">
+    {%- if fields.disclaimer != blank -%}<p>{{ fields.disclaimer }}</p>{%- endif -%}
+    {%- if fields.copyright != blank -%}<p>{{ fields.copyright }}</p>{%- elsif site.brand.name != blank -%}<p>&copy; {{ site.brand.name }}</p>{%- endif -%}
+  </div>
+</footer>

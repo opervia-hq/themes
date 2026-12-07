@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+{% render "head", title: "", description: site.brand.tagline, path: "/" %}
+<body class="density-{{ site.tokens.density }}">
+  <a class="skip" href="#main">Skip to content</a>
+  {% section "site-header" %}
+  <main id="main">
+    {% section "hero" %}
+  </main>
+  {% section "site-footer" %}
+</body>
+</html>

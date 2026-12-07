@@ -1,0 +1,55 @@
+{
+  "tokens": {
+    "color.primary": "#1C2B3A",
+    "color.accent": "#C8A96A",
+    "color.text": "#1F1F1F",
+    "color.background": "#FBF8F3",
+    "color.surface": "#F0EAE0",
+    "font.heading": "Playfair Display",
+    "font.body": "Lato",
+    "radius": "0px",
+    "density": "spacious"
+  },
+  "brand": {
+    "logo": { "url": "/assets/samples/example-estates.svg", "alt": "Example Estates", "width": 220, "height": 56 },
+    "name": "Example Estates",
+    "tagline": "Distinctive homes, represented with discretion",
+    "phone": "+1 555 0140",
+    "address": "1 Sample Square, Exampleton, EX 00001"
+  },
+  "sections": {
+    "site-header": {
+      "variant": "stacked",
+      "fields": {
+        "nav": [
+          { "label": "Residences", "link": "/listing" },
+          { "label": "Our agents", "link": "/contact" },
+          { "label": "Valuations", "link": "/contact" },
+          { "label": "Contact", "link": "/contact" }
+        ],
+        "cta_label": "Arrange a viewing"
+      }
+    },
+    "hero": {
+      "variant": "cover",
+      "fields": {
+        "eyebrow": "Private sales and lettings",
+        "headline": "Exceptional homes, quietly represented",
+        "subtext": "Country houses, town residences and penthouses, presented with care by agents who know every one of them.",
+        "cta_label": "View residences",
+        "secondary_label": "Request a valuation"
+      }
+    },
+    "site-footer": {
+      "variant": "columns",
+      "fields": {
+        "about_text": "An independent brokerage for distinctive homes. Every sale is handled by a partner from first viewing to completion.",
+        "links": [
+          { "label": "Residences", "link": "/listing" },
+          { "label": "Valuations", "link": "/contact" },
+          { "label": "Contact", "link": "/contact" }
+        ]
+      }
+    }
+  }
+}

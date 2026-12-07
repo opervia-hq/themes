@@ -1,0 +1,21 @@
+{
+  "name": "site-header",
+  "variants": ["inline", "stacked"],
+  "fields": {
+    "nav": {
+      "type": "list",
+      "maxItems": 7,
+      "item": {
+        "label": { "type": "text", "maxLength": 22 },
+        "link": { "type": "link" }
+      },
+      "default": [
+        { "label": "Properties", "link": "/listing" },
+        { "label": "Contact", "link": "/contact" }
+      ]
+    },
+    "show_phone": { "type": "boolean", "default": true },
+    "cta_label": { "type": "text", "maxLength": 24, "default": "Book a viewing" },
+    "cta_link": { "type": "link", "default": "/contact" }
+  }
+}

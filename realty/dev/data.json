@@ -135,5 +135,49 @@
       "description": "A ground-floor flat with its own garden. Photos to follow.",
       "agent": { "slug": "sam-placeholder", "name": "Sam Placeholder", "phone": "+1 555 0153", "photo": { "url": "/assets/samples/agents/sam-placeholder.svg", "alt": "Sam Placeholder", "width": 400, "height": 400 } }
     }
+  ],
+  "agents": [
+    {
+      "slug": "alex-sample",
+      "name": "Alex Sample",
+      "title": "Senior sales agent",
+      "phone": "+1 555 0151",
+      "email": "alex@example.com",
+      "photo": { "url": "/assets/samples/agents/alex-sample.svg", "alt": "Alex Sample", "width": 400, "height": 400 },
+      "bio": "I have sold homes in Sampletown for twelve years, most of them to families moving up or moving in.\n\nI'll give you an **honest price**, a clear plan and a call every week until the keys change hands.",
+      "languages": ["English", "Spanish"],
+      "areas": ["Sampletown", "Orchard Hill"]
+    },
+    {
+      "slug": "priya-example",
+      "name": "Priya Example",
+      "title": "Head of lettings and fine homes",
+      "phone": "+1 555 0152",
+      "email": "priya@example.com",
+      "photo": { "url": "/assets/samples/agents/priya-example.svg", "alt": "Priya Example", "width": 400, "height": 400 },
+      "bio": "I look after our larger homes and our lettings team. Before joining, I spent eight years in building surveying, so I can tell you *what a house needs* as well as what it's worth.\n\nWhat clients ask me for most:\n\n- a realistic view of the market, in writing\n- viewings that fit around their week\n- one person to call, from the first visit to the last signature\n\nRead about our [valuation service](/contact) or call me directly.",
+      "languages": ["English", "Hindi", "Gujarati"],
+      "areas": ["Exampleton", "Port Example", "Hillcrest"]
+    },
+    {
+      "slug": "sam-placeholder",
+      "name": "Sam Placeholder",
+      "title": "Land and new homes",
+      "phone": "+1 555 0153",
+      "email": "sam@example.com",
+      "photo": { "url": "/assets/samples/agents/sam-placeholder.svg", "alt": "Sam Placeholder", "width": 400, "height": 400 },
+      "bio": "Plots, barns and first homes. I work with buyers who want to build, and with sellers who want to know what their land could be.",
+      "languages": ["English"],
+      "areas": ["Little Example", "Meadow Vale"]
+    },
+    {
+      "slug": "jordan-doe",
+      "name": "Jordan Doe",
+      "title": "Lettings negotiator",
+      "phone": "+1 555 0154",
+      "email": "jordan@example.com",
+      "bio": "I find tenants for city apartments and studios, usually within a fortnight.",
+      "areas": ["Example City"]
+    }
   ]
 }

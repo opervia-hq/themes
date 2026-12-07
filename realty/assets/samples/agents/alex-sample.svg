@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Portrait illustration of Alex Sample">
+  <rect width="400" height="400" fill="#D8E3EA"/>
+  <path d="M70 400 C80 300 140 270 200 270 C260 270 320 300 330 400Z" fill="#2F4E6B"/>
+  <rect x="178" y="220" width="44" height="60" fill="#E0B394"/>
+  <ellipse cx="200" cy="175" rx="72" ry="84" fill="#E0B394"/>
+  <path d="M126 170 C120 95 175 78 205 82 C260 86 285 120 274 172 C262 135 230 118 200 120 C168 122 140 138 126 170Z" fill="#4A3628"/>
+</svg>

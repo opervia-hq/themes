@@ -1,0 +1,10 @@
+{
+  "name": "agent-card",
+  "variants": ["portrait", "inline"],
+  "fields": {
+    "heading": { "type": "text", "maxLength": 40 },
+    "show_phone": { "type": "boolean", "default": true },
+    "show_title": { "type": "boolean", "default": true },
+    "link_label": { "type": "text", "maxLength": 24, "default": "View profile" }
+  }
+}

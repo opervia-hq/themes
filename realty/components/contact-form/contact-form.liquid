@@ -1,0 +1,40 @@
+{%- comment -%}
+  An enquiry form that sends POST /contact. The format has no form endpoint, so it does nothing in dev
+  (see docs/format-requests.md); every field is labelled and the required ones are marked.
+  stacked: one column of fields.
+  split:   name, email and phone side by side, the rest full width, in a bordered box.
+{%- endcomment -%}
+<section class="enquiry enquiry--{{ variant }}" aria-labelledby="enquiry-title">
+  <h2 id="enquiry-title">{{ fields.heading | default: "Send us a message" }}</h2>
+  {%- if fields.intro != blank -%}<p>{{ fields.intro }}</p>{%- endif -%}
+  <form class="enquiry__form" action="/contact" method="post">
+    <div class="enquiry__field">
+      <label for="enquiry-name">Your name <span aria-hidden="true">*</span></label>
+      <input id="enquiry-name" name="name" type="text" autocomplete="name" required>
+    </div>
+    <div class="enquiry__field">
+      <label for="enquiry-email">Email <span aria-hidden="true">*</span></label>
+      <input id="enquiry-email" name="email" type="email" autocomplete="email" required>
+    </div>
+    <div class="enquiry__field">
+      <label for="enquiry-phone">Phone</label>
+      <input id="enquiry-phone" name="phone" type="tel" autocomplete="tel">
+    </div>
+    {%- if fields.show_interest -%}
+    <fieldset class="enquiry__field enquiry__field--wide">
+      <legend>I'm interested in</legend>
+      <div class="enquiry__choices">
+        <label><input type="radio" name="interest" value="buying" checked> Buying</label>
+        <label><input type="radio" name="interest" value="renting"> Renting</label>
+        <label><input type="radio" name="interest" value="selling"> Selling or letting</label>
+      </div>
+    </fieldset>
+    {%- endif -%}
+    <div class="enquiry__field enquiry__field--wide">
+      <label for="enquiry-message">Message <span aria-hidden="true">*</span></label>
+      <textarea id="enquiry-message" name="message" rows="5" required></textarea>
+    </div>
+    <p class="enquiry__note enquiry__field--wide"><span aria-hidden="true">*</span> Required. {{ fields.privacy_note }}</p>
+    <p class="enquiry__field--wide"><button class="btn btn--solid" type="submit">{{ fields.button_label | default: "Send message" }}</button></p>
+  </form>
+</section>

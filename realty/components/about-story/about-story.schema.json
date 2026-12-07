@@ -1,0 +1,16 @@
+{
+  "name": "about-story",
+  "variants": ["split", "centered"],
+  "fields": {
+    "heading": { "type": "text", "maxLength": 70, "default": "A local agency, since the beginning" },
+    "body": {
+      "type": "richtext",
+      "maxLength": 1500,
+      "default": "We are a small, independent team that sells and lets homes in the streets we live in.\n\nEvery property is handled by **one agent from start to finish**, so you always know who to call."
+    },
+    "stat_value": { "type": "text", "maxLength": 12, "default": "20+" },
+    "stat_label": { "type": "text", "maxLength": 40, "default": "years in the area" },
+    "link_label": { "type": "text", "maxLength": 30, "default": "Meet the team" },
+    "link": { "type": "link", "default": "/contact#agents" }
+  }
+}

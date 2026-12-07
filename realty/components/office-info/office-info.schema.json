@@ -1,0 +1,21 @@
+{
+  "name": "office-info",
+  "variants": ["panel", "inline"],
+  "fields": {
+    "heading": { "type": "text", "maxLength": 40, "default": "Visit our office" },
+    "hours": {
+      "type": "list",
+      "maxItems": 7,
+      "item": {
+        "days": { "type": "text", "maxLength": 24 },
+        "times": { "type": "text", "maxLength": 30 }
+      },
+      "default": [
+        { "days": "Monday to Friday", "times": "9am to 6pm" },
+        { "days": "Saturday", "times": "10am to 4pm" },
+        { "days": "Sunday", "times": "By appointment" }
+      ]
+    },
+    "directions_link": { "type": "link" }
+  }
+}

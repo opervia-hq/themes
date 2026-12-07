@@ -50,6 +50,9 @@
     "address": { "type": "text", "maxLength": 160 }
   },
   "defaults": {
+    "property-agent": { "variant": "inline", "fields": { "heading": "Your agent", "show_title": false } },
+    "contact-agents": { "variant": "portrait" },
+    "agent-testimonials": { "variant": "spotlight", "fields": { "heading": "" } },
     "home-featured": { "fields": { "heading": "Featured properties", "intro": "A few of the homes on our books this week." } },
     "listing-search": { "variant": "bar", "fields": { "heading": "Refine your search" } },
     "property-amenities": {

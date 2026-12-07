@@ -1,0 +1,29 @@
+{%- comment -%}
+  The office: address and phone from the brand, opening hours from the site.
+  panel:  a surface-coloured box, hours in a ruled table.
+  inline: no box; address, phone and hours side by side.
+{%- endcomment -%}
+{%- assign tel = site.brand.phone | remove: " " | prepend: "tel:" | safe_url -%}
+{%- assign directions = fields.directions_link | safe_url -%}
+<section class="office office--{{ variant }}" aria-labelledby="office-title">
+  <h2 id="office-title">{{ fields.heading | default: "Visit us" }}</h2>
+  <div class="office__grid">
+    {%- if site.brand.address != blank or site.brand.phone != blank -%}
+    <address>
+      {%- if site.brand.address != blank -%}<span>{{ site.brand.address }}</span>{%- endif -%}
+      {%- if site.brand.phone != blank and tel != blank -%}<a href="{{ tel }}">{{ site.brand.phone }}</a>{%- endif -%}
+      {%- if directions != blank -%}<a href="{{ directions }}">Get directions</a>{%- endif -%}
+    </address>
+    {%- endif -%}
+    {%- if fields.hours.size > 0 -%}
+    <table class="office__hours">
+      <caption class="visually-hidden">Opening hours</caption>
+      <tbody>
+        {%- for row in fields.hours -%}
+          {%- if row.days != blank -%}<tr><th scope="row">{{ row.days }}</th><td>{{ row.times | default: "Closed" }}</td></tr>{%- endif -%}
+        {%- endfor -%}
+      </tbody>
+    </table>
+    {%- endif -%}
+  </div>
+</section>

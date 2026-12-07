@@ -1,0 +1,20 @@
+{%- comment -%}
+  The agency's story. body is rich text: paragraphs, bold, italic, links and lists.
+  split:    heading and a large figure on the left, the story on the right.
+  centered: one narrow column, the figure set as a ruled line under the heading.
+{%- endcomment -%}
+{%- assign link = fields.link | safe_url -%}
+<section class="story story--{{ variant }}">
+  <div class="wrap story__inner">
+    <div class="story__lead">
+      {%- if fields.heading != blank -%}<h2>{{ fields.heading }}</h2>{%- endif -%}
+      {%- if fields.stat_value != blank -%}
+      <p class="story__stat"><strong>{{ fields.stat_value }}</strong>{% if fields.stat_label != blank %} <span>{{ fields.stat_label }}</span>{% endif %}</p>
+      {%- endif -%}
+    </div>
+    <div class="story__body prose">
+      {{ fields.body }}
+      {%- if fields.link_label != blank and link != blank -%}<p><a class="btn btn--line" href="{{ link }}">{{ fields.link_label }}</a></p>{%- endif -%}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,12 @@
+{
+  "name": "agent-profile",
+  "variants": ["side", "banner"],
+  "fields": {
+    "show_email": { "type": "boolean", "default": true },
+    "bio_heading": { "type": "text", "maxLength": 40, "default": "About me" },
+    "languages_label": { "type": "text", "maxLength": 30, "default": "Languages" },
+    "areas_label": { "type": "text", "maxLength": 30, "default": "Areas I cover" },
+    "cta_label": { "type": "text", "maxLength": 30, "default": "Book a valuation" },
+    "cta_link": { "type": "link", "default": "/contact" }
+  }
+}

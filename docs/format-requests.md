@@ -29,6 +29,16 @@ Things a theme needed that the Theme Kit spec does not support yet. One entry pe
 - **Why:** a layout's front matter names one `data.source`, and templates only see `records` or `record` from it. There is no way to fetch a record from another list by key.
 - **Workaround:** each property embeds a summary of its agent (`agent: { slug, name, phone, photo }`), copied from `agents` by whoever produces the data. No join is faked in Liquid. Each copy can drift from the agent's own record, and the data is bigger. A second, named data source per layout, or a lookup filter by list and key, would fix it.
 
+### An agent's page can't list the agent's properties
+- **Need:** the `agent` page should show the properties that agent is selling or letting.
+- **Why:** the same root as the agent lookup: the `agent` layout reads the `agents` list, so it can't see `properties`, and a list can't be filtered by a field (`agent.slug`).
+- **Workaround:** the agent page links to the full listing ("See all our properties"). A second data source with a filter, such as `properties` where `agent.slug` equals the record's `slug`, would fix it.
+
+### The contact form has nowhere to go
+- **Need:** `contact-form` should deliver an enquiry; property and agent pages should prefill which home or agent it's about.
+- **Why:** same as `automobile`: the format has no form endpoint and templates can't read the query string.
+- **Workaround:** a complete, labelled `POST /contact` form that does nothing in `dev`. Property and agent pages link to `/contact` without context.
+
 ### Search can't filter the listing
 - **Need:** `search-panel` sends type, status, bedrooms and location to `/listing`, which should show only matching properties.
 - **Why:** same as `automobile`: templates can't read the query string, and front matter can't filter a list.

@@ -83,12 +83,14 @@ img { max-width: 100%; height: auto; }
 .inventory--list .vehicle-card__price { grid-column: 2; grid-row: 1 / span 2; align-self: center; text-align: right; font-size: 1.5rem; }
 .inventory--list .vehicle-card__cta { grid-column: 2; grid-row: 3 / span 2; justify-self: end; align-self: start; padding-top: 0; }
 @media (max-width: 600px) { .inventory--list .vehicle-card { flex-direction: column; } .inventory--list .vehicle-card__body { grid-template-columns: 1fr; } .inventory--list .vehicle-card__body > * { grid-column: 1; grid-row: auto; justify-self: start; text-align: left; } }
-/* vehicle-card "inset": the photo fills the card and the details sit on a raised panel overlapping its lower edge. */
-.vehicle-card--inset { border: 0; background: transparent; overflow: visible; }
+/* vehicle-card "inset": the photo fills the card and the details sit on a raised panel just over its lower edge.
+   The panel overlaps the photo by one spacing step at most (--inset-overlap, never over 16px), so it never covers
+   the vehicle itself or the "Photo coming soon" placeholder's text. */
+.vehicle-card--inset { --inset-overlap: min(var(--space), 1rem); border: 0; background: transparent; overflow: visible; }
 .vehicle-card--inset .vehicle-card__media img { border-radius: var(--radius); }
-.vehicle-card--inset .vehicle-card__body { position: relative; margin: calc(var(--space) * -2.5) var(--space) 0; background: var(--color-background); border-radius: var(--radius); box-shadow: 0 6px 20px rgb(0 0 0 / 0.12); }
-.inventory--list .vehicle-card--inset .vehicle-card__body { margin: 0 0 0 calc(var(--space) * -2); align-self: center; }
-@media (max-width: 600px) { .inventory--list .vehicle-card--inset .vehicle-card__body { margin: calc(var(--space) * -2.5) var(--space) 0; } }
+.vehicle-card--inset .vehicle-card__body { position: relative; margin: calc(var(--inset-overlap) * -1) var(--space) 0; background: var(--color-background); border-radius: var(--radius); box-shadow: 0 6px 20px rgb(0 0 0 / 0.12); }
+.inventory--list .vehicle-card--inset .vehicle-card__body { margin: 0 0 0 calc(var(--inset-overlap) * -1); align-self: center; }
+@media (max-width: 600px) { .inventory--list .vehicle-card--inset .vehicle-card__body { margin: calc(var(--inset-overlap) * -1) var(--space) 0; } }
 
 /* Vehicle page */
 .breadcrumb { font-size: 0.875rem; margin-bottom: var(--space); overflow-wrap: anywhere; }

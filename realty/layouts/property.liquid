@@ -6,7 +6,7 @@
 {%- capture kind -%}{% render "property-type", property: record %}{%- endcapture -%}
 {%- capture price -%}{% render "property-price", property: record %}{%- endcapture -%}
 {%- capture facts -%}{% render "property-facts", property: record %}{%- endcapture -%}
-{%- comment -%} Meta description. strip_html re-encodes its input, so it is used only on the facts and price, which are ASCII without & or quotes. {%- endcomment -%}
+{%- comment -%} Meta description, as plain text: the facts list becomes "3 beds, 2 baths" and the price loses its markup. {%- endcomment -%}
 {%- capture summary -%}
   {%- if record.status == "for-rent" %}To rent{% elsif record.status == "sold" %}Sold{% elsif record.status == "under-offer" %}Under offer{% else %}For sale{% endif %}: {{ title }}
   {%- if address != blank %}, {{ address }}{% endif %}. {{ facts | replace: "</li><li>", ", " | strip_html }}{% if facts != blank %}. {% endif %}{{ price | strip_html }}.

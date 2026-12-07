@@ -1,0 +1,54 @@
+{
+  "formatVersion": 1,
+  "name": "realty",
+  "version": "0.1.0",
+  "tokens": {
+    "color.primary":    { "type": "color",  "default": "#24456B" },
+    "color.accent":     { "type": "color",  "default": "#E3B95B" },
+    "color.text":       { "type": "color",  "default": "#1D2329" },
+    "color.background": { "type": "color",  "default": "#FFFFFF" },
+    "color.surface":    { "type": "color",  "default": "#F2F0EB" },
+    "font.heading": {
+      "type": "font",
+      "default": "Archivo",
+      "options": [
+        { "name": "Playfair Display", "fallback": "serif", "files": [
+          { "path": "fonts/playfair-display/playfair-display-latin-400-normal.woff2", "weight": 400, "style": "normal" },
+          { "path": "fonts/playfair-display/playfair-display-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] },
+        { "name": "Archivo", "fallback": "sans-serif", "files": [
+          { "path": "fonts/archivo/archivo-latin-400-normal.woff2", "weight": 400, "style": "normal" },
+          { "path": "fonts/archivo/archivo-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] },
+        { "name": "Nunito", "fallback": "sans-serif", "files": [
+          { "path": "fonts/nunito/nunito-latin-400-normal.woff2", "weight": 400, "style": "normal" },
+          { "path": "fonts/nunito/nunito-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] }
+      ]
+    },
+    "font.body": {
+      "type": "font",
+      "default": "Inter",
+      "options": [
+        { "name": "Inter", "fallback": "sans-serif", "files": [
+          { "path": "fonts/inter/inter-latin-400-normal.woff2", "weight": 400, "style": "normal" },
+          { "path": "fonts/inter/inter-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] },
+        { "name": "Lato", "fallback": "sans-serif", "files": [
+          { "path": "fonts/lato/lato-latin-400-normal.woff2", "weight": 400, "style": "normal" },
+          { "path": "fonts/lato/lato-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] },
+        { "name": "Nunito", "fallback": "sans-serif", "files": [
+          { "path": "fonts/nunito/nunito-latin-400-normal.woff2", "weight": 400, "style": "normal" },
+          { "path": "fonts/nunito/nunito-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] }
+      ]
+    },
+    "heading-case":     { "type": "choice", "options": ["none", "uppercase"], "default": "none" },
+    "radius":           { "type": "length", "default": "4px" },
+    "density":          { "type": "choice", "options": ["compact", "comfortable", "spacious"], "default": "comfortable" }
+  },
+  "brand": {
+    "logo":    { "type": "image", "required": true },
+    "name":    { "type": "text", "required": true, "maxLength": 60 },
+    "tagline": { "type": "text", "maxLength": 100 },
+    "phone":   { "type": "text", "maxLength": 30 },
+    "address": { "type": "text", "maxLength": 160 }
+  },
+  "defaults": {},
+  "guardrails": { "contrast": "AA" }
+}

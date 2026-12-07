@@ -1,0 +1,31 @@
+{%- comment -%}
+  split: copy and image side by side, the image in a framed panel.
+  cover: the image runs edge to edge; the copy sits on a card that overlaps its lower edge.
+  plain: copy only, centred on the surface colour.
+  The hero image is above the fold, so it is never lazy-loaded.
+{%- endcomment -%}
+{%- assign cta = fields.cta_link | safe_url -%}
+{%- assign second = fields.secondary_link | safe_url -%}
+{%- assign img = fields.image.url | safe_url -%}
+<section class="hero hero--{{ variant }}" aria-labelledby="hero-title">
+  <div class="wrap hero__inner">
+    <div class="hero__copy">
+      {%- if fields.eyebrow != blank -%}<p class="hero__eyebrow">{{ fields.eyebrow }}</p>{%- endif -%}
+      <h1 id="hero-title">{{ fields.headline | default: site.brand.name | default: "Welcome" }}</h1>
+      {%- if fields.subtext != blank -%}<p class="hero__text">{{ fields.subtext }}</p>{%- endif -%}
+      {%- assign show_cta = false -%}{%- if fields.cta_label != blank and cta != blank -%}{%- assign show_cta = true -%}{%- endif -%}
+      {%- assign show_second = false -%}{%- if fields.secondary_label != blank and second != blank -%}{%- assign show_second = true -%}{%- endif -%}
+      {%- if show_cta or show_second -%}
+      <p class="hero__actions">
+        {%- if show_cta -%}<a class="btn btn--solid" href="{{ cta }}">{{ fields.cta_label }}</a>{%- endif -%}
+        {%- if show_second -%}<a class="btn btn--line" href="{{ second }}">{{ fields.secondary_label }}</a>{%- endif -%}
+      </p>
+      {%- endif -%}
+    </div>
+    {%- if variant != "plain" and img != blank -%}
+    <div class="hero__media">
+      <img src="{{ img }}" alt="{{ fields.image.alt }}" width="{{ fields.image.width | default: 1200 }}" height="{{ fields.image.height | default: 800 }}">
+    </div>
+    {%- endif -%}
+  </div>
+</section>

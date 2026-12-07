@@ -17,6 +17,13 @@ Things a theme needed that the Theme Kit spec does not support yet. One entry pe
 - **Need:** a brand team can pick token colours that fail WCAG AA; nothing warns them.
 - **Workaround:** contrast checked by hand for the three sample brands (all pairs pass 4.5:1). The README tells brand teams to check.
 
+## realty
+
+### Image field defaults that point at theme assets (again)
+- **Need:** `hero.image` defaults to the theme's own illustration, `realty/assets/hero-home.svg`.
+- **Why:** same as `automobile`: a field default is a plain URL, not resolved like `asset_url`.
+- **Workaround:** literal `/assets/hero-home.svg` in the schema default.
+
 ## Resolved in format v1
 
 Settled by the Theme Kit's decision 0003 and used by `automobile`:

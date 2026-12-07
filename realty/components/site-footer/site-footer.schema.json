@@ -1,0 +1,22 @@
+{
+  "name": "site-footer",
+  "variants": ["columns", "compact"],
+  "fields": {
+    "about_text": { "type": "text", "maxLength": 240, "default": "Homes to buy and rent, with local agents who know every street." },
+    "links": {
+      "type": "list",
+      "maxItems": 8,
+      "item": {
+        "label": { "type": "text", "maxLength": 28 },
+        "link": { "type": "link" }
+      },
+      "default": [
+        { "label": "Properties", "link": "/listing" },
+        { "label": "Contact us", "link": "/contact" }
+      ]
+    },
+    "show_contact": { "type": "boolean", "default": true },
+    "disclaimer": { "type": "text", "maxLength": 400, "default": "Details and prices are a guide only and do not form part of any offer or contract." },
+    "copyright": { "type": "text", "maxLength": 80 }
+  }
+}

@@ -1,0 +1,36 @@
+{%- comment -%}
+  inline:  logo, menu and actions on one row.
+  stacked: logo centred on top, menu in a ruled row beneath, actions at the ends.
+{%- endcomment -%}
+{%- assign cta = fields.cta_link | safe_url -%}
+{%- assign tel = site.brand.phone | remove: " " | prepend: "tel:" | safe_url -%}
+<header class="masthead masthead--{{ variant }}">
+  <div class="wrap masthead__row">
+    <a class="masthead__logo" href="/">
+      {%- if site.brand.logo.url != blank -%}
+        {%- assign logo = site.brand.logo.url | safe_url -%}
+        <img src="{{ logo }}" alt="{{ site.brand.logo.alt | default: site.brand.name | default: "Home" }}" width="{{ site.brand.logo.width | default: 180 }}" height="{{ site.brand.logo.height | default: 48 }}">
+      {%- else -%}
+        <span class="masthead__name">{{ site.brand.name | default: "Home" }}</span>
+      {%- endif -%}
+    </a>
+    {%- if fields.nav.size > 0 -%}
+    <nav class="masthead__nav" aria-label="Main">
+      <ul>
+        {%- for item in fields.nav -%}
+          {%- assign link = item.link | safe_url -%}
+          {%- if item.label != blank and link != blank -%}<li><a href="{{ link }}">{{ item.label }}</a></li>{%- endif -%}
+        {%- endfor -%}
+      </ul>
+    </nav>
+    {%- endif -%}
+    <div class="masthead__actions">
+      {%- if fields.show_phone and site.brand.phone != blank and tel != blank -%}
+        <a class="masthead__phone" href="{{ tel }}"><span class="visually-hidden">Call </span>{{ site.brand.phone }}</a>
+      {%- endif -%}
+      {%- if fields.cta_label != blank and cta != blank -%}
+        <a class="btn btn--solid" href="{{ cta }}">{{ fields.cta_label }}</a>
+      {%- endif -%}
+    </div>
+  </div>
+</header>

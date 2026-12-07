@@ -59,10 +59,20 @@ At most, a brand loads its two fonts' files: Example Estates (Playfair Display +
 (Archivo + Inter) 77,228, Example Family Homes (Nunito for both) 32,544. The heaviest pairing, Playfair Display with Inter, is 93,100.
 Sources and licences (SIL OFL 1.1) are in `../ATTRIBUTION.md`.
 
-Each sample brand passes WCAG AA (4.5:1) for every colour pair the theme uses: text on background and on surface, primary on
-background and on surface, background on primary and on text, and text on accent. Lowest ratios: Example Estates 7.33,
-Sample City Rentals 5.25, Example Family Homes 5.48, theme defaults 8.57. A new brand must be checked the same way, because the
-format accepts `guardrails.contrast` but doesn't enforce it yet.
+`tools/contrast.ps1` checks every text/background colour pair `theme.css` uses, for each brand in `dev/sites/`. Every sample brand
+passes WCAG AA (4.5:1) on all seven pairs: text on background, surface and accent; primary on background; background on primary
+and on text; and input placeholders on background. Lowest ratios: Example Estates 7.00, Sample City Rentals 5.98, Example Family
+Homes 5.75.
+
+Check a new brand the same way, because the format accepts `guardrails.contrast` but doesn't enforce it yet. Add its site file
+to `dev/sites/`, then run from the repository root:
+
+```text
+.\tools\contrast.ps1 realty          # Windows PowerShell
+pwsh ./tools/contrast.ps1 realty     # PowerShell 7 on Windows, Linux or macOS
+```
+
+The script lists every pair per brand, lowest first, and exits 1 when any pair is under 4.5:1. See `../tools/README.md`.
 
 ## Brand
 
@@ -147,4 +157,5 @@ Pages: `/`, `/listing`, `/property/<slug>`, `/agent/<slug>`, `/contact`.
 ## Known limits
 
 The listing doesn't filter, forms are static (no endpoint), a property's agent is a copy embedded in the property, an agent's page
-can't list the agent's properties, the hero image default is a literal `/assets/` path, and colour contrast is checked by hand. See `../docs/format-requests.md`.
+can't list the agent's properties, the hero image default is a literal `/assets/` path, and the format doesn't check a brand's colour contrast (run
+`tools/contrast.ps1`, see [Fonts](#fonts)). See `../docs/format-requests.md`.

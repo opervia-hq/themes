@@ -217,7 +217,8 @@ foreach ($brand in $brands) {
     $fails = @($results | Where-Object { $_.Ratio -lt $Minimum })
     $failed += $fails.Count
     Write-Output ("{0} / {1}: {2} pairs, lowest {3:N2}{4}" -f $themeName, $brand.BaseName, $results.Count, $lowest, $(if ($fails.Count) { ", $($fails.Count) under $Minimum" } else { '' }))
-    foreach ($x in ($results | Sort-Object Ratio)) {
+    # Ties (X on Y and Y on X have the same ratio) are ordered by text colour, so every PowerShell prints the same order.
+    foreach ($x in ($results | Sort-Object Ratio, { $_.Pair.Fg }, { $_.Pair.Bg })) {
         $sel = ($x.Pair.Selectors | Select-Object -First 3) -join ', '; if ($x.Pair.Selectors.Count -gt 3) { $sel += ", +$($x.Pair.Selectors.Count - 3)" }
         Write-Output ("  {0} {1,6:N2}  {2} on {3}  ({4})" -f $(if ($x.Ratio -lt $Minimum) { 'FAIL' } else { '    ' }), $x.Ratio, (Format-Expr $x.Pair.Fg), (Format-Expr $x.Pair.Bg), $sel)
     }

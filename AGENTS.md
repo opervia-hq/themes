@@ -39,6 +39,9 @@ themes/
 │   ├── dev/sites/<brand>.json   # extra sample brands proving variety
 │   ├── dev/data.json            # generic sample records
 │   └── README.md                # what the theme shows, its tokens, variants and fields
+├── tools/                       # shared checks for any theme (see tools/README.md)
+│   ├── render-matrix.ps1        # validate + render every layout × brand × data file
+│   └── contrast.ps1             # WCAG contrast of every colour pair, per brand
 ├── docs/format-requests.md
 ├── ATTRIBUTION.md
 └── AGENTS.md
@@ -84,6 +87,7 @@ Do not start theme N+1 until theme N meets §6.
 
 - `opervia-theme validate` exits 0
 - Every layout renders with every sample brand via `opervia-theme render` (or `dev`)
+- `tools/render-matrix.ps1 <theme>` and `tools/contrast.ps1 <theme>` both pass (exit 0)
 - The robustness cases in §5 render cleanly
 - Three sample brands are visibly distinct with zero markup changes
 - `README.md` documents tokens, variants, fields and layouts

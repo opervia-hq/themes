@@ -8,8 +8,50 @@
     "color.text":       { "type": "color",  "default": "#1B1F24" },
     "color.background": { "type": "color",  "default": "#FFFFFF" },
     "color.surface":    { "type": "color",  "default": "#F3F5F8" },
-    "font.heading":     { "type": "font",   "options": ["Inter", "Montserrat", "Oswald", { "name": "Merriweather", "fallback": "serif" }, { "name": "Lora", "fallback": "serif" }, "Work Sans"], "default": "Montserrat" },
-    "font.body":        { "type": "font",   "options": ["Inter", "Open Sans", "Work Sans", { "name": "Merriweather", "fallback": "serif" }, { "name": "Lora", "fallback": "serif" }], "default": "Inter" },
+    "font.heading": {
+      "type": "font",
+      "default": "Montserrat",
+      "options": [
+        { "name": "Inter", "fallback": "sans-serif", "files": [
+          { "path": "fonts/inter/inter-latin-400-normal.woff2", "weight": 400, "style": "normal" },
+          { "path": "fonts/inter/inter-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] },
+        { "name": "Montserrat", "fallback": "sans-serif", "files": [
+          { "path": "fonts/montserrat/montserrat-latin-400-normal.woff2", "weight": 400, "style": "normal" },
+          { "path": "fonts/montserrat/montserrat-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] },
+        { "name": "Oswald", "fallback": "sans-serif", "files": [
+          { "path": "fonts/oswald/oswald-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] },
+        { "name": "Merriweather", "fallback": "serif", "files": [
+          { "path": "fonts/merriweather/merriweather-latin-400-normal.woff2", "weight": 400, "style": "normal" },
+          { "path": "fonts/merriweather/merriweather-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] },
+        { "name": "Lora", "fallback": "serif", "files": [
+          { "path": "fonts/lora/lora-latin-400-normal.woff2", "weight": 400, "style": "normal" },
+          { "path": "fonts/lora/lora-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] },
+        { "name": "Work Sans", "fallback": "sans-serif", "files": [
+          { "path": "fonts/work-sans/work-sans-latin-400-normal.woff2", "weight": 400, "style": "normal" },
+          { "path": "fonts/work-sans/work-sans-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] }
+      ]
+    },
+    "font.body": {
+      "type": "font",
+      "default": "Inter",
+      "options": [
+        { "name": "Inter", "fallback": "sans-serif", "files": [
+          { "path": "fonts/inter/inter-latin-400-normal.woff2", "weight": 400, "style": "normal" },
+          { "path": "fonts/inter/inter-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] },
+        { "name": "Open Sans", "fallback": "sans-serif", "files": [
+          { "path": "fonts/open-sans/open-sans-latin-400-normal.woff2", "weight": 400, "style": "normal" },
+          { "path": "fonts/open-sans/open-sans-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] },
+        { "name": "Work Sans", "fallback": "sans-serif", "files": [
+          { "path": "fonts/work-sans/work-sans-latin-400-normal.woff2", "weight": 400, "style": "normal" },
+          { "path": "fonts/work-sans/work-sans-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] },
+        { "name": "Merriweather", "fallback": "serif", "files": [
+          { "path": "fonts/merriweather/merriweather-latin-400-normal.woff2", "weight": 400, "style": "normal" },
+          { "path": "fonts/merriweather/merriweather-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] },
+        { "name": "Lora", "fallback": "serif", "files": [
+          { "path": "fonts/lora/lora-latin-400-normal.woff2", "weight": 400, "style": "normal" },
+          { "path": "fonts/lora/lora-latin-700-normal.woff2", "weight": 700, "style": "normal" } ] }
+      ]
+    },
     "radius":           { "type": "length", "default": "6px" },
     "density":          { "type": "choice", "options": ["compact", "comfortable", "spacious"], "default": "comfortable" }
   },

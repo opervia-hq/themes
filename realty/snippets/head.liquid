@@ -5,16 +5,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {%- capture page_title -%}{% if title != blank %}{{ title | strip_newlines | truncatewords: 10 }} &middot; {% endif %}{{ site.brand.name | default: "Properties" }}{%- endcapture -%}
+  {%- comment -%}
+    title and description are plain text, often captured. Filters see captured text as it reads, so truncate counts
+    visible characters, encodes the result once and never cuts an entity. The description is at most 160 characters.
+  {%- endcomment -%}
+  {%- capture page_title -%}{% if title != blank %}{{ title | strip_newlines | truncate: 70 }} &middot; {% endif %}{{ site.brand.name | default: "Properties" }}{%- endcapture -%}
   <title>{{ page_title }}</title>
   <meta property="og:title" content="{{ page_title }}">
   {%- if description != blank -%}
-  {%- comment -%}
-    title and description are often captured, so already encoded. They are cut with truncatewords, never truncate,
-    which counts encoded characters and can cut an entity in half (&amp; -> &am...). Callers pass plain text, so
-    strip_html isn't used: it would turn captured text back into ordinary text and encode it twice.
-  {%- endcomment -%}
-  {%- assign summary = description | strip_newlines | truncatewords: 26 -%}
+  {%- assign summary = description | strip_newlines | truncate: 160 -%}
   <meta name="description" content="{{ summary }}">
   <meta property="og:description" content="{{ summary }}">
   {%- endif -%}

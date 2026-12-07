@@ -118,7 +118,7 @@ page's amenities describe the area. `agent-card` is placed as `property-agent` (
   gallery photo, the agent's portrait) loads eagerly; every other image has `loading="lazy"`. The home page's grid starts below
   the hero, so it passes `below_fold: true` and all its photos are lazy.
 - Clean URLs: `/listing`, `/property/<slug>`, `/agent/<slug>`, `/contact`. Record pages put the record in `<title>`, the meta
-  description and `og:` tags, with one canonical link.
+  description (plain text, at most 160 characters) and `og:` tags, with one canonical link.
 
 ## Sample brands and data
 
@@ -147,5 +147,4 @@ Pages: `/`, `/listing`, `/property/<slug>`, `/agent/<slug>`, `/contact`.
 ## Known limits
 
 The listing doesn't filter, forms are static (no endpoint), a property's agent is a copy embedded in the property, an agent's page
-can't list the agent's properties, the hero image default is a literal `/assets/` path, titles of one very long word aren't shortened in
-`<title>`, and colour contrast is checked by hand. See `../docs/format-requests.md`.
+can't list the agent's properties, the hero image default is a literal `/assets/` path, and colour contrast is checked by hand. See `../docs/format-requests.md`.

@@ -13,7 +13,7 @@ Read this whole file before changing anything. If an instruction here conflicts 
 
 Open-source example and starter themes for the **Opervia Theme Kit** (MIT OR Apache-2.0). Each theme shows developers how to build a real, production-quality theme in HTML + Liquid that brand teams can restyle through tokens, variants and fields — without touching markup.
 
-The **format specification** is `../theme-kit/spec/theme-format.md`. It is the only source of truth for what a theme may contain. You may **read** `../theme-kit/spec/` and run the Theme Kit CLI; never modify anything outside this folder, and never read `../engine` or `../docs`.
+The **format specification** is `spec/theme-format.md` in the Theme Kit repository (https://github.com/opervia-hq/theme-kit; locally, a `../theme-kit` checkout next to this one). It is the only source of truth for what a theme may contain. You may **read** the Theme Kit's `spec/` and run the Theme Kit CLI; never modify anything outside this folder, and never read any other repository.
 
 ## 2. Hard rules
 

@@ -13,12 +13,17 @@ passes and `1` when something fails, so they can gate a merge. CI runs `check-al
 ## Requirements
 
 - PowerShell: Windows PowerShell 5.1 (built into Windows) or PowerShell 7 (`pwsh`, on Windows, Linux and macOS).
-- For `render-matrix.ps1` and `check-all.ps1`, the Theme Kit CLI. The first of these that exists is used:
+- For `render-matrix.ps1` and `check-all.ps1`, the Theme Kit CLI, installed from NuGet with the
+  [.NET 10 SDK](https://dotnet.microsoft.com/download):
+
+  ```text
+  dotnet tool install --global Opervia.ThemeKit.Cli
+  ```
+
+  The scripts use the first of these that exists:
   1. `-Cli <path or command>`;
   2. the `OPERVIA_THEME_CLI` environment variable;
-  3. `opervia-theme` on the `PATH`;
-  4. a Release build in `../theme-kit` next to this repository
-     (`src/Opervia.ThemeKit.Cli/bin/Release/net10.0/Opervia.ThemeKit.Cli.dll`).
+  3. `opervia-theme` on the `PATH`, which is where `dotnet tool install --global` puts it.
 
   A path ending in `.dll` is run with `dotnet`.
 

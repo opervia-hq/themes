@@ -8,8 +8,8 @@
   runs even after one fails, and a summary lists the result of each. Exits 1 when anything failed, otherwise 0.
   CI runs this on every pull request.
 
-  The Theme Kit CLI is found as in render-matrix.ps1: -Cli; $env:OPERVIA_THEME_CLI; `opervia-theme` on the PATH; or
-  a Release build in ../theme-kit next to this repository. A path ending in .dll is run with `dotnet`.
+  The Theme Kit CLI is found as in render-matrix.ps1: -Cli; $env:OPERVIA_THEME_CLI; or `opervia-theme` on the PATH,
+  installed with `dotnet tool install --global Opervia.ThemeKit.Cli`. A path ending in .dll is run with `dotnet`.
 
 .EXAMPLE
   ./tools/check-all.ps1
@@ -27,11 +27,7 @@ $repo = Split-Path -Parent $PSScriptRoot
 
 if (-not $Cli) { $Cli = $env:OPERVIA_THEME_CLI }
 if (-not $Cli -and (Get-Command 'opervia-theme' -ErrorAction SilentlyContinue)) { $Cli = 'opervia-theme' }
-if (-not $Cli) {
-    $built = [IO.Path]::Combine($repo, '..', 'theme-kit', 'src', 'Opervia.ThemeKit.Cli', 'bin', 'Release', 'net10.0', 'Opervia.ThemeKit.Cli.dll')
-    if (Test-Path $built) { $Cli = (Resolve-Path $built).Path }
-}
-if (-not $Cli) { Write-Output 'Theme Kit CLI not found: pass -Cli, set OPERVIA_THEME_CLI, or install opervia-theme.'; exit 2 }
+if (-not $Cli) { Write-Output 'Theme Kit CLI not found: install it with "dotnet tool install --global Opervia.ThemeKit.Cli", or pass -Cli or set OPERVIA_THEME_CLI.'; exit 2 }
 
 if (-not $Themes) {
     $Themes = @(Get-ChildItem $repo -Directory | Where-Object { Test-Path (Join-Path $_.FullName 'theme.json') } | Sort-Object Name | ForEach-Object Name)

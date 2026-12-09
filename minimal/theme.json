@@ -1,0 +1,39 @@
+{
+  "formatVersion": 1,
+  "name": "minimal",
+  "version": "0.1.0",
+  "tokens": {
+    "color.primary":    { "type": "color", "default": "#1F4E79" },
+    "color.accent":     { "type": "color", "default": "#B5482B" },
+    "color.text":       { "type": "color", "default": "#1A1A1A" },
+    "color.background": { "type": "color", "default": "#FFFFFF" },
+    "font.heading": {
+      "type": "font",
+      "default": "Georgia",
+      "options": [
+        { "name": "Georgia", "fallback": "serif" },
+        { "name": "system-ui", "fallback": "sans-serif" },
+        { "name": "Courier New", "fallback": "monospace" }
+      ]
+    },
+    "font.body": {
+      "type": "font",
+      "default": "system-ui",
+      "options": [
+        { "name": "Georgia", "fallback": "serif" },
+        { "name": "system-ui", "fallback": "sans-serif" },
+        { "name": "Courier New", "fallback": "monospace" }
+      ]
+    },
+    "radius":  { "type": "length", "default": "6px" },
+    "density": { "type": "choice", "options": ["compact", "comfortable"], "default": "comfortable" }
+  },
+  "brand": {
+    "logo":    { "type": "image", "required": true },
+    "name":    { "type": "text", "maxLength": 40 },
+    "tagline": { "type": "text", "maxLength": 80 },
+    "phone":   { "type": "text", "maxLength": 24 },
+    "address": { "type": "text", "maxLength": 120 }
+  },
+  "guardrails": { "contrast": "AA" }
+}

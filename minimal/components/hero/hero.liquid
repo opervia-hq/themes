@@ -1,0 +1,18 @@
+{%- comment -%}
+  The home page's introduction, and its one <h1>.
+  Variants: "plain" is text on the page background; "banner" puts it on a band of color.primary.
+  Fields: heading (text) and intro (richtext: Markdown from the site, written as HTML from a small, safe subset).
+{%- endcomment -%}
+<section class="hero hero--{{ variant }}">
+  <h1 class="hero__heading">{{ fields.heading | default: site.brand.name }}</h1>
+  {%- if site.brand.tagline != blank %}
+  <p class="hero__tagline">{{ site.brand.tagline }}</p>
+  {%- endif -%}
+  {%- comment -%}
+    A richtext field is already HTML. Write it as it is: any filter on it (even | default) would turn it back into
+    encoded text, so test it with != blank instead.
+  {%- endcomment -%}
+  {%- if fields.intro != blank %}
+  <div class="hero__intro">{{ fields.intro }}</div>
+  {%- endif %}
+</section>

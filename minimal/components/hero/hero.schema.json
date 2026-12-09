@@ -1,0 +1,8 @@
+{
+  "name": "hero",
+  "variants": ["plain", "banner"],
+  "fields": {
+    "heading": { "type": "text", "maxLength": 70, "default": "Welcome" },
+    "intro":   { "type": "richtext", "default": "A small site built with the **minimal** theme." }
+  }
+}

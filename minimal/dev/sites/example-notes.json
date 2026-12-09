@@ -1,0 +1,16 @@
+{
+  "tokens": {},
+  "brand": {
+    "logo": { "url": "/assets/samples/example-notes.svg", "alt": "Example Notes", "width": 160, "height": 40 },
+    "name": "Example Notes",
+    "tagline": "Short notes, written slowly",
+    "phone": "+1 555 0140",
+    "address": "14 Example Lane, Sampletown, EX 00000"
+  },
+  "sections": {
+    "site-header": { "variant": "inline", "fields": { "nav": [ { "label": "Home", "link": "/" }, { "label": "About", "link": "/page/about" }, { "label": "Contact", "link": "/page/contact" } ] } },
+    "hero": { "variant": "plain", "fields": { "heading": "Notes on small things" } },
+    "page-list": { "variant": "list" },
+    "site-footer": { "variant": "simple" }
+  }
+}

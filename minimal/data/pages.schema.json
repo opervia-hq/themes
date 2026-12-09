@@ -1,0 +1,12 @@
+{
+  "name": "pages",
+  "key": "slug",
+  "fields": {
+    "slug":    { "type": "text", "required": true },
+    "title":   { "type": "text", "maxLength": 120 },
+    "summary": { "type": "text", "maxLength": 200 },
+    "body":    { "type": "markdown" },
+    "updated": { "type": "date" },
+    "image":   { "type": "image" }
+  }
+}

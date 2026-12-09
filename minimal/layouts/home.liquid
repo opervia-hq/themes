@@ -1,0 +1,28 @@
+---
+{ "data": { "source": "pages", "mode": "list", "pageSize": 24 } }
+---
+{%- comment -%}
+  The home page. The front matter above (strict JSON, before the first line of the template) declares the data the
+  page reads: the list "pages", as a list, at most 24 records. The page sees them as `records`.
+  data/pages.schema.json says what a record holds; `opervia-theme validate` warns about any field a template reads
+  that the schema doesn't declare.
+
+  The page itself is only structure. What it looks like comes from its sections: each {% section "name" %} renders
+  components/<name>/<name>.liquid with the variant and fields the site chose (or the theme's defaults).
+{%- endcomment -%}
+<!doctype html>
+<html lang="en">
+{% render "head", title: "", description: site.brand.tagline, canonical: "/" %}
+{%- comment -%} density is a choice token; a class lets the CSS switch its spacing scale. {%- endcomment -%}
+<body class="density-{{ site.tokens.density }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% section "site-header" %}
+  <main id="main" class="container">
+    {%- comment -%} The hero holds the page's one <h1>. {%- endcomment -%}
+    {% section "hero" %}
+    {%- comment -%} A section sees the layout's `records`, so page-list loops over them itself. {%- endcomment -%}
+    {% section "page-list" %}
+  </main>
+  {% section "site-footer" %}
+</body>
+</html>

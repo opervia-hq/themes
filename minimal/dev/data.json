@@ -1,0 +1,32 @@
+{
+  "pages": [
+    {
+      "slug": "about",
+      "title": "About",
+      "summary": "Who writes these notes, and why they are short.",
+      "body": "These notes are about small things: tools, walks and the odd recipe.\n\nThey are **short on purpose**. If one runs long, it gets split in two.",
+      "updated": "2026-03-01",
+      "image": { "url": "/assets/samples/page-blue.svg", "alt": "Blue hills under a pale sun", "width": 1200, "height": 630 }
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "summary": "How to get in touch.",
+      "body": "Write to [hello@example.com](mailto:hello@example.com) or call the number below.\n\n- Replies within two days\n- No sales calls, please"
+    },
+    {
+      "slug": "a-walk-in-march",
+      "title": "A walk in March",
+      "summary": "Mud, early blossom and a very determined duck.",
+      "body": "The path by the river was _mostly_ mud. The blossom didn't mind.",
+      "updated": "2026-03-14T09:30:00Z",
+      "image": { "url": "/assets/samples/page-green.svg", "alt": "Green fields along a river", "width": 1200, "height": 630 }
+    },
+    {
+      "slug": "bread-notes",
+      "title": "Bread notes",
+      "updated": "2026-02-20",
+      "image": { "url": "/assets/samples/page-sand.svg", "alt": "A loaf on a sandy-coloured board", "width": 1200, "height": 630 }
+    }
+  ]
+}

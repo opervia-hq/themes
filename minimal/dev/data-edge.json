@@ -1,0 +1,46 @@
+{
+  "pages": [
+    {
+      "slug": "very-long-title",
+      "title": "A page with an extraordinarily long title that keeps going well past the point where any sensible heading would stop, to prove that nothing overflows",
+      "summary": "A summary that is also far too long. It goes on and on, describing the page in great detail, repeating itself, adding a second sentence, then a third, and finally a fourth, so that the list has to cut it short.",
+      "body": "Averyveryveryveryveryveryveryveryveryveryveryveryveryveryveryverylongwordwithnospacesinit that must wrap."
+    },
+    {
+      "slug": "hostile",
+      "title": "<script>alert('title')</script> Hostile",
+      "summary": "\" onmouseover=\"alert(1)",
+      "body": "<img src=x onerror=alert(1)> [bad link](javascript:alert(1)) and **bold**",
+      "updated": "\"><script>alert(1)</script>",
+      "image": { "url": "javascript:alert(1)", "alt": "\"><script>", "width": 10, "height": 10 }
+    },
+    {
+      "slug": "image-without-size",
+      "title": "An image with no width or height",
+      "image": { "url": "/assets/samples/page-blue.svg", "alt": "No size given" }
+    },
+    {
+      "slug": "wrong-types",
+      "title": 42,
+      "summary": ["not", "text"],
+      "body": 12345,
+      "updated": "last Tuesday",
+      "image": "/assets/samples/page-green.svg"
+    },
+    { "slug": "only-a-slug" },
+    { "title": "A page without a slug", "summary": "It is listed, but has nothing to link to." },
+    {
+      "slug": "a slug with spaces/and a slash",
+      "title": "Unusual slug",
+      "summary": "The link is encoded, so it stays one path segment."
+    },
+    {
+      "slug": "accents",
+      "title": "Café crème, naïve façade — 50% off & more",
+      "summary": "Accents, symbols & ampersands: ü, ø, ß, €, ™.",
+      "body": "Ça va? *Très* bien."
+    },
+    { "slug": "empty-strings", "title": "", "summary": "", "body": "", "updated": "" },
+    { "slug": "nulls", "title": null, "summary": null, "body": null, "updated": null, "image": null }
+  ]
+}

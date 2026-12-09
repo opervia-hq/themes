@@ -1,0 +1,40 @@
+{%- comment -%}
+  The site's header: logo, name and menu.
+  Variants (site-header.schema.json): "inline" puts the menu beside the brand; "centered" stacks them in the middle.
+  The markup is the same for both: the variant only names a CSS class, so a site changes the look, not the HTML.
+  Fields: nav, a list of { label, link }. A site's list replaces the theme's whole list.
+  Brand: logo (required by theme.json) and name, from site.brand.
+{%- endcomment -%}
+<header class="site-header site-header--{{ variant }}">
+  <div class="container site-header__inner">
+    <a class="site-header__brand" href="/">
+      {%- comment -%}
+        The logo comes from the site, so it goes through safe_url like any URL. When the name is written next to it,
+        the logo is decorative (alt=""), so a screen reader doesn't read the name twice.
+      {%- endcomment -%}
+      {%- assign logo_url = site.brand.logo.url | safe_url -%}
+      {%- if logo_url != blank -%}
+      <img class="site-header__logo" src="{{ logo_url }}" alt="{% if site.brand.name == blank %}{{ site.brand.logo.alt }}{% endif %}" width="{{ site.brand.logo.width | default: 160 }}" height="{{ site.brand.logo.height | default: 40 }}">
+      {%- endif -%}
+      {%- if site.brand.name != blank -%}
+      <span class="site-header__name">{{ site.brand.name }}</span>
+      {%- endif -%}
+    </a>
+    {%- if fields.nav.size > 0 %}
+    <nav class="site-header__nav" aria-label="Main">
+      <ul>
+        {%- comment -%}
+          A link starts with data, so it ends with | safe_url: a javascript: link becomes "" and the item is
+          skipped, never written as an empty href.
+        {%- endcomment -%}
+        {%- for item in fields.nav -%}
+        {%- assign href = item.link | safe_url -%}
+        {%- if href != blank %}
+        <li><a href="{{ href }}">{{ item.label | default: href }}</a></li>
+        {%- endif -%}
+        {%- endfor %}
+      </ul>
+    </nav>
+    {%- endif %}
+  </div>
+</header>

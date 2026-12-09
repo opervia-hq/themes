@@ -1,0 +1,24 @@
+{%- comment -%}
+  The site's footer.
+  Variants: "simple" is one line; "detailed" adds the brand's phone and address.
+  Fields: note, an optional line of text, e.g. opening hours.
+{%- endcomment -%}
+<footer class="site-footer site-footer--{{ variant }}">
+  <div class="container site-footer__inner">
+    <p class="site-footer__name">{{ site.brand.name | default: "A minimal site" }}</p>
+    {%- if variant == "detailed" -%}
+    {%- if site.brand.phone != blank -%}
+    {%- comment -%}
+      tel: comes first, so the phone number can't choose the link's scheme; spaces are removed for dialling.
+    {%- endcomment -%}
+    <p class="site-footer__phone"><a href="tel:{{ site.brand.phone | remove: " " }}">{{ site.brand.phone }}</a></p>
+    {%- endif -%}
+    {%- if site.brand.address != blank -%}
+    <address class="site-footer__address">{{ site.brand.address }}</address>
+    {%- endif -%}
+    {%- endif -%}
+    {%- if fields.note != blank -%}
+    <p class="site-footer__note">{{ fields.note }}</p>
+    {%- endif %}
+  </div>
+</footer>

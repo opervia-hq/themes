@@ -1,0 +1,7 @@
+{
+  "name": "site-footer",
+  "variants": ["simple", "detailed"],
+  "fields": {
+    "note": { "type": "text", "maxLength": 160 }
+  }
+}

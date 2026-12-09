@@ -1,0 +1,11 @@
+{
+  "pages": [
+    {
+      "slug": "hello",
+      "title": "Hello",
+      "summary": "The only page so far.",
+      "body": "There is just this one page. More soon.",
+      "updated": "2026-01-05"
+    }
+  ]
+}

@@ -10,8 +10,8 @@
   - Each page fails when the render fails, when an `href` or `src` is empty, or when it hasn't exactly one `<h1>`.
   Exits 1 when validation reports an error or any page fails, otherwise 0.
 
-  The Theme Kit CLI is, in order: -Cli; $env:OPERVIA_THEME_CLI; `opervia-theme` on the PATH; or a Release build
-  in ../theme-kit next to this repository. A path ending in .dll is run with `dotnet`.
+  The Theme Kit CLI is, in order: -Cli; $env:OPERVIA_THEME_CLI; or `opervia-theme` on the PATH, installed with
+  `dotnet tool install --global Opervia.ThemeKit.Cli`. A path ending in .dll is run with `dotnet`.
 
 .EXAMPLE
   ./tools/render-matrix.ps1 realty
@@ -34,11 +34,7 @@ $name = Split-Path $Theme -Leaf
 
 if (-not $Cli) { $Cli = $env:OPERVIA_THEME_CLI }
 if (-not $Cli -and (Get-Command 'opervia-theme' -ErrorAction SilentlyContinue)) { $Cli = 'opervia-theme' }
-if (-not $Cli) {
-    $built = [IO.Path]::Combine($PSScriptRoot, '..', '..', 'theme-kit', 'src', 'Opervia.ThemeKit.Cli', 'bin', 'Release', 'net10.0', 'Opervia.ThemeKit.Cli.dll')
-    if (Test-Path $built) { $Cli = (Resolve-Path $built).Path }
-}
-if (-not $Cli) { Write-Output 'Theme Kit CLI not found: pass -Cli, set OPERVIA_THEME_CLI, or install opervia-theme.'; exit 2 }
+if (-not $Cli) { Write-Output 'Theme Kit CLI not found: install it with "dotnet tool install --global Opervia.ThemeKit.Cli", or pass -Cli or set OPERVIA_THEME_CLI.'; exit 2 }
 
 function Invoke-Cli([string[]]$arguments) {
     # The CLI reports on stderr; Windows PowerShell would turn that into an error under 'Stop'.

@@ -1,18 +1,19 @@
 # Theme tools
 
-Two checks that work on any theme in this repository. Each takes the theme folder as its argument and finds the sample
-brands in `<theme>/dev/sites/*.json` and the sample data in `<theme>/dev/data*.json`. Both exit `0` when everything
-passes and `1` when something fails, so they can gate a merge.
+Checks that work on any theme in this repository. Each takes the theme folder as its argument and finds the sample
+brands in `<theme>/dev/sites/*.json` and the sample data in `<theme>/dev/data*.json`. Each exits `0` when everything
+passes and `1` when something fails, so they can gate a merge. CI runs `check-all.ps1` on every pull request.
 
 | Script | Checks |
 |---|---|
 | `render-matrix.ps1` | Validates the theme, then renders every layout × brand × data file. A failed render, an empty `href` or `src`, or a page without exactly one `<h1>` is a failure. |
 | `contrast.ps1` | The WCAG contrast of every text/background colour pair the theme's CSS uses, for every brand. Under 4.5:1 is a failure. |
+| `check-all.ps1` | Every theme (or the ones named): `opervia-theme validate`, `render-matrix.ps1`, `contrast.ps1` and `opervia-theme package`, then a summary. |
 
 ## Requirements
 
 - PowerShell: Windows PowerShell 5.1 (built into Windows) or PowerShell 7 (`pwsh`, on Windows, Linux and macOS).
-- For `render-matrix.ps1`, the Theme Kit CLI. The first of these that exists is used:
+- For `render-matrix.ps1` and `check-all.ps1`, the Theme Kit CLI. The first of these that exists is used:
   1. `-Cli <path or command>`;
   2. the `OPERVIA_THEME_CLI` environment variable;
   3. `opervia-theme` on the `PATH`;
@@ -27,6 +28,7 @@ passes and `1` when something fails, so they can gate a merge.
 cd C:\path\to\themes
 .\tools\render-matrix.ps1 realty
 .\tools\contrast.ps1 realty
+.\tools\check-all.ps1
 ```
 
 If scripts are blocked, allow them for this session only:
@@ -43,7 +45,18 @@ Install PowerShell 7 ([instructions](https://learn.microsoft.com/powershell/scri
 cd /path/to/themes
 pwsh ./tools/render-matrix.ps1 realty
 pwsh ./tools/contrast.ps1 realty
+pwsh ./tools/check-all.ps1
 ```
+
+## check-all.ps1
+
+```text
+check-all.ps1 [<theme> ...] [-Cli <path>] [-PackageDir <folder>]
+```
+
+- Without theme names, every folder at the top of the repository that has a `theme.json`.
+- Every check runs even after one fails; the summary lists each theme and check as `pass` or `FAIL`.
+- Packages are written to `-PackageDir` (default: a folder in the system's temporary directory).
 
 ## render-matrix.ps1
 

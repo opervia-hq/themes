@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# A newer push to a pull request cancels its older run. Every other run has its own group, so none is cancelled.
+concurrency:
+  group: ci-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+jobs:
+  themes:
+    # Linux and PowerShell 7, so the tools are proven off Windows too.
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+
+      # TEMPORARY while theme-kit is private: build the CLI from its main branch, read with THEME_KIT_TOKEN
+      # (a fine-grained token with read-only Contents on opervia-hq/theme-kit). After Theme Kit 1.0 is on nuget.org,
+      # replace these two steps with:
+      #   - name: Install the Theme Kit CLI
+      #     run: dotnet tool install --global Opervia.ThemeKit.Cli
+      - uses: actions/checkout@v5
+        with:
+          repository: opervia-hq/theme-kit
+          ref: main
+          token: ${{ secrets.THEME_KIT_TOKEN }}
+          path: theme-kit
+          persist-credentials: false
+
+      - name: Build the Theme Kit CLI
+        run: |
+          dotnet build theme-kit/src/Opervia.ThemeKit.Cli -c Release
+          echo "OPERVIA_THEME_CLI=$GITHUB_WORKSPACE/theme-kit/src/Opervia.ThemeKit.Cli/bin/Release/net10.0/Opervia.ThemeKit.Cli.dll" >> "$GITHUB_ENV"
+
+      - name: Validate, render matrix, contrast and package every theme
+        shell: pwsh
+        run: ./tools/check-all.ps1 -PackageDir "${{ runner.temp }}/packages"

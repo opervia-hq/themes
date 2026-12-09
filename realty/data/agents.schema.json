@@ -1,0 +1,15 @@
+{
+  "name": "agents",
+  "key": "slug",
+  "fields": {
+    "slug":      { "type": "text", "required": true },
+    "name":      { "type": "text" },
+    "title":     { "type": "text" },
+    "phone":     { "type": "text" },
+    "email":     { "type": "text" },
+    "photo":     { "type": "image" },
+    "bio":       { "type": "markdown" },
+    "areas":     { "type": "list", "item": { "type": "text" } },
+    "languages": { "type": "list", "item": { "type": "text" } }
+  }
+}

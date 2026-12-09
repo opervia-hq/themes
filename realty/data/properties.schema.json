@@ -1,0 +1,35 @@
+{
+  "name": "properties",
+  "key": "slug",
+  "fields": {
+    "slug":        { "type": "text", "required": true },
+    "title":       { "type": "text" },
+    "status":      { "type": "choice", "options": ["for-sale", "for-rent", "under-offer", "sold"] },
+    "type":        { "type": "choice", "options": ["house", "apartment", "townhouse", "land"] },
+    "price":       { "type": "number" },
+    "beds":        { "type": "number" },
+    "baths":       { "type": "number" },
+    "area":        { "type": "number" },
+    "address": {
+      "type": "object",
+      "fields": {
+        "street": { "type": "text" },
+        "city":   { "type": "text" },
+        "region": { "type": "text" }
+      }
+    },
+    "description": { "type": "markdown" },
+    "features":    { "type": "list", "item": { "type": "text" } },
+    "photos":      { "type": "list", "item": { "type": "image" } },
+    "agent": {
+      "type": "object",
+      "fields": {
+        "slug":  { "type": "text" },
+        "name":  { "type": "text" },
+        "title": { "type": "text" },
+        "phone": { "type": "text" },
+        "photo": { "type": "image" }
+      }
+    }
+  }
+}

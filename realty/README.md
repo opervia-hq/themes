@@ -130,6 +130,15 @@ page's amenities describe the area. `agent-card` is placed as `property-agent` (
 - Clean URLs: `/listing`, `/property/<slug>`, `/agent/<slug>`, `/contact`. Record pages put the record in `<title>`, the meta
   description (plain text, at most 160 characters) and `og:` tags, with one canonical link.
 
+## Data schemas
+
+- `data/properties.schema.json`: `slug` (required, the key `property` looks records up by), `title`, `status` (one of `for-sale`, `for-rent`, `under-offer`, `sold`), `type` (one of `house`, `apartment`, `townhouse`, `land`), `price`, `beds`, `baths`, `area`, `address` (`street`, `city`, `region`), `description` (Markdown), `features` (a list of text), `photos` (a list of images) and the embedded `agent` (`slug`, `name`, `title`, `phone`, `photo`).
+- `data/agents.schema.json`: `slug` (required, the key `agent` looks agents up by), `name`, `title`, `phone`, `email`, `photo`, `bio` (Markdown), `areas` and `languages` (lists of text).
+
+Only the keys are required: the theme renders a record with any other field missing. The `status` and `type` options are exactly the values the theme has labels for. A property's `agent` is a copy of the agent's details, not a link to the `agents` list (see `docs/format-requests.md`). Every field a template reads is declared, so `opervia-theme package` accepts the theme.
+
+`dev/data.json` and the other sample files fit the schemas; `dev/data-edge.json` breaks them on purpose (numbers as strings, unsafe URLs, unknown statuses, fields of the wrong shape), so rendering with it reports those as warnings while the page still renders.
+
 ## Sample brands and data
 
 | File | What it is |
@@ -138,7 +147,7 @@ page's amenities describe the area. `agent-card` is placed as `property-agent` (
 | `dev/sites/sample-city-rentals.json` | Urban rentals agency: red and yellow, Archivo in capitals with Inter, square corners, compact. Inline header, plain hero, red search bar without buy/rent, list of wide cards, stacked gallery, fact tiles, light footer. |
 | `dev/sites/example-family-homes.json` | Family suburban agency: green and amber, Nunito, 18px rounded corners, comfortable. Inline header, split hero with an offset frame, search card, mosaic gallery, centred story, banner agent profile, warm dark footer. |
 | `dev/site.json` | Same as Example Estates |
-| `dev/data.json` | Eight properties, deliberately uneven: every status, land, price on request, a price as a string, no photos, no agent, an agent without a photo; four agents, one without a photo and one with a long Markdown bio |
+| `dev/data.json` | Eight properties, deliberately uneven: every status, land, price on request, no photos, no agent, an agent without a photo; four agents, one without a photo and one with a long Markdown bio |
 | `dev/data-empty.json`, `data-one.json`, `data-fifty.json` | 0, 1 and 50 properties (with agents; the 50 include every status, land, records without photos and without an agent) |
 | `dev/data-edge.json` | Very long titles, addresses and names; hostile HTML and URLs (`<script>`, `javascript:`, `data:`, a tab inside a scheme); numbers as strings; prices of 0, negative and words; a record with only a slug, one without a slug, a slug with spaces; sold with no photos; land under offer with zero beds; unknown status and type; fields of the wrong shape (address as text, photos as an object, agent as text); accents and symbols; empty strings everywhere; agents with no photo, no slug, only a slug, or hostile contact details |
 

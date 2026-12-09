@@ -87,6 +87,12 @@ under `sections.inventory-grid` and for the home one only under `sections.home-i
 `head` writes the canonical link and `og:url` with `absolute_url`, so they are absolute when the host supplies the site's
 address (`opervia-theme render --url https://www.example.com`, or the `dev` server's own address) and relative otherwise.
 
+## Data schemas
+
+`data/inventory.schema.json` declares what a vehicle record holds: `slug` (required, the key `vehicle` looks records up by), `year`, `make`, `model`, `trim`, `condition`, `body`, `price`, `mileage`, the colours, `drivetrain`, `fuel`, `engine`, `transmission`, `stock`, `vin`, `description` (plain text), `features` (a list of text) and `photos` (a list of images). Only `slug` is required: the theme renders a vehicle with any other field missing. Every field a template reads is declared, so `opervia-theme package` accepts the theme.
+
+`dev/data.json` and the other sample files fit the schema; `dev/data-edge.json` breaks it on purpose (numbers as strings, an unsafe photo URL, records without a slug or a name), so rendering with it reports those as warnings while the page still renders.
+
 ## Sample brands and data
 
 | File | What it is |

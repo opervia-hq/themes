@@ -110,7 +110,7 @@
       "slug": "city-studio-5b",
       "title": "Studio apartment near Central Station",
       "status": "for-rent",
-      "price": "1450",
+      "price": 1450,
       "type": "apartment",
       "baths": 1,
       "area": 420,

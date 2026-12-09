@@ -41,3 +41,8 @@ All are licensed under the [SIL Open Font License 1.1](https://openfontlicense.o
 | Nunito | `@fontsource/nunito` 5.3.1 | OFL-1.1 | `nunito/nunito-latin-400-normal.woff2`, `nunito/nunito-latin-700-normal.woff2`, `nunito/OFL.txt` | The Nunito Project Authors |
 | Lato | `@fontsource/lato` 5.3.1 | OFL-1.1, Reserved Font Name "Lato" | `lato/lato-latin-400-normal.woff2`, `lato/lato-latin-700-normal.woff2`, `lato/OFL.txt` | Łukasz Dziedzic |
 | Inter | `@fontsource/inter` 5.3.1 | OFL-1.1 | `inter/inter-latin-400-normal.woff2`, `inter/inter-latin-700-normal.woff2`, `inter/OFL.txt` | The Inter Project Authors |
+
+## minimal
+
+All images (the three sample logos and the page placeholders) are original SVGs drawn for this theme. It ships no
+fonts: its font options are fonts every device already has (Georgia, system-ui, Courier New).

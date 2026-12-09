@@ -1,0 +1,17 @@
+{
+  "name": "site-header",
+  "variants": ["inline", "centered"],
+  "fields": {
+    "nav": {
+      "type": "list",
+      "maxItems": 6,
+      "item": {
+        "label": { "type": "text", "maxLength": 24 },
+        "link":  { "type": "link" }
+      },
+      "default": [
+        { "label": "Home", "link": "/" }
+      ]
+    }
+  }
+}

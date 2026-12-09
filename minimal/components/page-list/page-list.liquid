@@ -1,0 +1,41 @@
+{%- comment -%}
+  The list of pages on the home page.
+  Variants: "list" is one line per page with its summary; "cards" is a grid with each page's image.
+  Fields: heading, and empty_text for a site with no pages yet.
+  Data: a section sees its layout's `records` (here, the "pages" list). Every field of a record is optional except
+  slug, and a record may still lack it (data is never trusted), so each one is checked before it is written.
+{%- endcomment -%}
+<section class="page-list page-list--{{ variant }}" aria-labelledby="page-list-heading">
+  <h2 id="page-list-heading" class="page-list__heading">{{ fields.heading | default: "Pages" }}</h2>
+  {%- if records.size > 0 %}
+  <ul class="page-list__items">
+    {%- for page in records %}
+    {%- assign title = page.title | default: "Untitled page" -%}
+    {%- assign slug = page.slug | url_encode %}
+    <li class="page-list__item">
+      {%- comment -%}
+        Only cards show images, and only an image with a safe URL and a size: no empty src, no layout shift.
+        The first images are on screen at once; the rest load lazily.
+      {%- endcomment -%}
+      {%- if variant == "cards" -%}
+      {%- assign image_url = page.image.url | safe_url -%}
+      {%- if image_url != blank and page.image.width and page.image.height %}
+      <img class="page-list__image" src="{{ image_url }}" alt="{{ page.image.alt }}" width="{{ page.image.width }}" height="{{ page.image.height }}"{% if forloop.index > 3 %} loading="lazy"{% endif %}>
+      {%- endif -%}
+      {%- endif %}
+      {%- comment -%} A page without a slug has no page to link to, so its title is plain text. {%- endcomment -%}
+      {%- if slug != blank %}
+      <a class="page-list__link" href="/page/{{ slug }}">{{ title }}</a>
+      {%- else %}
+      <span class="page-list__link">{{ title }}</span>
+      {%- endif -%}
+      {%- if page.summary != blank %}
+      <p class="page-list__summary">{{ page.summary | truncate: 160 }}</p>
+      {%- endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+  {%- else %}
+  <p class="page-list__empty">{{ fields.empty_text | default: "No pages yet." }}</p>
+  {%- endif %}
+</section>

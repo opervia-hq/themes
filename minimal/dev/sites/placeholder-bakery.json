@@ -1,0 +1,25 @@
+{
+  "tokens": {
+    "color.primary": "#8A3B12",
+    "color.accent": "#D9822B",
+    "color.text": "#2E1F14",
+    "color.background": "#FFF8F0",
+    "font.heading": "Courier New",
+    "font.body": "Georgia",
+    "radius": "14px",
+    "density": "comfortable"
+  },
+  "brand": {
+    "logo": { "url": "/assets/samples/placeholder-bakery.svg", "alt": "Placeholder Bakery", "width": 160, "height": 40 },
+    "name": "Placeholder Bakery",
+    "tagline": "Baked before you wake",
+    "phone": "+1 555 0142",
+    "address": "9 Crumb Street, Exampleton, EX 00002"
+  },
+  "sections": {
+    "site-header": { "variant": "centered" },
+    "hero": { "variant": "banner", "fields": { "heading": "Fresh every morning", "intro": "Bread, buns and **too many** croissants.\n\nOpen Tuesday to Sunday." } },
+    "page-list": { "variant": "cards", "fields": { "heading": "From the bakery", "empty_text": "The oven is warming up." } },
+    "site-footer": { "variant": "detailed", "fields": { "note": "Open 7am to 2pm, Tuesday to Sunday." } }
+  }
+}

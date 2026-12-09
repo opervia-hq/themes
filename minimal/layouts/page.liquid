@@ -1,0 +1,57 @@
+---
+{ "data": { "source": "pages", "mode": "record", "key": "slug" } }
+---
+{%- comment -%}
+  One page, e.g. /page/about in `opervia-theme dev`. A "record" layout: the front matter says to find the record in
+  "pages" whose "slug" equals the key in the URL. The page sees it as `record`. A key with no record is "not found"
+  (404 in dev), so the template never has to handle a missing record, only missing fields.
+
+  Every field but slug is optional (see data/pages.schema.json), so each one is checked before it is written.
+{%- endcomment -%}
+{%- assign title = record.title | default: "Untitled page" -%}
+{%- comment -%}
+  url_encode keeps an unusual slug (spaces, slashes, quotes) a single, harmless path segment.
+{%- endcomment -%}
+{%- assign slug = record.slug | url_encode -%}
+{%- assign canonical = "/page/" | append: slug -%}
+<!doctype html>
+<html lang="en">
+{% render "head", title: title, description: record.summary, canonical: canonical %}
+<body class="density-{{ site.tokens.density }}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% section "site-header" %}
+  <main id="main" class="container">
+    <article class="page">
+      <h1 class="page__title">{{ title }}</h1>
+      {%- comment -%}
+        "updated" is a date in the schema (ISO 8601, e.g. 2026-03-01). It is written as given: data is never
+        trusted to be well formed, and a <time> element with odd text is still harmless.
+      {%- endcomment -%}
+      {%- if record.updated != blank %}
+      <p class="page__meta">Updated <time datetime="{{ record.updated }}">{{ record.updated }}</time></p>
+      {%- endif -%}
+      {%- comment -%}
+        An image is { url, alt, width, height }. safe_url turns a javascript: or data: URL into "", so the image is
+        left out rather than written with a dangerous or empty src. Width and height are required here so the page
+        doesn't jump while the image loads.
+      {%- endcomment -%}
+      {%- assign image_url = record.image.url | safe_url -%}
+      {%- if image_url != blank and record.image.width and record.image.height %}
+      <img class="page__image" src="{{ image_url }}" alt="{{ record.image.alt }}" width="{{ record.image.width }}" height="{{ record.image.height }}">
+      {%- endif -%}
+      {%- comment -%}
+        body is Markdown. The markdown filter writes only a small, safe subset as HTML (paragraphs, bold, italic,
+        links with safe URLs, lists); anything else, <script> included, is written as text.
+      {%- endcomment -%}
+      {%- assign body = record.body | markdown -%}
+      {%- if body != blank %}
+      <div class="page__body">{{ body }}</div>
+      {%- elsif record.summary != blank %}
+      <p class="page__body">{{ record.summary }}</p>
+      {%- endif %}
+      <p><a class="page__back" href="/">Back to all pages</a></p>
+    </article>
+  </main>
+  {% section "site-footer" %}
+</body>
+</html>

@@ -14,6 +14,7 @@ themes/<theme>/
 |---|---|
 | [`automobile`](automobile/) | A car dealer's inventory: listing, vehicle pages, about and contact. |
 | [`realty`](realty/) | A real-estate agency: properties to buy and rent, agents, contact. Built on format v1 with no format changes. |
+| [`minimal`](minimal/) | The smallest useful theme, and the one to read first: a home page and pages from a data list, every file commented. |
 
 Each theme's README documents its tokens, variants, fields, layouts and sample brands.
 

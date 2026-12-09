@@ -1,0 +1,8 @@
+{
+  "name": "page-list",
+  "variants": ["list", "cards"],
+  "fields": {
+    "heading":    { "type": "text", "maxLength": 50, "default": "Pages" },
+    "empty_text": { "type": "text", "maxLength": 120, "default": "No pages yet. Check back soon." }
+  }
+}

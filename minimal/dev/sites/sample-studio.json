@@ -1,0 +1,25 @@
+{
+  "tokens": {
+    "color.primary": "#8AB4F8",
+    "color.accent": "#F2A65A",
+    "color.text": "#EDEFF2",
+    "color.background": "#121417",
+    "font.heading": "system-ui",
+    "font.body": "system-ui",
+    "radius": "0px",
+    "density": "compact"
+  },
+  "brand": {
+    "logo": { "url": "/assets/samples/sample-studio.svg", "alt": "Sample Studio", "width": 160, "height": 40 },
+    "name": "Sample Studio",
+    "tagline": "A two-person design studio",
+    "phone": "+1 555 0141",
+    "address": "2 Placeholder Yard, Sample City, EX 00001"
+  },
+  "sections": {
+    "site-header": { "variant": "inline", "fields": { "nav": [ { "label": "Work", "link": "/" }, { "label": "Studio", "link": "/page/about" } ] } },
+    "hero": { "variant": "banner", "fields": { "heading": "Design, built quietly", "intro": "We make *calm* websites for small teams. [Say hello](/page/contact)." } },
+    "page-list": { "variant": "cards", "fields": { "heading": "Recent work" } },
+    "site-footer": { "variant": "simple", "fields": { "note": "Made in Sample City." } }
+  }
+}

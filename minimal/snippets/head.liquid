@@ -1,0 +1,31 @@
+{%- comment -%}
+  The <head> of every page. A snippet, not a component: it has no variants or fields for a site to change, so it is
+  rendered with {% render "head", … %} and takes everything it needs as arguments. A snippet sees only its arguments
+  (and site), never the layout's own variables.
+
+  Arguments:
+    title        the page's own title; empty on the home page, which shows the site's name alone
+    description  a sentence for search results; may be empty
+    canonical    the page's path, e.g. /page/about. absolute_url puts the site's URL in front of it when the host
+                 supplies one, and leaves the path as it is otherwise.
+{%- endcomment -%}
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- comment -%} Every output is HTML-encoded, so a title from data can't add tags here. {%- endcomment -%}
+  <title>{% if title != blank %}{{ title }} | {% endif %}{{ site.brand.name | default: "A minimal site" }}</title>
+  {%- if description != blank -%}
+  {%- comment -%} strip_newlines and truncate keep the description to one search-result line. {%- endcomment -%}
+  <meta name="description" content="{{ description | strip_newlines | truncate: 160 }}">
+  {%- endif -%}
+  {%- assign canonical_url = canonical | absolute_url -%}
+  {%- if canonical_url != blank -%}
+  <link rel="canonical" href="{{ canonical_url }}">
+  {%- endif -%}
+  {%- comment -%}
+    theme_styles writes the tokens as CSS custom properties (color.primary becomes --color-primary), then links
+    assets/theme.css. The stylesheet uses only those properties for brand values, so a site restyles the theme
+    through its tokens alone.
+  {%- endcomment -%}
+  {%- theme_styles -%}
+</head>
